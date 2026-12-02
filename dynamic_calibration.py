@@ -109,3 +109,20 @@ def body_relative(take, T=32):
     tip = ds._interp_nan((P[:, 8, :2] - mid) / w)
     vel = np.vstack([np.zeros((1, 2)), np.diff(wrist, axis=0)])
     return ds._resample(np.hstack([wrist, tip, vel]), T).astype(np.float32)
+
+
+def to_arrays(takes, T=32):
+    """(X, M): (n, T, 84) features as `dynamic_sequences.sequence_features`, and one row per take."""
+    X, rows = [], []
+    for tk in takes:
+        span = sign_span(tk)
+        x = None
+        if span is not None:
+            lo, hi, k0 = span
+            x = ds.one_sequence(tk["hand"][lo:hi + 1], k0, T)      # k0 is already span-relative
+        rows.append({k: tk[k] for k in ("session", "date", "signer", "letter", "take", "file",
+                                        "has_video", "fps", "handedness")}
+                    | {"frames": len(tk["t"]), "sign_frames": 0 if span is None else span[1] - span[0] + 1,
+                       "usable": x is not None})
+        X.append(x if x is not None else np.zeros((T, ds.N_SHAPE + ds.N_MOTION), np.float32))
+    return np.stack(X), pd.DataFrame(rows)
