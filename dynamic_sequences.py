@@ -119,5 +119,93 @@ def load(pts_path=OUT_PTS, meta_path=OUT_META):
     return P, M
 
 
+# ─── per-frame features ──────────────────────────────────────────────────────
+def frame_features(P):
+    """(n, F) features of single frames. `P` is (n, 21, 3) isotropic pixels.
+
+    74 shape features (hand_geometry: joint angles + normalised distances,
+    invariant to hand size, finger length and in-plane rotation) plus 5
+    orientation features the shape block deliberately throws away and a moving
+    letter may need: the in-plane direction of the palm (wrist -> middle
+    knuckle, as sin/cos) and the palm normal (3D unit vector).
+    """
+    shape = hand_features(P)
+    v = P[:, 9, :2] - P[:, 0, :2]
+    ang = np.arctan2(v[:, 1], v[:, 0])
+    a, b = P[:, 5] - P[:, 0], P[:, 17] - P[:, 0]
+    nrm = np.cross(a, b)
+    nrm = nrm / np.maximum(np.linalg.norm(nrm, axis=1, keepdims=True), 1e-8)
+    return np.hstack([shape, np.sin(ang)[:, None], np.cos(ang)[:, None], nrm]).astype(np.float32)
+
+
+N_SHAPE = 79      # frame_features width
+N_MOTION = 5      # trajectory channels added per frame
+
+
+def _interp_nan(x):
+    """Fill NaN rows of (T, F) by linear interpolation in time (edges: nearest)."""
+    ok = ~np.isnan(x[:, 0])
+    if ok.all():
+        return x
+    t = np.arange(len(x))
+    return np.stack([np.interp(t, t[ok], x[ok, j]) for j in range(x.shape[1])], 1)
+
+
+def sequence_features(P, M, T=32, span="letter"):
+    """(n, T, N_SHAPE + N_MOTION) resampled sequences, and a (n,) usable mask.
+
+    span = "letter": the mid-to-mid span of each letter (default).
+           "fixed":  the whole cached window, minimum +-HALF.
+           "tight":  minimum +-8 frames (a control: little of the neighbours).
+    Motion channels: hand-centre displacement from its position at the
+    minimum (x, y, in palm lengths), log hand size relative to the minimum
+    (a depth proxy), and frame-to-frame velocity (x, y, palm lengths / frame).
+    """
+    n, W = P.shape[:2]
+    X = np.zeros((n, T, N_SHAPE + N_MOTION), np.float32)
+    usable = np.zeros(n, bool)
+    for i in range(n):
+        m = int(M.minimum_frame.iloc[i])
+        lo_abs, hi_abs = {
+            "letter": (M.span_start.iloc[i], M.span_end.iloc[i]),
+            "fixed": (m - HALF, m + HALF),
+            "tight": (m - 8, m + 8),
+        }[span]
+        lo, hi = int(lo_abs - (m - HALF)), int(hi_abs - (m - HALF))
+        lo, hi = max(lo, 0), min(hi, W - 1)
+        k0 = min(max(HALF - lo, 0), hi - lo)          # index of the minimum inside the span
+        out = one_sequence(P[i, lo:hi + 1], k0, T)
+        if out is not None:
+            X[i], usable[i] = out, True
+    return X, usable
+
+
+def one_sequence(seq, k0, T=32):
+    """(T, N_SHAPE + N_MOTION) features of one landmark sequence, or None.
+
+    `seq` is (L, 21, 3) isotropic pixels with NaN rows where no hand was found;
+    `k0` is the reference frame that displacements are measured from. Used for
+    the dataset spans (k0 = the pseudo-label minimum) and for recorded takes
+    (dynamic_calibration.py), so both get identical features.
+    """
+    ok = ~np.isnan(seq[:, 0, 0])
+    if ok.sum() < 3:
+        return None
+    F = np.full((len(seq), N_SHAPE), np.nan, np.float32)
+    F[ok] = frame_features(seq[ok])
+    centre = np.full((len(seq), 2), np.nan, np.float32)
+    centre[ok] = seq[ok][:, :, :2].mean(1)
+    size = np.full((len(seq), 1), np.nan, np.float32)
+    size[ok, 0] = np.linalg.norm(seq[ok][:, 9, :2] - seq[ok][:, 0, :2], axis=1)
+    F, centre, size = _interp_nan(F), _interp_nan(centre), _interp_nan(size)
+    palm = max(float(np.median(size)), 1e-3)
+    disp = (centre - centre[k0]) / palm
+    logs = np.log(np.maximum(size, 1e-3) / max(float(size[k0, 0]), 1e-3))
+    vel = np.vstack([np.zeros((1, 2)), np.diff(centre, axis=0)]) / palm
+    full = np.hstack([F, disp, logs, vel])
+    src = np.linspace(0, len(full) - 1, T)
+    return np.stack([np.interp(src, np.arange(len(full)), full[:, j]) for j in range(full.shape[1])], 1)
+
+
 if __name__ == "__main__":
     build()
