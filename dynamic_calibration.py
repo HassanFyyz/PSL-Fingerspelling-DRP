@@ -74,3 +74,19 @@ def load(path):
             "hand": hand, "pose": pose,
         })
     return out
+
+
+def sign_span(take):
+    """(lo, hi, k0): the SIGN frames trimmed to the hand (absolute indices), and the
+    reference frame as an index INTO that span (0 = frame lo)."""
+    hand_ok = ~np.isnan(take["hand"][:, 0, 0])
+    idx = np.where((take["phase"] == "sign") & hand_ok)[0]
+    if len(idx) < 3:
+        return None
+    lo, hi = int(idx[0]), int(idx[-1])
+    c = take["hand"][lo:hi + 1, :, :2].mean(1)
+    speed = np.r_[np.inf, np.linalg.norm(np.diff(c, axis=0), axis=1)]
+    a, b = int(0.2 * len(speed)), max(int(0.8 * len(speed)), int(0.2 * len(speed)) + 1)
+    mid = speed[a:b]
+    k0 = a + int(np.nanargmin(np.where(np.isnan(mid), np.inf, mid)))
+    return lo, hi, k0
