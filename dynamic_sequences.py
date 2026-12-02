@@ -63,3 +63,51 @@ def letter_spans(segments_path=SEGMENTS_PATH, letters=DYNAMIC_LETTERS):
     return S
 
 
+def build(out_pts=OUT_PTS, out_meta=OUT_META, video_root=VIDEO_ROOT, verbose=True):
+    """Detect landmarks on every frame of every cached window and save them."""
+    S = letter_spans()
+    detector = make_detector()
+    W = 2 * HALF + 1
+    P = np.full((len(S), W, 21, 3), np.nan, np.float32)
+    left = np.zeros((len(S), W), bool)
+    n_frames_clip = np.zeros(len(S), int)
+    for (sg, vid), grp in S.groupby(["signer_id", "video_id"], sort=True):
+        cap = cv2.VideoCapture(os.path.join(video_root, sg, vid))
+        n = int(cap.get(cv2.CAP_PROP_FRAME_COUNT))
+        want = {}
+        for i, r in grp.iterrows():
+            for k in range(W):
+                f = r.minimum_frame - HALF + k
+                if 0 <= f < n:
+                    want.setdefault(f, []).append((i, k))
+        last = max(want) if want else -1
+        f = 0
+        while f <= last:
+            got, img = cap.read()
+            if not got:
+                break
+            if f in want:
+                pts, hand = detect_pts(detector, img)
+                if pts is not None:
+                    for i, k in want[f]:
+                        P[i, k] = pts
+                        left[i, k] = hand == "Left"
+            f += 1
+        cap.release()
+        n_frames_clip[grp.index] = n
+        if verbose:
+            print(f"{sg} {vid}: {len(grp)} dynamic letters", flush=True)
+    M = S.rename(columns={"signer_id": "signer", "video_id": "video"})
+    M["clip_frames"] = n_frames_clip
+    det = ~np.isnan(P[:, :, 0, 0])
+    M["detected_frac"] = det.mean(1)
+    M["left_frac"] = left.sum(1) / np.maximum(det.sum(1), 1)
+    np.save(out_pts, P)
+    M.to_csv(out_meta, index=False, encoding="utf-8")
+    if verbose:
+        print(f"{len(M)} occurrences, {W} frames each; hand found on {100 * det.mean():.1f}% of frames")
+    return P, M
+
+
+if __name__ == "__main__":
+    build()
