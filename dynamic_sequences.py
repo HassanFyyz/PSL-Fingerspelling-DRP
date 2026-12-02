@@ -109,5 +109,9 @@ def build(out_pts=OUT_PTS, out_meta=OUT_META, video_root=VIDEO_ROOT, verbose=Tru
     return P, M
 
 
+def load(pts_path=OUT_PTS, meta_path=OUT_META):
+    return np.load(pts_path), pd.read_csv(meta_path)
+
+
 if __name__ == "__main__":
     build()
