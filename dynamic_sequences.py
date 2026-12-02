@@ -207,5 +207,60 @@ def one_sequence(seq, k0, T=32):
     return np.stack([np.interp(src, np.arange(len(full)), full[:, j]) for j in range(full.shape[1])], 1)
 
 
+# ─── richer movement channels (dynamic_movement.ipynb) ──────────────────────
+def _bounds(M, i, span, W):
+    """Index range [lo, hi] of the chosen span inside the cached window."""
+    m = int(M.minimum_frame.iloc[i])
+    lo_abs, hi_abs = {"letter": (M.span_start.iloc[i], M.span_end.iloc[i]),
+                      "fixed": (m - HALF, m + HALF), "tight": (m - 8, m + 8)}[span]
+    return max(int(lo_abs - (m - HALF)), 0), min(int(hi_abs - (m - HALF)), W - 1)
+
+
+def _resample(full, T):
+    src = np.linspace(0, len(full) - 1, T)
+    return np.stack([np.interp(src, np.arange(len(full)), full[:, j]) for j in range(full.shape[1])], 1)
+
+
+TIP_POINTS = {"wrist": 0, "thumb": 4, "index": 8, "middle": 12, "pinky": 20}
+N_TIPS = 6 * len(TIP_POINTS) + 2 + 1
+
+
+def tip_trajectories(P, M, T=32, span="letter"):
+    """(n, T, N_TIPS) movement channels from the cropped videos.
+
+    For the wrist and four fingertips: displacement from their own position at
+    the letter's minimum (x, y), velocity (x, y) and acceleration magnitude
+    plus speed, all in palm lengths. Plus the in-plane rotation of the palm
+    relative to the minimum (sin, cos) and log hand size relative to the
+    minimum (towards / away from the camera). Fingertips show movements the
+    hand centre hides: a finger drawing a curve, a wrist twist, a flick.
+    """
+    n, W = P.shape[:2]
+    X = np.zeros((n, T, N_TIPS), np.float32)
+    for i in range(n):
+        lo, hi = _bounds(M, i, span, W)
+        seq = P[i, lo:hi + 1]
+        ok = ~np.isnan(seq[:, 0, 0])
+        if ok.sum() < 3:
+            continue
+        k0 = min(max(HALF - lo, 0), len(seq) - 1)
+        filled = _interp_nan(seq.reshape(len(seq), -1)).reshape(seq.shape)
+        palm_len = np.linalg.norm(filled[:, 9, :2] - filled[:, 0, :2], axis=1)
+        palm = max(float(np.median(palm_len)), 1e-3)
+        chans = []
+        for j in TIP_POINTS.values():
+            p = filled[:, j, :2]
+            v = np.vstack([np.zeros((1, 2)), np.diff(p, axis=0)])
+            a = np.vstack([np.zeros((1, 2)), np.diff(v, axis=0)])
+            chans += [(p - p[k0]) / palm, v / palm, np.linalg.norm(v, axis=1, keepdims=True) / palm,
+                      np.linalg.norm(a, axis=1, keepdims=True) / palm]
+        d = filled[:, 9, :2] - filled[:, 0, :2]
+        ang = np.arctan2(d[:, 1], d[:, 0]) - np.arctan2(d[k0, 1], d[k0, 0])
+        chans += [np.sin(ang)[:, None], np.cos(ang)[:, None],
+                  np.log(np.maximum(palm_len, 1e-3) / max(palm_len[k0], 1e-3))[:, None]]
+        X[i] = _resample(np.hstack(chans), T)
+    return X
+
+
 if __name__ == "__main__":
     build()
