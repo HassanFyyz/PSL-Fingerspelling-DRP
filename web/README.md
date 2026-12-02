@@ -8,6 +8,9 @@ entirely in the browser.
 - **`index.html`** — the live demo: camera → segmentation → letter → word.
 - **`capture.html`** — calibration capture: record yourself signing letters, to train a model
   on your own hand. Opens at `http://localhost:8000/web/capture.html`.
+- **`capture_dynamic.html`** — calibration capture for the 11 moving letters: records the video
+  of every take plus hand and body landmarks, and downloads them as one zip
+  (see `calibration/README.md`). Opens at `http://localhost:8000/web/capture_dynamic.html`.
 
 ## Run
 
