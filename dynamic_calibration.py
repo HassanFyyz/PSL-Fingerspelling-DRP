@@ -90,3 +90,22 @@ def sign_span(take):
     mid = speed[a:b]
     k0 = a + int(np.nanargmin(np.where(np.isnan(mid), np.inf, mid)))
     return lo, hi, k0
+
+
+def body_relative(take, T=32):
+    """(T, 6) or None: wrist and index tip relative to the shoulder midpoint, in shoulder widths,
+    plus the wrist's velocity. Only recorded takes have a body; the dataset videos do not."""
+    span = sign_span(take)
+    if span is None:
+        return None
+    lo, hi, _ = span
+    P, B = take["hand"][lo:hi + 1], take["pose"][lo:hi + 1]
+    mid = (B[:, POSE_L_SHOULDER, :2] + B[:, POSE_R_SHOULDER, :2]) / 2
+    width = np.linalg.norm(B[:, POSE_L_SHOULDER, :2] - B[:, POSE_R_SHOULDER, :2], axis=1)
+    if np.isnan(width).all():
+        return None
+    w = float(np.nanmedian(width))
+    wrist = ds._interp_nan((P[:, 0, :2] - mid) / w)
+    tip = ds._interp_nan((P[:, 8, :2] - mid) / w)
+    vel = np.vstack([np.zeros((1, 2)), np.diff(wrist, axis=0)])
+    return ds._resample(np.hstack([wrist, tip, vel]), T).astype(np.float32)
