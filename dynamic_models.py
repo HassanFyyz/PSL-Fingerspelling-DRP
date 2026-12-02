@@ -354,3 +354,34 @@ class FrameVote:
 
     def predict(self, X):
         return self.classes_[self.predict_proba(X).argmax(1)]
+
+
+# ─── evaluation loop ─────────────────────────────────────────────────────────
+def loso(make, X, y, signers, seeds=(0,), use_val=True):
+    """Rotated leave-one-signer-out, exactly the `splits.signer_rotations` design.
+
+    For each rotation: train on three signers, validation signer passed to
+    `fit` (the neural models choose their epoch count on it, every model then
+    trains on it too), test signer scored once. Returns a dict:
+        classes  sorted labels
+        proba    (n_seeds, n, k) held-out class scores, rows in input order
+        epochs   chosen epoch counts (neural models only)
+    """
+    from splits import signer_rotations
+    classes = np.array(sorted(set(y)))
+    out = np.zeros((len(seeds), len(y), len(classes)))
+    epochs = []
+    for r, (train, val, test) in enumerate(signer_rotations(signers)):
+        tr, va, te = np.isin(signers, train), signers == val, signers == test
+        for si, seed in enumerate(seeds):
+            m = make(seed)
+            if use_val:
+                m.fit(X[tr], y[tr], X[va], y[va])
+            else:
+                m.fit(X[tr | va], y[tr | va])
+            p = m.predict_proba(X[te])
+            cols = np.searchsorted(classes, m.classes_)
+            out[si][np.ix_(np.where(te)[0], cols)] = p
+            if hasattr(m, "best_epoch_"):
+                epochs.append(m.best_epoch_)
+    return {"classes": classes, "proba": out, "epochs": epochs}
