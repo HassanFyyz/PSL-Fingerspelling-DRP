@@ -118,3 +118,74 @@ class TransformerNet(nn.Module):
 
     def forward(self, x):
         return self.head(self.enc(self.inp(x) + self.pos[:, :x.shape[1]]).mean(1))
+
+
+ARCHS = {
+    "RNN": lambda c, k, T: RecurrentNet(c, k, "rnn"),
+    "LSTM": lambda c, k, T: RecurrentNet(c, k, "lstm"),
+    "GRU": lambda c, k, T: RecurrentNet(c, k, "gru"),
+    "BiLSTM": lambda c, k, T: RecurrentNet(c, k, "lstm", bidirectional=True),
+    "TCN": lambda c, k, T: TCNNet(c, k),
+    "Transformer": lambda c, k, T: TransformerNet(c, k, T),
+}
+
+
+class TorchSeq:
+    """A sequence network with early stopping chosen on a validation set."""
+
+    def __init__(self, arch="LSTM", seed=0, max_epochs=150, epochs=None, lr=2e-3, wd=1e-2,
+                 smooth=0.1, noise=0.15, batch=32):
+        self.arch, self.seed, self.max_epochs, self.epochs = arch, seed, max_epochs, epochs
+        self.lr, self.wd, self.smooth, self.noise, self.batch = lr, wd, smooth, noise, batch
+
+    def _run(self, X, yi, epochs, Xv=None, yv=None):
+        torch.manual_seed(self.seed)
+        rng = np.random.default_rng(self.seed)
+        k = len(self.classes_)
+        net = ARCHS[self.arch](X.shape[2], k, X.shape[1])
+        opt = torch.optim.AdamW(net.parameters(), lr=self.lr, weight_decay=self.wd)
+        wts = _class_weights(yi, k)
+        Xt, yt = torch.tensor(X), torch.tensor(yi)
+        val_losses = []
+        for _ in range(epochs):
+            net.train()
+            order = rng.permutation(len(X))
+            for s in range(0, len(X), self.batch):
+                b = order[s:s + self.batch]
+                if len(b) < 2:
+                    continue
+                out = net(_augment(Xt[b], self.noise, rng))
+                loss = Fn.cross_entropy(out, yt[b], weight=wts, label_smoothing=self.smooth)
+                opt.zero_grad()
+                loss.backward()
+                opt.step()
+            if Xv is not None:
+                net.eval()
+                with torch.no_grad():
+                    lv = Fn.cross_entropy(net(torch.tensor(Xv)), torch.tensor(yv), weight=wts)
+                val_losses.append(float(lv))
+        return net, np.array(val_losses)
+
+    def fit(self, X, y, X_val=None, y_val=None):
+        self.classes_ = np.array(sorted(set(y) | (set(y_val) if y_val is not None else set())))
+        idx = {c: i for i, c in enumerate(self.classes_)}
+        self.scaler = ChannelScaler().fit(X if X_val is None else np.concatenate([X, X_val]))
+        Xs, yi = self.scaler.transform(X), np.array([idx[c] for c in y])
+        if X_val is None:
+            self.net, _ = self._run(Xs, yi, self.epochs or self.max_epochs)
+            return self
+        Xvs, yvi = self.scaler.transform(X_val), np.array([idx[c] for c in y_val])
+        _, vl = self._run(Xs, yi, self.max_epochs, Xvs, yvi)
+        smooth = np.convolve(vl, np.ones(5) / 5, mode="valid")
+        self.best_epoch_ = int(smooth.argmin()) + 5
+        self.val_curve_ = vl
+        self.net, _ = self._run(np.concatenate([Xs, Xvs]), np.concatenate([yi, yvi]), self.best_epoch_)
+        return self
+
+    def predict_proba(self, X):
+        self.net.eval()
+        with torch.no_grad():
+            return torch.softmax(self.net(torch.tensor(self.scaler.transform(X))), 1).numpy()
+
+    def predict(self, X):
+        return self.classes_[self.predict_proba(X).argmax(1)]
