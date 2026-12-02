@@ -251,3 +251,44 @@ class Rocket:
 
     def predict(self, X):
         return self.model.predict(self.transform(X))
+
+
+# ─── DTW 1-NN ────────────────────────────────────────────────────────────────
+def dtw_matrix(A, B, band=None):
+    """DTW distance between every sequence in A (na, T, C) and B (nb, T, C)."""
+    T = A.shape[1]
+    band = T if band is None else band
+    cost = ((A[:, None, :, None, :] - B[None, :, None, :, :]) ** 2).sum(-1) ** 0.5   # (na, nb, T, T)
+    D = np.full((A.shape[0], B.shape[0], T + 1, T + 1), np.inf, np.float32)
+    D[:, :, 0, 0] = 0
+    for i in range(1, T + 1):
+        for j in range(max(1, i - band), min(T, i + band) + 1):
+            D[:, :, i, j] = cost[:, :, i - 1, j - 1] + np.minimum(
+                np.minimum(D[:, :, i - 1, j], D[:, :, i, j - 1]), D[:, :, i - 1, j - 1])
+    return D[:, :, T, T]
+
+
+class DTW1NN:
+    """1-nearest neighbour under DTW (Sakoe-Chiba band of 25 %), on standardised channels."""
+
+    def __init__(self, band_frac=0.25):
+        self.band_frac = band_frac
+
+    def fit(self, X, y, X_val=None, y_val=None):
+        if X_val is not None:
+            X, y = np.concatenate([X, X_val]), np.concatenate([y, y_val])
+        self.scaler = ChannelScaler().fit(X)
+        self.X_, self.y_ = self.scaler.transform(X), np.asarray(y)
+        self.classes_ = np.array(sorted(set(y)))
+        return self
+
+    def predict_proba(self, X):
+        Xs = self.scaler.transform(X)
+        band = max(1, int(self.band_frac * X.shape[1]))
+        D = np.concatenate([dtw_matrix(Xs[s:s + 16], self.X_, band) for s in range(0, len(Xs), 16)])
+        out = np.zeros((len(X), len(self.classes_)))
+        out[np.arange(len(X)), np.searchsorted(self.classes_, self.y_[D.argmin(1)])] = 1
+        return out
+
+    def predict(self, X):
+        return self.classes_[self.predict_proba(X).argmax(1)]
