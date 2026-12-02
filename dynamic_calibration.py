@@ -1,0 +1,76 @@
+"""
+Calibration recordings of the 11 dynamic letters, from `web/capture_dynamic.html`.
+
+The static calibration (`web/capture.html`, `add_calibration.py`) records a HELD
+hand shape and keeps one median frame per take. A moving letter cannot be
+reduced to one frame, so its calibration keeps the whole take:
+
+    capture_dynamic.html -> "Download dataset (.zip)"
+        session.json      per take: letter, signer, take number, and per frame
+                          t (ms), phase (ready | sign), 21 hand landmarks,
+                          33 body (pose) landmarks, all in isotropic video pixels
+        videos/*.webm     the camera video of every take (not mirrored)
+
+Put the zip in `calibration/dynamic/` (git-ignored: the videos show faces and the
+repository is public). Then:
+
+    import dynamic_calibration as dc
+    T = dc.load("calibration/dynamic/dynamic_calibration_hassan_2026-12-05.zip")
+    X, M = dc.to_arrays(T)                 # same 84 features as the dataset sequences
+    dc.flag_suspicious(X, M)               # label check against the dataset model
+
+Which frames are "the letter"
+-----------------------------
+The page records GET READY (hand down) then SIGN. A take's letter span is the
+SIGN phase, trimmed to the first..last frame with a hand. Displacements are
+measured from the slowest frame in the middle 60% of that span, the analogue of
+the pseudo-label minimum used for the dataset (`dynamic_sequences`).
+
+Signer IDs are stored as `user-<name>` so `splits.is_user` and
+`splits.calibration_split` treat the takes exactly like the static calibration.
+"""
+import io
+import json
+import os
+import zipfile
+
+import numpy as np
+import pandas as pd
+
+import dynamic_sequences as ds
+from splits import DYNAMIC_LETTERS
+
+POSE_L_SHOULDER, POSE_R_SHOULDER = 11, 12
+
+
+def load(path):
+    """Takes of one session (a .zip from the capture page, or its session.json) as a list of dicts."""
+    if path.endswith(".zip"):
+        with zipfile.ZipFile(path) as z:
+            S = json.loads(z.read("session.json").decode("utf-8"))
+            names = set(z.namelist())
+    else:
+        with open(path, encoding="utf-8") as f:
+            S = json.load(f)
+        names = None
+    if S.get("kind") != "dynamic_letters":
+        raise ValueError(f"{path} is not a dynamic-letter session (kind={S.get('kind')!r})")
+    out = []
+    for t in S["takes"]:
+        if t["letter"] not in DYNAMIC_LETTERS:
+            raise ValueError(f"{path}: take with non-dynamic letter {t['letter']!r}")
+        fr = t["frames"]
+        hand = np.array([f["hand"] if f["hand"] is not None else np.full((21, 3), np.nan) for f in fr],
+                        dtype=np.float32).reshape(len(fr), 21, 3)
+        pose = np.array([f["pose"] if f.get("pose") is not None else np.full((33, 4), np.nan) for f in fr],
+                        dtype=np.float32).reshape(len(fr), 33, 4)
+        out.append({
+            "session": os.path.basename(path), "date": S.get("date"),
+            "signer": "user-" + t["signer"], "letter": t["letter"], "take": t["take"],
+            "file": t.get("file"), "has_video": names is not None and t.get("file") in names,
+            "fps": t.get("fps"), "handedness": t.get("handedness"),
+            "t": np.array([f["t"] for f in fr], float),
+            "phase": np.array([f.get("phase", "sign") for f in fr]),
+            "hand": hand, "pose": pose,
+        })
+    return out
