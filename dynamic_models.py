@@ -105,3 +105,16 @@ class TCNNet(nn.Module):
     def forward(self, x):
         h = self.body(x.transpose(1, 2))
         return self.head(torch.cat([h.mean(2), h.amax(2)], 1))
+
+
+class TransformerNet(nn.Module):
+    def __init__(self, c, k, T, hidden=64, heads=4, layers=2, dropout=0.3):
+        super().__init__()
+        self.inp = nn.Linear(c, hidden)
+        self.pos = nn.Parameter(0.02 * torch.randn(1, T, hidden))
+        enc = nn.TransformerEncoderLayer(hidden, heads, 2 * hidden, dropout, batch_first=True)
+        self.enc = nn.TransformerEncoder(enc, layers)
+        self.head = nn.Sequential(nn.LayerNorm(hidden), nn.Linear(hidden, k))
+
+    def forward(self, x):
+        return self.head(self.enc(self.inp(x) + self.pos[:, :x.shape[1]]).mean(1))
