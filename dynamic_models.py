@@ -89,3 +89,19 @@ class RecurrentNet(nn.Module):
     def forward(self, x):
         h, _ = self.rnn(self.inp(x))
         return self.head(torch.cat([h.mean(1), h[:, -1]], 1))
+
+
+class TCNNet(nn.Module):
+    def __init__(self, c, k, hidden=64, dropout=0.3):
+        super().__init__()
+        layers, d_in = [], c
+        for d in (1, 2, 4):
+            layers += [nn.Conv1d(d_in, hidden, 3, padding=d, dilation=d), nn.BatchNorm1d(hidden),
+                       nn.ReLU(), nn.Dropout(dropout)]
+            d_in = hidden
+        self.body = nn.Sequential(*layers)
+        self.head = nn.Linear(2 * hidden, k)
+
+    def forward(self, x):
+        h = self.body(x.transpose(1, 2))
+        return self.head(torch.cat([h.mean(2), h.amax(2)], 1))
