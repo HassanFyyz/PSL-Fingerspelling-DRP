@@ -133,3 +133,25 @@ def dataset_arrays(T=32):
     P, M = ds.load()
     X, ok = ds.sequence_features(P, M, T=T)
     return X[ok], M[ok].reset_index(drop=True)
+
+
+def flag_suspicious(X, M, keep_rank=3, seeds=(0, 1, 2)):
+    """Score every take with a model trained on the DATASET sequences only.
+
+    Adds `pred` (the dataset model's top letter) and `rank` (where the stated
+    letter falls in its ranking, 1 = top) to a copy of M, and `suspicious` =
+    rank > keep_rank. As with add_calibration.py, a flagged take means the label
+    is wrong or this person's version looks like another letter; look at its
+    video before keeping it. The dataset model is weak (about 44% balanced for a
+    new person), so a flag is a prompt to check, not a verdict.
+    """
+    import dynamic_models as dm
+    Xd, Md = dataset_arrays(X.shape[1])
+    proba = np.mean([dm.Rocket(2000, s).fit(Xd, Md.letter.to_numpy()).predict_proba(X) for s in seeds], 0)
+    classes = np.array(sorted(set(Md.letter)))
+    order = np.argsort(-proba, 1)
+    out = M.copy()
+    out["pred"] = classes[order[:, 0]]
+    out["rank"] = [int(np.where(classes[o] == l)[0][0]) + 1 for o, l in zip(order, M.letter)]
+    out["suspicious"] = (out["rank"] > keep_rank) & out.usable
+    return out
