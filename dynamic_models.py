@@ -321,3 +321,67 @@ class OnSummary:
 
     def predict(self, X):
         return self.model.predict(summary_stats(X))
+
+
+class FrameVote:
+    """Paper-style: a per-frame classifier, then the MODE of its frame predictions.
+
+    [SEG] post-processes per-frame YOLO detections by the statistical mode
+    within a segment. Here every frame of a training sequence is a row
+    labelled with the letter; at test time each frame is classified and the
+    most frequent letter wins (ties: higher mean probability).
+    """
+
+    def __init__(self, model, channels=None):
+        self.model, self.channels = model, channels
+
+    def _rows(self, X):
+        Xc = X if self.channels is None else X[:, :, self.channels]
+        return Xc.reshape(-1, Xc.shape[-1])
+
+    def fit(self, X, y, X_val=None, y_val=None):
+        if X_val is not None:
+            X, y = np.concatenate([X, X_val]), np.concatenate([y, y_val])
+        self.model.fit(self._rows(X), np.repeat(y, X.shape[1]))
+        self.classes_ = self.model.classes_
+        return self
+
+    def predict_proba(self, X):
+        p = self.model.predict_proba(self._rows(X)).reshape(len(X), X.shape[1], -1)
+        votes = np.zeros((len(X), p.shape[2]))
+        np.add.at(votes, (np.repeat(np.arange(len(X)), X.shape[1]), p.argmax(2).ravel()), 1)
+        return votes + 1e-3 * p.mean(1)          # mean probability only breaks ties
+
+    def predict(self, X):
+        return self.classes_[self.predict_proba(X).argmax(1)]
+
+
+# ─── evaluation loop ─────────────────────────────────────────────────────────
+def loso(make, X, y, signers, seeds=(0,), use_val=True):
+    """Rotated leave-one-signer-out, exactly the `splits.signer_rotations` design.
+
+    For each rotation: train on three signers, validation signer passed to
+    `fit` (the neural models choose their epoch count on it, every model then
+    trains on it too), test signer scored once. Returns a dict:
+        classes  sorted labels
+        proba    (n_seeds, n, k) held-out class scores, rows in input order
+        epochs   chosen epoch counts (neural models only)
+    """
+    from splits import signer_rotations
+    classes = np.array(sorted(set(y)))
+    out = np.zeros((len(seeds), len(y), len(classes)))
+    epochs = []
+    for r, (train, val, test) in enumerate(signer_rotations(signers)):
+        tr, va, te = np.isin(signers, train), signers == val, signers == test
+        for si, seed in enumerate(seeds):
+            m = make(seed)
+            if use_val:
+                m.fit(X[tr], y[tr], X[va], y[va])
+            else:
+                m.fit(X[tr | va], y[tr | va])
+            p = m.predict_proba(X[te])
+            cols = np.searchsorted(classes, m.classes_)
+            out[si][np.ix_(np.where(te)[0], cols)] = p
+            if hasattr(m, "best_epoch_"):
+                epochs.append(m.best_epoch_)
+    return {"classes": classes, "proba": out, "epochs": epochs}
