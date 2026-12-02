@@ -110,7 +110,13 @@ def build(out_pts=OUT_PTS, out_meta=OUT_META, video_root=VIDEO_ROOT, verbose=Tru
 
 
 def load(pts_path=OUT_PTS, meta_path=OUT_META):
-    return np.load(pts_path), pd.read_csv(meta_path)
+    """(P, M). Refuses to return anything but the 11 dynamic letters: the
+    time-series models are trained on these letters ONLY (decision, 2 Dec)."""
+    P, M = np.load(pts_path), pd.read_csv(meta_path)
+    other = sorted(set(M.letter) - set(DYNAMIC_LETTERS))
+    if other:
+        raise ValueError(f"non-dynamic letters in {meta_path}: {other}")
+    return P, M
 
 
 if __name__ == "__main__":
