@@ -189,3 +189,135 @@ class TorchSeq:
 
     def predict(self, X):
         return self.classes_[self.predict_proba(X).argmax(1)]
+
+
+# ─── ROCKET ──────────────────────────────────────────────────────────────────
+class Rocket:
+    """Random convolutional kernels (ROCKET, multivariate) + ridge classifier.
+
+    Each kernel: length 7/9/11, Normal weights (mean removed), Uniform(-1, 1)
+    bias, exponentially sampled dilation, random padding, a random subset of
+    channels. Two features per kernel: proportion of positive values and max.
+    """
+
+    def __init__(self, n_kernels=2000, seed=0):
+        self.n_kernels, self.seed = n_kernels, seed
+
+    def _make_kernels(self, C, T):
+        rng = np.random.default_rng(self.seed)
+        ks = []
+        for _ in range(self.n_kernels):
+            L = int(rng.choice([7, 9, 11]))
+            n_ch = int(2 ** rng.uniform(0, np.log2(min(C, L) + 1)))
+            ch = rng.choice(C, n_ch, replace=False)
+            w = np.zeros((C, L), np.float32)
+            w[ch] = rng.normal(0, 1, (n_ch, L))
+            w[ch] -= w[ch].mean()
+            dmax = max(np.log2((T - 1) / (L - 1)), 0)
+            d = int(2 ** rng.uniform(0, dmax))
+            pad = ((L - 1) * d) // 2 if rng.integers(2) else 0
+            ks.append((L, d, pad, w, float(rng.uniform(-1, 1))))
+        groups = {}
+        for L, d, pad, w, b in ks:
+            groups.setdefault((L, d, pad), []).append((w, b))
+        self.groups_ = [(L, d, pad, torch.tensor(np.stack([w for w, _ in g])),
+                         torch.tensor([b for _, b in g], dtype=torch.float32))
+                        for (L, d, pad), g in groups.items()]
+
+    def transform(self, X):
+        x = torch.tensor(self.scaler.transform(X)).transpose(1, 2)
+        out = []
+        with torch.no_grad():
+            for L, d, pad, W, b in self.groups_:
+                z = Fn.conv1d(x, W, b, padding=pad, dilation=d)
+                out += [(z > 0).float().mean(2), z.amax(2)]
+        return torch.cat(out, 1).numpy()
+
+    def fit(self, X, y, X_val=None, y_val=None):
+        if X_val is not None:
+            X, y = np.concatenate([X, X_val]), np.concatenate([y, y_val])
+        self.scaler = ChannelScaler().fit(X)
+        self._make_kernels(X.shape[2], X.shape[1])
+        self.model = make_pipeline(StandardScaler(), RidgeClassifierCV(np.logspace(-1, 4, 12),
+                                                                      class_weight="balanced"))
+        self.model.fit(self.transform(X), y)
+        self.classes_ = self.model.classes_
+        return self
+
+    def predict_proba(self, X):
+        s = self.model.decision_function(self.transform(X))
+        e = np.exp(s - s.max(1, keepdims=True))
+        return e / e.sum(1, keepdims=True)
+
+    def predict(self, X):
+        return self.model.predict(self.transform(X))
+
+
+# ─── DTW 1-NN ────────────────────────────────────────────────────────────────
+def dtw_matrix(A, B, band=None):
+    """DTW distance between every sequence in A (na, T, C) and B (nb, T, C)."""
+    T = A.shape[1]
+    band = T if band is None else band
+    cost = ((A[:, None, :, None, :] - B[None, :, None, :, :]) ** 2).sum(-1) ** 0.5   # (na, nb, T, T)
+    D = np.full((A.shape[0], B.shape[0], T + 1, T + 1), np.inf, np.float32)
+    D[:, :, 0, 0] = 0
+    for i in range(1, T + 1):
+        for j in range(max(1, i - band), min(T, i + band) + 1):
+            D[:, :, i, j] = cost[:, :, i - 1, j - 1] + np.minimum(
+                np.minimum(D[:, :, i - 1, j], D[:, :, i, j - 1]), D[:, :, i - 1, j - 1])
+    return D[:, :, T, T]
+
+
+class DTW1NN:
+    """1-nearest neighbour under DTW (Sakoe-Chiba band of 25 %), on standardised channels."""
+
+    def __init__(self, band_frac=0.25):
+        self.band_frac = band_frac
+
+    def fit(self, X, y, X_val=None, y_val=None):
+        if X_val is not None:
+            X, y = np.concatenate([X, X_val]), np.concatenate([y, y_val])
+        self.scaler = ChannelScaler().fit(X)
+        self.X_, self.y_ = self.scaler.transform(X), np.asarray(y)
+        self.classes_ = np.array(sorted(set(y)))
+        return self
+
+    def predict_proba(self, X):
+        Xs = self.scaler.transform(X)
+        band = max(1, int(self.band_frac * X.shape[1]))
+        D = np.concatenate([dtw_matrix(Xs[s:s + 16], self.X_, band) for s in range(0, len(Xs), 16)])
+        out = np.zeros((len(X), len(self.classes_)))
+        out[np.arange(len(X)), np.searchsorted(self.classes_, self.y_[D.argmin(1)])] = 1
+        return out
+
+    def predict(self, X):
+        return self.classes_[self.predict_proba(X).argmax(1)]
+
+
+# ─── summary statistics over time ───────────────────────────────────────────
+def summary_stats(X):
+    """(n, 8C): mean, sd, min, max, last - first, and the means of the three thirds."""
+    T = X.shape[1]
+    th = np.array_split(np.arange(T), 3)
+    return np.hstack([X.mean(1), X.std(1), X.min(1), X.max(1), X[:, -1] - X[:, 0]]
+                     + [X[:, t].mean(1) for t in th])
+
+
+class OnSummary:
+    """Any scikit-learn classifier on `summary_stats` features."""
+
+    def __init__(self, model):
+        self.model = model
+
+    def fit(self, X, y, X_val=None, y_val=None):
+        if X_val is not None:
+            X, y = np.concatenate([X, X_val]), np.concatenate([y, y_val])
+        self.model.fit(summary_stats(X), y)
+        self.classes_ = self.model.classes_
+        return self
+
+    def predict_proba(self, X):
+        return self.model.predict_proba(summary_stats(X))
+
+    def predict(self, X):
+        return self.model.predict(summary_stats(X))
