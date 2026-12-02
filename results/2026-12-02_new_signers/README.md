@@ -69,7 +69,25 @@ Six extra numbers (up/down direction of the palm and each finger; unaffected by 
 +1 to +7 points everywhere (ExtraTrees too, `updown_features.csv`). It does not fix ک for the
 friends on its own (the ring-finger difference). Not yet in the website.
 
+## 5. With more people, what should the shipped model train on? (`sheets_with_more_people.csv`)
+
+Each friend tested in turn; training = our takes + the other friend + Abdullah 2 Dec (everyone else), plus:
+
+| training | Affan, SVM | Remu, SVM | Affan, ExtraTrees | Remu, ExtraTrees |
+|---|---|---|---|---|
+| **everyone else's webcam takes only** | **92.7** | **91.0** | **93.7** | **90.0** |
+| + cleaned sheets | 91.0 | 87.0 | 91.0 | 89.0 |
+| + all sheets | 90.0 | 84.7 | 93.0 | 89.3 |
+| + Kamran's images | 88.7 | 88.7 | 92.7 | 83.0 |
+| + Kamran + cleaned sheets | 87.7 | 87.3 | 91.7 | 82.0 |
+
+**With takes from several people on our webcam set-up, the takes alone are best;** the sheets
+(wrong labels) and Kamran's studio images (other conditions) lower accuracy. The public model is
+rebuilt on everyone's takes only (`export_geometry_model.py --no-video`): 1,042 takes, 4 people,
+JS parity 0 mismatches. It no longer needs Kamran's images, so there is no separate private model.
+Caveat: two test people, one webcam set-up; other cameras may still benefit from varied data.
+
 ## Files
 
 `../../phase2_eval.py` (`PSL_KAMRAN_DIR=~/Desktop/train python phase2_eval.py`), `scores.csv`,
-`calibration_amount.csv`, `per_letter.csv`, `updown_features.csv`.
+`calibration_amount.csv`, `per_letter.csv`, `updown_features.csv`, `sheets_with_more_people.csv`.

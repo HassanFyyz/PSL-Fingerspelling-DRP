@@ -1,0 +1,21 @@
+test,training,type,acc
+Affan,takes of everyone else,SVM,92.69102990033223
+Affan,takes of everyone else,ExtraTrees,93.68770764119601
+Affan,+ cleaned sheets,SVM,91.0299003322259
+Affan,+ cleaned sheets,ExtraTrees,91.0299003322259
+Affan,+ all sheets,SVM,90.03322259136213
+Affan,+ all sheets,ExtraTrees,93.02325581395348
+Affan,+ Kamran,SVM,88.70431893687709
+Affan,+ Kamran,ExtraTrees,92.69102990033223
+Affan,+ Kamran + cleaned sheets,SVM,87.70764119601328
+Affan,+ Kamran + cleaned sheets,ExtraTrees,91.69435215946844
+Remu,takes of everyone else,SVM,91.0
+Remu,takes of everyone else,ExtraTrees,90.0
+Remu,+ cleaned sheets,SVM,87.0
+Remu,+ cleaned sheets,ExtraTrees,89.0
+Remu,+ all sheets,SVM,84.66666666666667
+Remu,+ all sheets,ExtraTrees,89.33333333333333
+Remu,+ Kamran,SVM,88.66666666666667
+Remu,+ Kamran,ExtraTrees,83.0
+Remu,+ Kamran + cleaned sheets,SVM,87.33333333333333
+Remu,+ Kamran + cleaned sheets,ExtraTrees,82.0

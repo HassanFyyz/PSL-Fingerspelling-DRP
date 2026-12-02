@@ -117,14 +117,13 @@
         signed with movement (آ ؤ ئ ج ش م ن ٹ ڑ ھ ہ) are outside what it can
         read and never appear in the top line; a dictionary word containing
         them can still be suggested from its other letters.
-        Calibration takes from Abdullah and Hassan are included. Held-out
-        takes from the same sitting scored about <b>92 %</b>; this does not
-        measure performance on a new day or a new person. Trained on these
-        takes and on the dataset video holds that passed a label check (523 of
-        1,028; about half had wrong labels), the public model reads
-        <b>70.8 %</b> of letters right on correctly labelled images of people
-        it has never seen (Kamran's image set, 2,322 images). Words were last
-        measured with the previous model: right first guess 40.7 % of the time.
+        It is trained only on webcam calibration takes: 1,042 takes from four
+        people (Abdullah, Hassan, Affan, Remu). With one of the friends left out
+        of training and used as the test, it read <b>91–93 %</b> of that
+        person's letters right (2 Dec). The dataset video holds and Kamran's
+        image set are no longer used: with takes from several people, both
+        lowered accuracy. Words were last measured with an earlier model:
+        right first guess 40.7 % of the time.
         Either hand is read the
         same way (the model uses joint angles and distances, which mirroring
         does not change), but every training signer used their right hand, so

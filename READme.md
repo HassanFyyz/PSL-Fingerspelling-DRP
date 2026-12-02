@@ -274,6 +274,11 @@
     - **Our features ignore which way the hand points.** Adding six up/down numbers gives +1 to +7 points on every test person. Not yet in the website.
     - Weakest letters for strangers: ک, د, گ, ذ, ء. The friends sign ک correctly; the model confuses it through pointing direction and an unused finger held differently.
 
+34. **Public model retrained on everyone's webcam takes only** (`results/2026-12-02_new_signers/` §5).
+    - Each friend left out in turn, training on everyone else's takes: **92.7% / 91.0%** (SVM). Adding the cleaned sheets lowers it (91.0 / 87.0), so does adding Kamran's images (88.7 / 88.7).
+    - `web/model_geom`: 1,042 takes from Abdullah, Hassan, Affan and Remu (`export_geometry_model.py --no-video`), JS parity 0 mismatches. No sheets, no Kamran: the separate private model is no longer needed.
+    - The friends' and Abdullah's 1–2 Dec takes are now in `hold_landmarks.npy` (consent given); the capture JSON files (with image crops) stay out of git.
+
 **Immediate next actions (in progress or queued):**
 - [ ] **Rebuild the private browser model on other machines** (copy the new cache first, #31), as in #32: `python export_geometry_model.py --with-kamran --no-video`. Done on Abdullah's Mac. Old command for reference: `python export_geometry_model.py --with-kamran --with-official` (on the machine with the official images). The current `web/model_geom_kamran/` was trained on them (#29).
 - [x] **Recover Kamran's idle-hand images** — done: 1,316 recovered, 2,863 usable (#31). Copy the new cache to other copies of his folder.
