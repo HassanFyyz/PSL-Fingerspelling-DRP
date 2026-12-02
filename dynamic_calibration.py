@@ -126,3 +126,10 @@ def to_arrays(takes, T=32):
                        "usable": x is not None})
         X.append(x if x is not None else np.zeros((T, ds.N_SHAPE + ds.N_MOTION), np.float32))
     return np.stack(X), pd.DataFrame(rows)
+
+
+def dataset_arrays(T=32):
+    """The 326 dataset sequences of the 11 letters: (X, M)."""
+    P, M = ds.load()
+    X, ok = ds.sequence_features(P, M, T=T)
+    return X[ok], M[ok].reset_index(drop=True)
