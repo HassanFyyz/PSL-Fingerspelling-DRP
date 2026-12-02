@@ -292,3 +292,32 @@ class DTW1NN:
 
     def predict(self, X):
         return self.classes_[self.predict_proba(X).argmax(1)]
+
+
+# ─── summary statistics over time ───────────────────────────────────────────
+def summary_stats(X):
+    """(n, 8C): mean, sd, min, max, last - first, and the means of the three thirds."""
+    T = X.shape[1]
+    th = np.array_split(np.arange(T), 3)
+    return np.hstack([X.mean(1), X.std(1), X.min(1), X.max(1), X[:, -1] - X[:, 0]]
+                     + [X[:, t].mean(1) for t in th])
+
+
+class OnSummary:
+    """Any scikit-learn classifier on `summary_stats` features."""
+
+    def __init__(self, model):
+        self.model = model
+
+    def fit(self, X, y, X_val=None, y_val=None):
+        if X_val is not None:
+            X, y = np.concatenate([X, X_val]), np.concatenate([y, y_val])
+        self.model.fit(summary_stats(X), y)
+        self.classes_ = self.model.classes_
+        return self
+
+    def predict_proba(self, X):
+        return self.model.predict_proba(summary_stats(X))
+
+    def predict(self, X):
+        return self.model.predict(summary_stats(X))
