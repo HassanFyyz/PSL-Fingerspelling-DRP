@@ -120,6 +120,12 @@ tmp/
 *.tmp
 *.log
 
+# Moving-letter calibration (web/capture_dynamic.html): the zips hold camera VIDEO
+# of the signers' faces. The repository is public, so they stay local / on Drive.
+calibration/dynamic/
+dynamic_calibration_*.zip
+*.webm
+
 # Dynamic-letter landmark cache (dynamic_sequences.build, ~25 min to regenerate
 # from the cropped videos). Kept local by decision, 3 Dec.
 dynamic_seq_landmarks.npy
