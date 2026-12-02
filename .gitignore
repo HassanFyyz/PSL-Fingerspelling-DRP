@@ -119,3 +119,8 @@ scratch/
 tmp/
 *.tmp
 *.log
+
+# Dynamic-letter landmark cache (dynamic_sequences.build, ~25 min to regenerate
+# from the cropped videos). Kept local by decision, 3 Dec.
+dynamic_seq_landmarks.npy
+dynamic_seq_meta.csv
