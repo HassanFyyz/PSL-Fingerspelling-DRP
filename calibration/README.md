@@ -187,3 +187,19 @@ wrong thing for that letter.
 python calibrate.py calibration/calibration_2026-10-22.json
 python cross_session_test.py calibration/calibration_2026-10-26.json
 ```
+
+## Moving letters (`web/capture_dynamic.html`)
+
+The 11 letters signed with movement (آ ؤ ئ ج ش م ن ٹ ڑ ھ ہ) are recorded on their own
+page, because a held-pose take cannot capture them. Each take is GET READY (hand down,
+1.5 s) then SIGN (default 4 s: raise the hand, sign the letter once with its full movement,
+lower it). **Download dataset (.zip)** gives `session.json` (per frame: time, phase, 21 hand
+landmarks, 33 body landmarks, isotropic video pixels) and `videos/`, one video per take named
+`<letter code>_<name>_take<NN>.webm`, e.g. `U062C_hassan_take03.webm` for ج.
+
+- Framing: front camera, fixed, waist up with face and shoulders visible.
+- Aim for 10 takes per letter per person, and a second day for testing.
+- The signer's name is saved on every take (the 13 Nov static session lost this).
+- Keep the zips in `calibration/dynamic/` — git-ignored, because the videos show faces.
+- Load with `dynamic_calibration.load` / `to_arrays`; check labels with `flag_suspicious`,
+  then watch the flagged takes' videos. Signer IDs become `user-<name>`.
