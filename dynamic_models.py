@@ -321,3 +321,36 @@ class OnSummary:
 
     def predict(self, X):
         return self.model.predict(summary_stats(X))
+
+
+class FrameVote:
+    """Paper-style: a per-frame classifier, then the MODE of its frame predictions.
+
+    [SEG] post-processes per-frame YOLO detections by the statistical mode
+    within a segment. Here every frame of a training sequence is a row
+    labelled with the letter; at test time each frame is classified and the
+    most frequent letter wins (ties: higher mean probability).
+    """
+
+    def __init__(self, model, channels=None):
+        self.model, self.channels = model, channels
+
+    def _rows(self, X):
+        Xc = X if self.channels is None else X[:, :, self.channels]
+        return Xc.reshape(-1, Xc.shape[-1])
+
+    def fit(self, X, y, X_val=None, y_val=None):
+        if X_val is not None:
+            X, y = np.concatenate([X, X_val]), np.concatenate([y, y_val])
+        self.model.fit(self._rows(X), np.repeat(y, X.shape[1]))
+        self.classes_ = self.model.classes_
+        return self
+
+    def predict_proba(self, X):
+        p = self.model.predict_proba(self._rows(X)).reshape(len(X), X.shape[1], -1)
+        votes = np.zeros((len(X), p.shape[2]))
+        np.add.at(votes, (np.repeat(np.arange(len(X)), X.shape[1]), p.argmax(2).ravel()), 1)
+        return votes + 1e-3 * p.mean(1)          # mean probability only breaks ties
+
+    def predict(self, X):
+        return self.classes_[self.predict_proba(X).argmax(1)]
