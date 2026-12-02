@@ -248,7 +248,7 @@
     - **Recovered on Abdullah's Mac the same day (#31).**
     - **Blind review of the flags ready** (point 4): 80 sheet crops (40 dropped, 40 kept, shuffled), each beside its label and the judge's alternative; the page does not show which were flagged. `results/2026-11-23_flag_review/` (the page itself is git-ignored: it embeds the official screenshots).
     - **New people are ready to add:** `clean_eval.py` makes each new calibration signer (`user-<name>-<date>`) a test round; recording protocol in `calibration/RECORDING_PROTOCOL.md`.
-    - **`export_geometry_model.py --clean-sheets`** (off by default) drops the flagged sheet crops (511 of 1,028) using a judge trained on our takes + Kamran's images. Not used for any shipped model yet.
+    - **`export_geometry_model.py --clean-sheets`** (off by default) drops the flagged sheet crops (505 of 1,028 in the shipped export) using a judge trained on our takes + Kamran's images. Not used for any shipped model yet.
 
 30. **Blind review of the sheet flags: the flags are real** (`results/2026-11-23_flag_review/`).
     - 80 sheet crops (40 the Kamran-trained judge drops, 40 it keeps), shuffled; the reviewer picked the letter each crop shows without knowing which were flagged.
@@ -262,15 +262,24 @@
     - Other copies of Kamran's folder still hold the one-hand cache: copy `landmarks.npy` and `landmarks_meta.csv` from Abdullah's, or run `python image_dataset.py` there.
 
 32. **Final models for this round** (`results/2026-11-23_summary.md`).
-    - **Public model (website): our takes + the sheet pictures that passed the label check** (517 of 1,028; `export_geometry_model.py --clean-sheets`). **70.8%** on Kamran's images, people it never saw (67.8% with all sheets). JS parity 0 mismatches.
+    - **Public model (website): our takes + the sheet pictures that passed the label check** (523 of 1,028; `export_geometry_model.py --clean-sheets`). **70.8%** on Kamran's images, people it never saw (67.8% with all sheets). JS parity 0 mismatches.
     - **Private model (lab machines, git-ignored): Kamran's 2,322 images + our takes, no sheets** (`--with-kamran --no-video`). Estimated **64.3%** for new people (Kamran-only training, tested on our takes); tried live by Abdullah on 23 Nov, with and without his takes in training: reads static letters well.
     - Earlier 26–40% figures were scored against wrong sheet labels and are not comparable.
+
+33. **Phase 2: new signers and a different day** (`phase2_eval.py`, `results/2026-12-02_new_signers/`).
+    - Recorded 1–2 Dec: two friends (Affan, Remu; 10 takes per static letter) and Abdullah again (5 per letter, 19 days after 13 Nov).
+    - **Strangers, shipped models (SVM): public 86.4% / 82.7%, private 84.7% / 79.0%.** Higher than on Kamran's studio pictures, because our takes match the webcam set-up; Kamran's images alone score 61–63% on webcam takes.
+    - **More people is the biggest lever:** adding one friend to training gives the other +3 to +9 points, and fixes whole letters (Affan's ک 0% → 100%).
+    - **Calibration holds over 19 days:** Abdullah 88–93% on 2 Dec (92–97% in the same sitting in Nov). **1 own take per letter adds 4–9 points; 3 takes reach 91–97%** (same sitting, an upper bound).
+    - **Our features ignore which way the hand points.** Adding six up/down numbers gives +1 to +7 points on every test person. Not yet in the website.
+    - Weakest letters for strangers: ک, د, گ, ذ, ء. The friends sign ک correctly; the model confuses it through pointing direction and an unused finger held differently.
 
 **Immediate next actions (in progress or queued):**
 - [ ] **Rebuild the private browser model on other machines** (copy the new cache first, #31), as in #32: `python export_geometry_model.py --with-kamran --no-video`. Done on Abdullah's Mac. Old command for reference: `python export_geometry_model.py --with-kamran --with-official` (on the machine with the official images). The current `web/model_geom_kamran/` was trained on them (#29).
 - [x] **Recover Kamran's idle-hand images** — done: 1,316 recovered, 2,863 usable (#31). Copy the new cache to other copies of his folder.
 - [x] **Blind review of the sheet flags** — done: 85% of dropped crops wrong vs 20% of kept (#30).
-- [ ] **Record new people and a different-day session** (`calibration/RECORDING_PROTOCOL.md`).
+- [x] **Record new people and a different-day session** — two friends and Abdullah (#33). Hassan's different-day session and more friends still to come.
+- [ ] **Add the up/down direction features** to `hand_geometry.py` and the website (+1 to +7 points, #33).
 - [x] **Sheets per model** — public `--clean-sheets`, private `--with-kamran --no-video` (#32). New people will confirm.
 - [ ] **ExtraTrees in the browser?** 5–7 points ahead of the SVM on clean answer keys (#26).
 - [~] **PERSONAL CALIBRATION — top priority for a working demo.** *All 30 static letters now have calibration takes (#23); the 11 dynamic letters are out of scope. Still needed: a recording on a different day to test on, and a check of the 13 Nov labels against the official signs.* Record Hassan signing each of the 40 letters 5–6 times (~20 min), train on those crops, and test on himself. This removes every objection to the current model at once: his lighting, his room, his hand, his signing style, and *real* labels because he knows what he signed. The cross-signer model is 13.6% because it has never seen the user; a per-user model has none of that gap. It is also a defensible research position rather than a workaround, given that cross-signer transfer is precisely what this project showed fails. Needs: a capture mode in `web/` (the "Save crops" button is most of it), plus a small training script.

@@ -1,0 +1,17 @@
+test,own takes per letter,type,test takes,accuracy %
+Affan,0,SVM,151,86.75
+Affan,0,ExtraTrees,151,85.43
+Affan,1,SVM,151,92.72
+Affan,1,ExtraTrees,151,89.4
+Affan,3,SVM,151,97.35
+Affan,3,ExtraTrees,151,92.72
+Affan,5,SVM,151,98.68
+Affan,5,ExtraTrees,151,96.69
+Remu,0,SVM,150,80.0
+Remu,0,ExtraTrees,150,76.67
+Remu,1,SVM,150,88.67
+Remu,1,ExtraTrees,150,82.0
+Remu,3,SVM,150,94.67
+Remu,3,ExtraTrees,150,90.67
+Remu,5,SVM,150,97.33
+Remu,5,ExtraTrees,150,97.33

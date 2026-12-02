@@ -1,0 +1,29 @@
+test,model,type,train rows,test takes,accuracy %
+Affan,public,SVM,814,301,86.38
+Affan,public,ExtraTrees,814,301,85.05
+Affan,private,SVM,2613,301,84.72
+Affan,private,ExtraTrees,2613,301,84.05
+Affan,kamran only,SVM,2322,301,61.13
+Affan,kamran only,ExtraTrees,2322,301,63.46
+Affan,old public (all sheets),SVM,1319,301,83.72
+Affan,old public (all sheets),ExtraTrees,1319,301,87.04
+Affan,private + Remu,SVM,2913,301,88.04
+Affan,private + Remu,ExtraTrees,2913,301,92.36
+Remu,public,SVM,814,300,82.67
+Remu,public,ExtraTrees,814,300,80.0
+Remu,private,SVM,2613,300,79.0
+Remu,private,ExtraTrees,2613,300,77.67
+Remu,kamran only,SVM,2322,300,63.33
+Remu,kamran only,ExtraTrees,2322,300,66.33
+Remu,old public (all sheets),SVM,1319,300,80.0
+Remu,old public (all sheets),ExtraTrees,1319,300,79.33
+Remu,private + Affan,SVM,2914,300,88.33
+Remu,private + Affan,ExtraTrees,2914,300,82.67
+Abdullah 2 Dec,public,SVM,814,150,89.33
+Abdullah 2 Dec,public,ExtraTrees,814,150,89.33
+Abdullah 2 Dec,private,SVM,2613,150,88.0
+Abdullah 2 Dec,private,ExtraTrees,2613,150,93.33
+Abdullah 2 Dec,kamran only,SVM,2322,150,73.33
+Abdullah 2 Dec,kamran only,ExtraTrees,2322,150,85.33
+Abdullah 2 Dec,old public (all sheets),SVM,1319,150,84.67
+Abdullah 2 Dec,old public (all sheets),ExtraTrees,1319,150,91.33

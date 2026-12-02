@@ -1,0 +1,25 @@
+features,model,type,test,acc,ک
+current,public,SVM,Affan,86.37873754152824,0.0
+current,public,SVM,Remu,82.66666666666667,0.0
+current,public,SVM,Abdullah 2 Dec,89.33333333333333,100.0
+current,public,ExtraTrees,Affan,85.04983388704319,0.0
+current,public,ExtraTrees,Remu,80.0,10.0
+current,public,ExtraTrees,Abdullah 2 Dec,89.33333333333333,100.0
+current,private,SVM,Affan,84.71760797342192,0.0
+current,private,SVM,Remu,79.0,0.0
+current,private,SVM,Abdullah 2 Dec,88.0,20.0
+current,private,ExtraTrees,Affan,84.0531561461794,0.0
+current,private,ExtraTrees,Remu,77.66666666666666,0.0
+current,private,ExtraTrees,Abdullah 2 Dec,93.33333333333333,100.0
+current + up/down,public,SVM,Affan,88.03986710963456,0.0
+current + up/down,public,SVM,Remu,86.0,0.0
+current + up/down,public,SVM,Abdullah 2 Dec,92.66666666666666,100.0
+current + up/down,public,ExtraTrees,Affan,87.04318936877077,10.0
+current + up/down,public,ExtraTrees,Remu,87.0,10.0
+current + up/down,public,ExtraTrees,Abdullah 2 Dec,92.0,100.0
+current + up/down,private,SVM,Affan,85.71428571428571,0.0
+current + up/down,private,SVM,Remu,81.66666666666667,0.0
+current + up/down,private,SVM,Abdullah 2 Dec,94.66666666666667,100.0
+current + up/down,private,ExtraTrees,Affan,88.03986710963456,0.0
+current + up/down,private,ExtraTrees,Remu,82.66666666666667,0.0
+current + up/down,private,ExtraTrees,Abdullah 2 Dec,95.33333333333334,100.0
