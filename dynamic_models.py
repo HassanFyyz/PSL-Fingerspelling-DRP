@@ -189,3 +189,65 @@ class TorchSeq:
 
     def predict(self, X):
         return self.classes_[self.predict_proba(X).argmax(1)]
+
+
+# ─── ROCKET ──────────────────────────────────────────────────────────────────
+class Rocket:
+    """Random convolutional kernels (ROCKET, multivariate) + ridge classifier.
+
+    Each kernel: length 7/9/11, Normal weights (mean removed), Uniform(-1, 1)
+    bias, exponentially sampled dilation, random padding, a random subset of
+    channels. Two features per kernel: proportion of positive values and max.
+    """
+
+    def __init__(self, n_kernels=2000, seed=0):
+        self.n_kernels, self.seed = n_kernels, seed
+
+    def _make_kernels(self, C, T):
+        rng = np.random.default_rng(self.seed)
+        ks = []
+        for _ in range(self.n_kernels):
+            L = int(rng.choice([7, 9, 11]))
+            n_ch = int(2 ** rng.uniform(0, np.log2(min(C, L) + 1)))
+            ch = rng.choice(C, n_ch, replace=False)
+            w = np.zeros((C, L), np.float32)
+            w[ch] = rng.normal(0, 1, (n_ch, L))
+            w[ch] -= w[ch].mean()
+            dmax = max(np.log2((T - 1) / (L - 1)), 0)
+            d = int(2 ** rng.uniform(0, dmax))
+            pad = ((L - 1) * d) // 2 if rng.integers(2) else 0
+            ks.append((L, d, pad, w, float(rng.uniform(-1, 1))))
+        groups = {}
+        for L, d, pad, w, b in ks:
+            groups.setdefault((L, d, pad), []).append((w, b))
+        self.groups_ = [(L, d, pad, torch.tensor(np.stack([w for w, _ in g])),
+                         torch.tensor([b for _, b in g], dtype=torch.float32))
+                        for (L, d, pad), g in groups.items()]
+
+    def transform(self, X):
+        x = torch.tensor(self.scaler.transform(X)).transpose(1, 2)
+        out = []
+        with torch.no_grad():
+            for L, d, pad, W, b in self.groups_:
+                z = Fn.conv1d(x, W, b, padding=pad, dilation=d)
+                out += [(z > 0).float().mean(2), z.amax(2)]
+        return torch.cat(out, 1).numpy()
+
+    def fit(self, X, y, X_val=None, y_val=None):
+        if X_val is not None:
+            X, y = np.concatenate([X, X_val]), np.concatenate([y, y_val])
+        self.scaler = ChannelScaler().fit(X)
+        self._make_kernels(X.shape[2], X.shape[1])
+        self.model = make_pipeline(StandardScaler(), RidgeClassifierCV(np.logspace(-1, 4, 12),
+                                                                      class_weight="balanced"))
+        self.model.fit(self.transform(X), y)
+        self.classes_ = self.model.classes_
+        return self
+
+    def predict_proba(self, X):
+        s = self.model.decision_function(self.transform(X))
+        e = np.exp(s - s.max(1, keepdims=True))
+        return e / e.sum(1, keepdims=True)
+
+    def predict(self, X):
+        return self.model.predict(self.transform(X))
