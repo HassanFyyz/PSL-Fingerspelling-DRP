@@ -262,5 +262,52 @@ def tip_trajectories(P, M, T=32, span="letter"):
     return X
 
 
+N_FULL = 5
+
+
+def fullframe_trajectories(M, T=32, span="letter", csv_path="hand_keypoints_features.csv"):
+    """(n, T, N_FULL) hand movement in the ORIGINAL full video frame.
+
+    From the dataset's own keypoints (`hand_keypoints_features.csv`), which are
+    normalised by the uncropped 16:9 frame, so x is rescaled by 16/9 to make the
+    units isotropic. Wrist displacement from the minimum and velocity (palm
+    lengths), and log palm length relative to the minimum. Frames where that
+    file found no hand are interpolated.
+
+    Caveat (checked 3 Dec): on windows with clear movement these wrist paths
+    agree only weakly with the cropped-video landmarks (median r = 0.24 at
+    lag 0), so the two sources do not describe the same motion exactly.
+    """
+    K = pd.read_csv(csv_path, usecols=["signer_id", "video_id", "frame_id", "hand_detected",
+                                       "kp0_x", "kp0_y", "kp9_x", "kp9_y"])
+    K = K.set_index(["signer_id", "video_id", "frame_id"]).sort_index()
+    X = np.zeros((len(M), T, N_FULL), np.float32)
+    ok_rows = np.zeros(len(M), bool)
+    for i in range(len(M)):
+        r = M.iloc[i]
+        lo, hi = _bounds(M, i, span, 2 * HALF + 1)
+        frames = np.arange(lo, hi + 1) + int(r.minimum_frame) - HALF
+        try:
+            k = K.loc[(r.signer, r.video)].reindex(frames)
+        except KeyError:
+            continue
+        det = (k.hand_detected.values == 1)
+        if det.sum() < 3:
+            continue
+        ok_rows[i] = True
+        w = np.c_[k.kp0_x.values * 16 / 9, k.kp0_y.values].astype(float)
+        mcp = np.c_[k.kp9_x.values * 16 / 9, k.kp9_y.values].astype(float)
+        w[~det], mcp[~det] = np.nan, np.nan
+        w, mcp = _interp_nan(w), _interp_nan(mcp)
+        pl = np.linalg.norm(mcp - w, axis=1)
+        palm = max(float(np.median(pl)), 1e-6)
+        k0 = min(max(HALF - lo, 0), len(w) - 1)
+        v = np.vstack([np.zeros((1, 2)), np.diff(w, axis=0)])
+        full = np.hstack([(w - w[k0]) / palm, v / palm,
+                          np.log(np.maximum(pl, 1e-6) / max(pl[k0], 1e-6))[:, None]])
+        X[i] = _resample(full, T)
+    return X, ok_rows
+
+
 if __name__ == "__main__":
     build()
