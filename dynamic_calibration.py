@@ -155,3 +155,25 @@ def flag_suspicious(X, M, keep_rank=3, seeds=(0, 1, 2)):
     out["rank"] = [int(np.where(classes[o] == l)[0][0]) + 1 for o, l in zip(order, M.letter)]
     out["suspicious"] = (out["rank"] > keep_rank) & out.usable
     return out
+
+
+def extract_video(path, T=None):
+    """Re-run MediaPipe Hands on a saved take video: (frames, 21, 3) isotropic pixels, NaN = no hand.
+
+    For when the browser's landmarks need redoing (a newer model, a different
+    detection size). The videos keep everything, so nothing has to be re-recorded.
+    """
+    import cv2
+    from crop_dataset import make_detector
+    from end_to_end import detect_pts
+    det = make_detector()
+    cap = cv2.VideoCapture(path)
+    out = []
+    while True:
+        got, img = cap.read()
+        if not got:
+            break
+        pts, _ = detect_pts(det, img)
+        out.append(pts if pts is not None else np.full((21, 3), np.nan, np.float32))
+    cap.release()
+    return np.stack(out) if out else np.zeros((0, 21, 3), np.float32)
