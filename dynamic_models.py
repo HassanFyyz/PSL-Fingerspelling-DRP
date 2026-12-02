@@ -73,3 +73,19 @@ def _augment(x, noise, rng):
     idx = torch.arange(b)[:, None]
     x = x[idx, lo] * (1 - w) + x[idx, hi] * w
     return x + noise * torch.randn_like(x)
+
+
+# ─── networks ────────────────────────────────────────────────────────────────
+class RecurrentNet(nn.Module):
+    def __init__(self, c, k, cell="lstm", hidden=64, bidirectional=False, dropout=0.3):
+        super().__init__()
+        rnn = {"rnn": nn.RNN, "lstm": nn.LSTM, "gru": nn.GRU}[cell]
+        self.inp = nn.Sequential(nn.Linear(c, hidden), nn.ReLU(), nn.Dropout(dropout))
+        self.rnn = rnn(hidden, hidden, batch_first=True, bidirectional=bidirectional)
+        d = hidden * (2 if bidirectional else 1)
+        # mean over time and the last state: the movement's overall shape and where it ends
+        self.head = nn.Sequential(nn.Dropout(dropout), nn.Linear(2 * d, k))
+
+    def forward(self, x):
+        h, _ = self.rnn(self.inp(x))
+        return self.head(torch.cat([h.mean(1), h[:, -1]], 1))
