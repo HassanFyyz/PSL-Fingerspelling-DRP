@@ -1,0 +1,1129 @@
+model,updown,readout,signer,video,word,n,raw_len,dec_len,raw_ed,dec_ed,word_right,raw,view
+T,False,one frame,signer1-F,تخلیق.MP4,تخلیق,5,6,5,2,0,1,ت ح ء ل ی ق,front
+T,False,average,signer1-F,تخلیق.MP4,تخلیق,5,6,5,3,0,1,ت ح ء ء ی ق,front
+T,False,majority,signer1-F,تخلیق.MP4,تخلیق,5,6,5,3,0,1,ت ح ء ء ی ق,front
+T,False,one frame,signer1-F,ذرات.MP4,ذرات,4,5,4,1,0,1,ذ ر ر ا ت,front
+T,False,average,signer1-F,ذرات.MP4,ذرات,4,5,4,1,0,1,ذ ر ر ا ت,front
+T,False,majority,signer1-F,ذرات.MP4,ذرات,4,5,4,1,0,1,ذ ر ر ا ت,front
+T,False,one frame,signer1-F,راحت.MP4,راحت,4,5,4,2,0,1,ر ا ا ک ت,front
+T,False,average,signer1-F,راحت.MP4,راحت,4,5,4,3,0,1,ر گ ت ک ت,front
+T,False,majority,signer1-F,راحت.MP4,راحت,4,5,4,2,2,0,ر ا ا ک ت,front
+T,False,one frame,signer1-F,سروسز.MP4,سروسز,5,5,5,2,0,1,س ر ذ س گ,front
+T,False,average,signer1-F,سروسز.MP4,سروسز,5,5,5,2,0,1,س ر ذ س گ,front
+T,False,majority,signer1-F,سروسز.MP4,سروسز,5,5,5,2,0,1,س ر ی س گ,front
+T,False,one frame,signer1-F,ضلع.MP4,ضلع,3,3,3,2,0,1,ظ ل ق,front
+T,False,average,signer1-F,ضلع.MP4,ضلع,3,3,3,2,0,1,ظ ل ق,front
+T,False,majority,signer1-F,ضلع.MP4,ضلع,3,3,3,2,2,0,ظ ل ق,front
+T,False,one frame,signer1-F,طاقت.MP4,طاقت,4,6,4,2,0,1,ط ط ا ق ت ت,front
+T,False,average,signer1-F,طاقت.MP4,طاقت,4,6,4,3,0,1,ط ط ص ق ت پ,front
+T,False,majority,signer1-F,طاقت.MP4,طاقت,4,6,4,3,0,1,ط ط ص ق ت ت,front
+T,False,one frame,signer1-F,ظروف.MP4,ظروف,4,5,4,1,0,1,ظ ر و و ف,front
+T,False,average,signer1-F,ظروف.MP4,ظروف,4,5,4,1,0,1,ظ ر و و ف,front
+T,False,majority,signer1-F,ظروف.MP4,ظروف,4,5,4,1,0,1,ظ ر و و ف,front
+T,False,one frame,signer1-F,غیر حاضر.MP4,غیر حاضر,7,9,7,6,0,1,پ ت ر ذ ا ا ظ ر ر,front
+T,False,average,signer1-F,غیر حاضر.MP4,غیر حاضر,7,9,7,6,0,1,ق گ ر گ ا ا ظ ر ر,front
+T,False,majority,signer1-F,غیر حاضر.MP4,غیر حاضر,7,9,13,6,9,0,ق ر ر ک ا ا ظ ر ر,front
+T,False,one frame,signer1-F,ولید.MP4,ولید,4,7,4,4,0,1,و گ ء ی ی د د,front
+T,False,average,signer1-F,ولید.MP4,ولید,4,7,4,4,0,1,و گ ء گ ی د د,front
+T,False,majority,signer1-F,ولید.MP4,ولید,4,7,4,4,0,1,و گ ء ی ی د د,front
+T,False,one frame,signer1-F,ڈوسے.MP4,ڈوسے,4,4,4,1,4,0,ڈ س س ے,front
+T,False,average,signer1-F,ڈوسے.MP4,ڈوسے,4,4,4,1,0,1,ڈ س س ے,front
+T,False,majority,signer1-F,ڈوسے.MP4,ڈوسے,4,4,4,1,0,1,ڈ س س ے,front
+T,False,one frame,signer2-F,تخلیق.MP4,تخلیق,5,5,5,1,0,1,ت ء ل ی ق,front
+T,False,average,signer2-F,تخلیق.MP4,تخلیق,5,5,5,1,0,1,ت ء ل ی ق,front
+T,False,majority,signer2-F,تخلیق.MP4,تخلیق,5,5,5,1,0,1,ت ء ل ی ق,front
+T,False,one frame,signer2-F,ذرات.MP4,ذرات,4,4,4,0,0,1,ذ ر ا ت,front
+T,False,average,signer2-F,ذرات.MP4,ذرات,4,4,4,0,0,1,ذ ر ا ت,front
+T,False,majority,signer2-F,ذرات.MP4,ذرات,4,4,4,0,0,1,ذ ر ا ت,front
+T,False,one frame,signer2-F,راحت.MP4,راحت,4,5,4,3,0,1,ر س س ت پ,front
+T,False,average,signer2-F,راحت.MP4,راحت,4,5,4,3,0,1,ر س گ ت پ,front
+T,False,majority,signer2-F,راحت.MP4,راحت,4,5,4,3,2,0,ر س گ ت پ,front
+T,False,one frame,signer2-F,سروسز.MP4,سروسز,5,4,5,2,0,1,ر و س ت,front
+T,False,average,signer2-F,سروسز.MP4,سروسز,5,4,4,4,4,0,ذ ی س پ,front
+T,False,majority,signer2-F,سروسز.MP4,سروسز,5,4,5,2,0,1,ر و س ت,front
+T,False,one frame,signer2-F,ضلع.MP4,ضلع,3,4,3,2,0,1,ظ ظ ل ع,front
+T,False,average,signer2-F,ضلع.MP4,ضلع,3,4,3,2,0,1,ظ ظ ل ع,front
+T,False,majority,signer2-F,ضلع.MP4,ضلع,3,4,3,2,2,0,ظ ظ ل ع,front
+T,False,one frame,signer2-F,طاقت.MP4,طاقت,4,5,4,2,0,1,ط ا ق ق پ,front
+T,False,average,signer2-F,طاقت.MP4,طاقت,4,5,4,2,0,1,ط ا ق ق پ,front
+T,False,majority,signer2-F,طاقت.MP4,طاقت,4,5,4,2,0,1,ط ا ق ق پ,front
+T,False,one frame,signer2-F,ظروف.MP4,ظروف,4,3,4,1,0,1,ر و ف,front
+T,False,average,signer2-F,ظروف.MP4,ظروف,4,3,4,1,0,1,ر و ف,front
+T,False,majority,signer2-F,ظروف.MP4,ظروف,4,3,4,1,0,1,ر و ف,front
+T,False,one frame,signer2-F,غیر حاضر.MP4,غیر حاضر,7,6,7,4,0,1,ق ی ق ا ا ر,front
+T,False,average,signer2-F,غیر حاضر.MP4,غیر حاضر,7,6,4,5,5,0,ق گ ک ا ا ر,front
+T,False,majority,signer2-F,غیر حاضر.MP4,غیر حاضر,7,6,7,3,0,1,ق ی ح ا ا ر,front
+T,False,one frame,signer2-F,ولید.MP4,ولید,4,4,4,2,0,1,و ل ث ذ,front
+T,False,average,signer2-F,ولید.MP4,ولید,4,4,4,1,0,1,و ل ث د,front
+T,False,majority,signer2-F,ولید.MP4,ولید,4,4,4,1,0,1,و ل ث د,front
+T,False,one frame,signer2-F,ڈوسے.MP4,ڈوسے,4,6,4,3,0,1,ڈ د و س پ پ,front
+T,False,average,signer2-F,ڈوسے.MP4,ڈوسے,4,6,4,4,0,1,ڈ د ی س پ پ,front
+T,False,majority,signer2-F,ڈوسے.MP4,ڈوسے,4,6,4,3,0,1,ڈ ڈ و س پ پ,front
+T,False,one frame,signer3-F,تخلیق.MP4,تخلیق,5,7,5,5,0,1,ص ء ت ی ی ق پ,front
+T,False,average,signer3-F,تخلیق.MP4,تخلیق,5,7,5,5,0,1,گ ء ع گ ی ق ق,front
+T,False,majority,signer3-F,تخلیق.MP4,تخلیق,5,7,5,5,0,1,گ ء ت ی ی ق ق,front
+T,False,one frame,signer3-F,ذرات.MP4,ذرات,4,5,4,2,0,1,ذ ذ ت ا ت,front
+T,False,average,signer3-F,ذرات.MP4,ذرات,4,5,4,2,0,1,ذ ذ ت ا ت,front
+T,False,majority,signer3-F,ذرات.MP4,ذرات,4,5,4,2,0,1,ذ ذ ت ا ت,front
+T,False,one frame,signer3-F,راحت.MP4,راحت,4,6,4,3,0,1,ر ا ک ت ت گ,front
+T,False,average,signer3-F,راحت.MP4,راحت,4,6,4,3,0,1,ر ا ک ت ت س,front
+T,False,majority,signer3-F,راحت.MP4,راحت,4,6,4,3,2,0,ر ا ک ت ت س,front
+T,False,one frame,signer3-F,سروسز.MP4,سروسز,5,4,4,2,4,0,س ر س ت,front
+T,False,average,signer3-F,سروسز.MP4,سروسز,5,4,4,2,4,0,س ر س س,front
+T,False,majority,signer3-F,سروسز.MP4,سروسز,5,4,5,2,0,1,س ر س س,front
+T,False,one frame,signer3-F,ضلع.MP4,ضلع,3,4,3,2,0,1,ظ ع ل ع,front
+T,False,average,signer3-F,ضلع.MP4,ضلع,3,4,3,3,0,1,ظ ع ع ع,front
+T,False,majority,signer3-F,ضلع.MP4,ضلع,3,4,3,2,2,0,ظ ع ل ع,front
+T,False,one frame,signer3-F,طاقت.MP4,طاقت,4,5,4,3,0,1,ط ا پ پ س,front
+T,False,average,signer3-F,طاقت.MP4,طاقت,4,5,4,2,0,1,ط ا پ ق س,front
+T,False,majority,signer3-F,طاقت.MP4,طاقت,4,5,4,2,0,1,ط ا پ ق س,front
+T,False,one frame,signer3-F,ظروف.MP4,ظروف,4,7,4,3,0,1,ز ظ ر و و ف ف,front
+T,False,average,signer3-F,ظروف.MP4,ظروف,4,7,4,3,0,1,گ ظ ر و و ث ف,front
+T,False,majority,signer3-F,ظروف.MP4,ظروف,4,7,4,3,0,1,ز ظ ر و و ف ف,front
+T,False,one frame,signer3-F,غیر حاضر.MP4,غیر حاضر,7,8,7,5,0,1,ع ر ح ح ا ی ظ ر,front
+T,False,average,signer3-F,غیر حاضر.MP4,غیر حاضر,7,8,7,5,0,1,ق ر ک ح ا ی ظ ر,front
+T,False,majority,signer3-F,غیر حاضر.MP4,غیر حاضر,7,8,7,5,0,1,ع ر ح ح ا ی ظ ر,front
+T,False,one frame,signer3-F,ولید.MP4,ولید,4,6,4,4,0,1,ی گ ڈ ی ی د,front
+T,False,average,signer3-F,ولید.MP4,ولید,4,6,4,4,0,1,ی گ گ ی ی د,front
+T,False,majority,signer3-F,ولید.MP4,ولید,4,6,12,4,9,0,ی ی ی ی ی د,front
+T,False,one frame,signer3-F,ڈوسے.MP4,ڈوسے,4,4,4,1,0,1,ڈ و س پ,front
+T,False,average,signer3-F,ڈوسے.MP4,ڈوسے,4,4,4,1,0,1,ڈ و س پ,front
+T,False,majority,signer3-F,ڈوسے.MP4,ڈوسے,4,4,4,1,0,1,ڈ و س پ,front
+T,False,one frame,signer4-L,تخلیق.MP4,تخلیق,5,5,5,3,0,1,ع پ ڈ ی ق,tilted
+T,False,average,signer4-L,تخلیق.MP4,تخلیق,5,5,5,3,0,1,ع پ ع ی ق,tilted
+T,False,majority,signer4-L,تخلیق.MP4,تخلیق,5,5,5,2,0,1,ق پ ل ی ق,tilted
+T,False,one frame,signer4-L,ذرات.MP4,ذرات,4,4,4,2,0,1,ر ر ا ع,tilted
+T,False,average,signer4-L,ذرات.MP4,ذرات,4,4,4,2,0,1,ر ر ا ع,tilted
+T,False,majority,signer4-L,ذرات.MP4,ذرات,4,4,5,2,3,0,ر ر ا ع,tilted
+T,False,one frame,signer4-L,راحت.MP4,راحت,4,3,5,3,4,0,ا ا ع,tilted
+T,False,average,signer4-L,راحت.MP4,راحت,4,3,4,3,2,0,ا س گ,tilted
+T,False,majority,signer4-L,راحت.MP4,راحت,4,3,4,3,2,0,ا ا ق,tilted
+T,False,one frame,signer4-L,سروسز.MP4,سروسز,5,5,5,2,0,1,س غ ی س ز,tilted
+T,False,average,signer4-L,سروسز.MP4,سروسز,5,5,5,3,0,1,س غ ی س ع,tilted
+T,False,majority,signer4-L,سروسز.MP4,سروسز,5,5,5,2,0,1,س غ ی س ز,tilted
+T,False,one frame,signer4-L,ضلع.MP4,ضلع,3,2,3,2,0,1,ل ق,tilted
+T,False,average,signer4-L,ضلع.MP4,ضلع,3,2,3,1,0,1,ل ع,tilted
+T,False,majority,signer4-L,ضلع.MP4,ضلع,3,2,3,1,0,1,ل ع,tilted
+T,False,one frame,signer4-L,طاقت.MP4,طاقت,4,1,3,3,4,0,ق,tilted
+T,False,average,signer4-L,طاقت.MP4,طاقت,4,1,3,3,4,0,ق,tilted
+T,False,majority,signer4-L,طاقت.MP4,طاقت,4,1,4,3,0,1,ق,tilted
+T,False,one frame,signer4-L,ظروف.MP4,ظروف,4,4,4,2,3,0,ظ ذ ی ف,tilted
+T,False,average,signer4-L,ظروف.MP4,ظروف,4,4,4,2,0,1,ظ ذ ی ف,tilted
+T,False,majority,signer4-L,ظروف.MP4,ظروف,4,4,4,2,0,1,ظ ذ ی ف,tilted
+T,False,one frame,signer4-L,غیر حاضر.MP4,غیر حاضر,7,7,7,4,0,1,ق ی ر ق ا ظ غ,tilted
+T,False,average,signer4-L,غیر حاضر.MP4,غیر حاضر,7,7,7,3,0,1,ق ی ر ق ا ع ر,tilted
+T,False,majority,signer4-L,غیر حاضر.MP4,غیر حاضر,7,7,7,3,0,1,ق ی ر ق ا ظ ر,tilted
+T,False,one frame,signer4-L,ولید.MP4,ولید,4,4,4,3,4,0,ز ی ل د,tilted
+T,False,average,signer4-L,ولید.MP4,ولید,4,4,4,4,4,0,ز ی گ س,tilted
+T,False,majority,signer4-L,ولید.MP4,ولید,4,4,4,2,0,1,ل ی گ د,tilted
+T,False,one frame,signer4-L,ڈوسے.MP4,ڈوسے,4,2,4,3,0,1,ی ے,tilted
+T,False,average,signer4-L,ڈوسے.MP4,ڈوسے,4,2,4,4,0,1,ی ص,tilted
+T,False,majority,signer4-L,ڈوسے.MP4,ڈوسے,4,2,3,3,4,0,ی ے,tilted
+T,False,one frame,signer5-R,تخلیق.MP4,تخلیق,5,6,5,4,0,1,د س ا ل ذ ق,tilted
+T,False,average,signer5-R,تخلیق.MP4,تخلیق,5,6,5,4,0,1,د س گ ل گ ق,tilted
+T,False,majority,signer5-R,تخلیق.MP4,تخلیق,5,6,5,3,0,1,د س ص ل ی ق,tilted
+T,False,one frame,signer5-R,ذرات.MP4,ذرات,4,5,4,2,0,1,ذ ذ ر س ت,tilted
+T,False,average,signer5-R,ذرات.MP4,ذرات,4,5,4,2,0,1,د ذ ر گ ت,tilted
+T,False,majority,signer5-R,ذرات.MP4,ذرات,4,5,4,1,0,1,د ذ ر ا ت,tilted
+T,False,one frame,signer5-R,ضلع.MP4,ضلع,3,4,3,3,0,1,ظ ڈ ل غ,tilted
+T,False,average,signer5-R,ضلع.MP4,ضلع,3,4,3,4,0,1,ظ گ گ غ,tilted
+T,False,majority,signer5-R,ضلع.MP4,ضلع,3,4,3,3,2,0,ظ ڈ ل غ,tilted
+T,False,one frame,signer5-R,طاقت.MP4,طاقت,4,4,4,2,0,1,ط ط ق گ,tilted
+T,False,average,signer5-R,طاقت.MP4,طاقت,4,4,4,2,0,1,ط د ق گ,tilted
+T,False,majority,signer5-R,طاقت.MP4,طاقت,4,4,4,2,0,1,ط ط ق گ,tilted
+T,False,one frame,signer5-R,ظروف.MP4,ظروف,4,4,4,0,0,1,ظ ر و ف,tilted
+T,False,average,signer5-R,ظروف.MP4,ظروف,4,4,4,1,0,1,ث ر و ف,tilted
+T,False,majority,signer5-R,ظروف.MP4,ظروف,4,4,4,1,0,1,ث ر و ف,tilted
+T,False,one frame,signer5-R,غیر حاضر.MP4,غیر حاضر,7,9,7,4,0,1,غ ی ر گ ر ا ظ ر ذ,tilted
+T,False,average,signer5-R,غیر حاضر.MP4,غیر حاضر,7,9,7,7,0,1,ع ی ذ گ گ ا ظ ذ ذ,tilted
+T,False,majority,signer5-R,غیر حاضر.MP4,غیر حاضر,7,9,7,5,0,1,ع ی ر ذ گ ا ظ ر ذ,tilted
+T,False,one frame,signer5-R,ڈوسے.MP4,ڈوسے,4,3,4,1,0,1,ڈ و ے,tilted
+T,False,average,signer5-R,ڈوسے.MP4,ڈوسے,4,3,4,1,0,1,ڈ و ے,tilted
+T,False,majority,signer5-R,ڈوسے.MP4,ڈوسے,4,3,4,1,0,1,ڈ و ے,tilted
+T,True,one frame,signer1-F,تخلیق.MP4,تخلیق,5,6,5,3,0,1,ت ح ء ء ی ق,front
+T,True,average,signer1-F,تخلیق.MP4,تخلیق,5,6,5,3,0,1,ت ح ء ء ی ق,front
+T,True,majority,signer1-F,تخلیق.MP4,تخلیق,5,6,5,3,0,1,ت ح ء ء ی ق,front
+T,True,one frame,signer1-F,ذرات.MP4,ذرات,4,5,4,1,0,1,ذ ر ر ا ت,front
+T,True,average,signer1-F,ذرات.MP4,ذرات,4,5,4,1,0,1,ذ ر ر ا ت,front
+T,True,majority,signer1-F,ذرات.MP4,ذرات,4,5,4,1,0,1,ذ ر ر ا ت,front
+T,True,one frame,signer1-F,راحت.MP4,راحت,4,5,4,1,0,1,ر ا ا ح ت,front
+T,True,average,signer1-F,راحت.MP4,راحت,4,5,4,2,0,1,ر ص ت ح ت,front
+T,True,majority,signer1-F,راحت.MP4,راحت,4,5,4,1,0,1,ر ا ا ح ت,front
+T,True,one frame,signer1-F,سروسز.MP4,سروسز,5,5,5,2,0,1,س ر ذ س د,front
+T,True,average,signer1-F,سروسز.MP4,سروسز,5,5,5,1,0,1,س ر و س د,front
+T,True,majority,signer1-F,سروسز.MP4,سروسز,5,5,5,2,0,1,س ر ی س د,front
+T,True,one frame,signer1-F,ضلع.MP4,ضلع,3,3,3,2,0,1,ظ ل ق,front
+T,True,average,signer1-F,ضلع.MP4,ضلع,3,3,3,2,0,1,ظ ل ق,front
+T,True,majority,signer1-F,ضلع.MP4,ضلع,3,3,3,2,2,0,ظ ل ق,front
+T,True,one frame,signer1-F,طاقت.MP4,طاقت,4,6,4,2,0,1,ط ط ا ق ت ت,front
+T,True,average,signer1-F,طاقت.MP4,طاقت,4,6,4,3,0,1,ط ط ص ق ت پ,front
+T,True,majority,signer1-F,طاقت.MP4,طاقت,4,6,4,3,0,1,ط ط ص ق ت ت,front
+T,True,one frame,signer1-F,ظروف.MP4,ظروف,4,5,4,1,0,1,ظ ر و و ف,front
+T,True,average,signer1-F,ظروف.MP4,ظروف,4,5,4,1,0,1,ظ ر و و ف,front
+T,True,majority,signer1-F,ظروف.MP4,ظروف,4,5,4,1,0,1,ظ ر و و ف,front
+T,True,one frame,signer1-F,غیر حاضر.MP4,غیر حاضر,7,9,7,5,0,1,ق ت ر ح ا ا ظ ر ر,front
+T,True,average,signer1-F,غیر حاضر.MP4,غیر حاضر,7,9,7,6,0,1,ق ذ ر گ ا ا ظ ر ر,front
+T,True,majority,signer1-F,غیر حاضر.MP4,غیر حاضر,7,9,7,5,0,1,ق ر ر ح ا ا ظ ر ر,front
+T,True,one frame,signer1-F,ولید.MP4,ولید,4,7,4,4,0,1,و گ ء ی ی د د,front
+T,True,average,signer1-F,ولید.MP4,ولید,4,7,4,4,0,1,و گ ء گ ی د د,front
+T,True,majority,signer1-F,ولید.MP4,ولید,4,7,4,4,0,1,و گ ء ی ی د د,front
+T,True,one frame,signer1-F,ڈوسے.MP4,ڈوسے,4,4,4,1,0,1,ڈ س س ے,front
+T,True,average,signer1-F,ڈوسے.MP4,ڈوسے,4,4,4,1,0,1,ڈ س س ے,front
+T,True,majority,signer1-F,ڈوسے.MP4,ڈوسے,4,4,4,1,0,1,ڈ س س ے,front
+T,True,one frame,signer2-F,تخلیق.MP4,تخلیق,5,5,5,1,0,1,ت ء ل ی ق,front
+T,True,average,signer2-F,تخلیق.MP4,تخلیق,5,5,5,1,0,1,ت ء ل ی ق,front
+T,True,majority,signer2-F,تخلیق.MP4,تخلیق,5,5,5,1,0,1,ت ء ل ی ق,front
+T,True,one frame,signer2-F,ذرات.MP4,ذرات,4,4,4,0,0,1,ذ ر ا ت,front
+T,True,average,signer2-F,ذرات.MP4,ذرات,4,4,4,0,0,1,ذ ر ا ت,front
+T,True,majority,signer2-F,ذرات.MP4,ذرات,4,4,4,0,0,1,ذ ر ا ت,front
+T,True,one frame,signer2-F,راحت.MP4,راحت,4,5,4,3,0,1,ر س س ت پ,front
+T,True,average,signer2-F,راحت.MP4,راحت,4,5,4,3,0,1,ر س گ ت پ,front
+T,True,majority,signer2-F,راحت.MP4,راحت,4,5,4,3,2,0,ر س گ ت پ,front
+T,True,one frame,signer2-F,سروسز.MP4,سروسز,5,4,5,2,0,1,ر و س پ,front
+T,True,average,signer2-F,سروسز.MP4,سروسز,5,4,4,4,4,0,ذ ی س پ,front
+T,True,majority,signer2-F,سروسز.MP4,سروسز,5,4,5,2,0,1,ر و س ت,front
+T,True,one frame,signer2-F,ضلع.MP4,ضلع,3,4,3,2,0,1,ظ ظ ل ع,front
+T,True,average,signer2-F,ضلع.MP4,ضلع,3,4,3,3,0,1,ظ ظ ل گ,front
+T,True,majority,signer2-F,ضلع.MP4,ضلع,3,4,3,3,2,0,ظ ظ ل گ,front
+T,True,one frame,signer2-F,طاقت.MP4,طاقت,4,5,4,2,0,1,ط ا ق ق پ,front
+T,True,average,signer2-F,طاقت.MP4,طاقت,4,5,4,2,0,1,ط ا ق ق پ,front
+T,True,majority,signer2-F,طاقت.MP4,طاقت,4,5,4,2,0,1,ط ا ق ق پ,front
+T,True,one frame,signer2-F,ظروف.MP4,ظروف,4,3,4,1,0,1,ر و ف,front
+T,True,average,signer2-F,ظروف.MP4,ظروف,4,3,4,1,0,1,ر و ف,front
+T,True,majority,signer2-F,ظروف.MP4,ظروف,4,3,4,1,0,1,ر و ف,front
+T,True,one frame,signer2-F,غیر حاضر.MP4,غیر حاضر,7,6,7,3,0,1,ق ی ح ا ا ر,front
+T,True,average,signer2-F,غیر حاضر.MP4,غیر حاضر,7,6,4,4,5,0,ق ذ ح ا ا ر,front
+T,True,majority,signer2-F,غیر حاضر.MP4,غیر حاضر,7,6,7,3,0,1,ق ی ح ا ا ر,front
+T,True,one frame,signer2-F,ولید.MP4,ولید,4,4,4,2,0,1,و ل ث ذ,front
+T,True,average,signer2-F,ولید.MP4,ولید,4,4,4,1,0,1,و ل ث د,front
+T,True,majority,signer2-F,ولید.MP4,ولید,4,4,4,1,0,1,و ل ث د,front
+T,True,one frame,signer2-F,ڈوسے.MP4,ڈوسے,4,6,4,3,0,1,ڈ د و س ص پ,front
+T,True,average,signer2-F,ڈوسے.MP4,ڈوسے,4,6,4,3,0,1,ڈ د و س پ پ,front
+T,True,majority,signer2-F,ڈوسے.MP4,ڈوسے,4,6,4,3,0,1,ڈ ڈ و س ص پ,front
+T,True,one frame,signer3-F,تخلیق.MP4,تخلیق,5,7,5,5,0,1,ص ء ت ی ی ق پ,front
+T,True,average,signer3-F,تخلیق.MP4,تخلیق,5,7,5,5,0,1,گ ء گ گ ی ق ق,front
+T,True,majority,signer3-F,تخلیق.MP4,تخلیق,5,7,5,5,0,1,ص ء ت ی ی ق ق,front
+T,True,one frame,signer3-F,ذرات.MP4,ذرات,4,5,4,2,0,1,ذ ذ ت ا ت,front
+T,True,average,signer3-F,ذرات.MP4,ذرات,4,5,4,2,0,1,ذ ذ ت ا ت,front
+T,True,majority,signer3-F,ذرات.MP4,ذرات,4,5,4,2,0,1,ذ ذ ت ا ت,front
+T,True,one frame,signer3-F,راحت.MP4,راحت,4,6,4,2,0,1,ر ا ح ت ت س,front
+T,True,average,signer3-F,راحت.MP4,راحت,4,6,4,2,0,1,ر ا ح ت ت س,front
+T,True,majority,signer3-F,راحت.MP4,راحت,4,6,4,2,0,1,ر ا ح ت ت س,front
+T,True,one frame,signer3-F,سروسز.MP4,سروسز,5,4,4,2,4,0,س ر س ت,front
+T,True,average,signer3-F,سروسز.MP4,سروسز,5,4,4,2,4,0,س ر س س,front
+T,True,majority,signer3-F,سروسز.MP4,سروسز,5,4,5,2,0,1,س ر س س,front
+T,True,one frame,signer3-F,ضلع.MP4,ضلع,3,4,3,2,0,1,ظ د ل ع,front
+T,True,average,signer3-F,ضلع.MP4,ضلع,3,4,3,2,0,1,ظ ل ل ع,front
+T,True,majority,signer3-F,ضلع.MP4,ضلع,3,4,3,2,2,0,ظ د ل ع,front
+T,True,one frame,signer3-F,طاقت.MP4,طاقت,4,5,4,3,0,1,ط ا پ پ س,front
+T,True,average,signer3-F,طاقت.MP4,طاقت,4,5,4,2,0,1,ط ا پ ق س,front
+T,True,majority,signer3-F,طاقت.MP4,طاقت,4,5,4,2,0,1,ط ا پ ق س,front
+T,True,one frame,signer3-F,ظروف.MP4,ظروف,4,7,4,3,0,1,ز ظ ر و و ف ف,front
+T,True,average,signer3-F,ظروف.MP4,ظروف,4,7,4,3,0,1,گ ظ ر و و ث ف,front
+T,True,majority,signer3-F,ظروف.MP4,ظروف,4,7,4,3,0,1,ز ظ ر و و ف ف,front
+T,True,one frame,signer3-F,غیر حاضر.MP4,غیر حاضر,7,8,7,5,0,1,ع ر ح ح ا ی ظ ر,front
+T,True,average,signer3-F,غیر حاضر.MP4,غیر حاضر,7,8,7,5,0,1,ع ر ک ح ا ی ظ ر,front
+T,True,majority,signer3-F,غیر حاضر.MP4,غیر حاضر,7,8,7,5,0,1,ع ر ح ح ا ی ظ ر,front
+T,True,one frame,signer3-F,ولید.MP4,ولید,4,6,4,4,0,1,ی گ ڈ ی ی د,front
+T,True,average,signer3-F,ولید.MP4,ولید,4,6,4,4,0,1,ی گ گ ی ی د,front
+T,True,majority,signer3-F,ولید.MP4,ولید,4,6,4,3,0,1,ی ل ی ی ی د,front
+T,True,one frame,signer3-F,ڈوسے.MP4,ڈوسے,4,4,4,1,0,1,ڈ و س پ,front
+T,True,average,signer3-F,ڈوسے.MP4,ڈوسے,4,4,4,1,0,1,ڈ و س پ,front
+T,True,majority,signer3-F,ڈوسے.MP4,ڈوسے,4,4,4,1,0,1,ڈ و س پ,front
+T,True,one frame,signer4-L,تخلیق.MP4,تخلیق,5,5,5,3,0,1,ز پ ڈ ی ق,tilted
+T,True,average,signer4-L,تخلیق.MP4,تخلیق,5,5,5,2,0,1,ز پ ل ی ق,tilted
+T,True,majority,signer4-L,تخلیق.MP4,تخلیق,5,5,5,2,0,1,ز پ ل ی ق,tilted
+T,True,one frame,signer4-L,ذرات.MP4,ذرات,4,4,4,2,0,1,ر ر ا د,tilted
+T,True,average,signer4-L,ذرات.MP4,ذرات,4,4,4,2,0,1,ر ر ا د,tilted
+T,True,majority,signer4-L,ذرات.MP4,ذرات,4,4,5,2,3,0,ر ر ا د,tilted
+T,True,one frame,signer4-L,راحت.MP4,راحت,4,3,5,3,4,0,ا ا ز,tilted
+T,True,average,signer4-L,راحت.MP4,راحت,4,3,4,3,2,0,ا گ ذ,tilted
+T,True,majority,signer4-L,راحت.MP4,راحت,4,3,4,3,2,0,ا ا ق,tilted
+T,True,one frame,signer4-L,سروسز.MP4,سروسز,5,5,5,2,0,1,س غ ی س ز,tilted
+T,True,average,signer4-L,سروسز.MP4,سروسز,5,5,5,3,0,1,س غ ی س د,tilted
+T,True,majority,signer4-L,سروسز.MP4,سروسز,5,5,5,2,0,1,س غ ی س ز,tilted
+T,True,one frame,signer4-L,ضلع.MP4,ضلع,3,2,3,2,0,1,ل ق,tilted
+T,True,average,signer4-L,ضلع.MP4,ضلع,3,2,3,1,0,1,ل ع,tilted
+T,True,majority,signer4-L,ضلع.MP4,ضلع,3,2,3,1,0,1,ل ع,tilted
+T,True,one frame,signer4-L,طاقت.MP4,طاقت,4,1,3,4,4,0,و,tilted
+T,True,average,signer4-L,طاقت.MP4,طاقت,4,1,3,3,4,0,ق,tilted
+T,True,majority,signer4-L,طاقت.MP4,طاقت,4,1,4,3,0,1,ق,tilted
+T,True,one frame,signer4-L,ظروف.MP4,ظروف,4,4,4,2,0,1,ظ ذ ی ف,tilted
+T,True,average,signer4-L,ظروف.MP4,ظروف,4,4,4,2,0,1,ظ ذ ی ف,tilted
+T,True,majority,signer4-L,ظروف.MP4,ظروف,4,4,4,2,0,1,ظ ذ ی ف,tilted
+T,True,one frame,signer4-L,غیر حاضر.MP4,غیر حاضر,7,7,7,4,0,1,ق ی ر ق ا ظ ذ,tilted
+T,True,average,signer4-L,غیر حاضر.MP4,غیر حاضر,7,7,7,3,0,1,ق ی ر ق ا ظ ر,tilted
+T,True,majority,signer4-L,غیر حاضر.MP4,غیر حاضر,7,7,7,3,0,1,ق ی ر ق ا ظ ر,tilted
+T,True,one frame,signer4-L,ولید.MP4,ولید,4,4,4,3,4,0,ز ی ل د,tilted
+T,True,average,signer4-L,ولید.MP4,ولید,4,4,4,4,0,1,ز ی ز ت,tilted
+T,True,majority,signer4-L,ولید.MP4,ولید,4,4,4,2,0,1,ل ی د ت,tilted
+T,True,one frame,signer4-L,ڈوسے.MP4,ڈوسے,4,2,4,3,0,1,ی ے,tilted
+T,True,average,signer4-L,ڈوسے.MP4,ڈوسے,4,2,4,4,0,1,ی ص,tilted
+T,True,majority,signer4-L,ڈوسے.MP4,ڈوسے,4,2,3,3,4,0,ی ے,tilted
+T,True,one frame,signer5-R,تخلیق.MP4,تخلیق,5,6,5,4,0,1,د س ا ل ذ ق,tilted
+T,True,average,signer5-R,تخلیق.MP4,تخلیق,5,6,5,3,0,1,ت س گ ل گ ق,tilted
+T,True,majority,signer5-R,تخلیق.MP4,تخلیق,5,6,5,3,0,1,د س ص ل ی ق,tilted
+T,True,one frame,signer5-R,ذرات.MP4,ذرات,4,5,4,2,0,1,ذ ذ ر س ت,tilted
+T,True,average,signer5-R,ذرات.MP4,ذرات,4,5,4,2,0,1,د ذ ر س ت,tilted
+T,True,majority,signer5-R,ذرات.MP4,ذرات,4,5,4,2,0,1,د ذ ر س ت,tilted
+T,True,one frame,signer5-R,ضلع.MP4,ضلع,3,4,3,3,0,1,ظ ڈ ل غ,tilted
+T,True,average,signer5-R,ضلع.MP4,ضلع,3,4,3,3,0,1,ظ ڈ گ ع,tilted
+T,True,majority,signer5-R,ضلع.MP4,ضلع,3,4,3,2,2,0,ظ ڈ ل ع,tilted
+T,True,one frame,signer5-R,طاقت.MP4,طاقت,4,4,4,2,0,1,ط ط ق ق,tilted
+T,True,average,signer5-R,طاقت.MP4,طاقت,4,4,4,2,0,1,ط د ق ق,tilted
+T,True,majority,signer5-R,طاقت.MP4,طاقت,4,4,4,2,0,1,ط ط ق ق,tilted
+T,True,one frame,signer5-R,ظروف.MP4,ظروف,4,4,4,0,0,1,ظ ر و ف,tilted
+T,True,average,signer5-R,ظروف.MP4,ظروف,4,4,4,1,0,1,ث ر و ف,tilted
+T,True,majority,signer5-R,ظروف.MP4,ظروف,4,4,4,1,0,1,ث ر و ف,tilted
+T,True,one frame,signer5-R,غیر حاضر.MP4,غیر حاضر,7,9,7,4,0,1,غ ی ر ذ ت ا ظ ر ذ,tilted
+T,True,average,signer5-R,غیر حاضر.MP4,غیر حاضر,7,9,7,6,0,1,غ ی ذ ذ گ ا ظ ذ ذ,tilted
+T,True,majority,signer5-R,غیر حاضر.MP4,غیر حاضر,7,9,7,4,0,1,غ ی ر ذ گ ا ظ ر ذ,tilted
+T,True,one frame,signer5-R,ڈوسے.MP4,ڈوسے,4,3,4,1,0,1,ڈ و ے,tilted
+T,True,average,signer5-R,ڈوسے.MP4,ڈوسے,4,3,4,1,0,1,ڈ و ے,tilted
+T,True,majority,signer5-R,ڈوسے.MP4,ڈوسے,4,3,4,1,0,1,ڈ و ے,tilted
+T+K,False,one frame,signer1-F,تخلیق.MP4,تخلیق,5,6,5,2,0,1,ت ح ء ل ی ق,front
+T+K,False,average,signer1-F,تخلیق.MP4,تخلیق,5,6,5,3,0,1,ت ح ل ل ی پ,front
+T+K,False,majority,signer1-F,تخلیق.MP4,تخلیق,5,6,5,2,0,1,ت ح ء ل ی ق,front
+T+K,False,one frame,signer1-F,ذرات.MP4,ذرات,4,5,4,1,0,1,ذ ت ر ا ت,front
+T+K,False,average,signer1-F,ذرات.MP4,ذرات,4,5,4,1,0,1,ذ ت ر ا ت,front
+T+K,False,majority,signer1-F,ذرات.MP4,ذرات,4,5,4,1,0,1,ذ ذ ر ا ت,front
+T+K,False,one frame,signer1-F,راحت.MP4,راحت,4,5,4,1,0,1,ر ا ا ح ت,front
+T+K,False,average,signer1-F,راحت.MP4,راحت,4,5,4,2,0,1,ر ا ز گ ت,front
+T+K,False,majority,signer1-F,راحت.MP4,راحت,4,5,4,2,2,0,ر ا ا گ ت,front
+T+K,False,one frame,signer1-F,سروسز.MP4,سروسز,5,5,5,1,0,1,س ر و س د,front
+T+K,False,average,signer1-F,سروسز.MP4,سروسز,5,5,5,1,0,1,س ر و س د,front
+T+K,False,majority,signer1-F,سروسز.MP4,سروسز,5,5,5,1,0,1,س ر و س د,front
+T+K,False,one frame,signer1-F,ضلع.MP4,ضلع,3,3,3,1,0,1,ض ل ق,front
+T+K,False,average,signer1-F,ضلع.MP4,ضلع,3,3,3,1,0,1,ض ل ق,front
+T+K,False,majority,signer1-F,ضلع.MP4,ضلع,3,3,3,1,0,1,ض ل ق,front
+T+K,False,one frame,signer1-F,طاقت.MP4,طاقت,4,6,4,3,0,1,ط ط ز ق ت ز,front
+T+K,False,average,signer1-F,طاقت.MP4,طاقت,4,6,4,3,0,1,ط ط ز ق ت ت,front
+T+K,False,majority,signer1-F,طاقت.MP4,طاقت,4,6,4,3,0,1,ط ط ز ق ت ت,front
+T+K,False,one frame,signer1-F,ظروف.MP4,ظروف,4,5,4,1,0,1,ظ ر و و ف,front
+T+K,False,average,signer1-F,ظروف.MP4,ظروف,4,5,4,1,0,1,ظ ر و و ف,front
+T+K,False,majority,signer1-F,ظروف.MP4,ظروف,4,5,4,1,0,1,ظ ر و و ف,front
+T+K,False,one frame,signer1-F,غیر حاضر.MP4,غیر حاضر,7,9,7,4,0,1,غ ر ر ت ا ا ض ک ر,front
+T+K,False,average,signer1-F,غیر حاضر.MP4,غیر حاضر,7,9,7,4,0,1,غ ت ر ز ا ا ض ر ر,front
+T+K,False,majority,signer1-F,غیر حاضر.MP4,غیر حاضر,7,9,7,3,0,1,غ ر ر ح ا ا ض ر ر,front
+T+K,False,one frame,signer1-F,ولید.MP4,ولید,4,7,4,3,0,1,و و ل ی ی د د,front
+T+K,False,average,signer1-F,ولید.MP4,ولید,4,7,4,3,0,1,و و ل ث ی د د,front
+T+K,False,majority,signer1-F,ولید.MP4,ولید,4,7,4,3,0,1,و و ل ی ی د د,front
+T+K,False,one frame,signer1-F,ڈوسے.MP4,ڈوسے,4,4,4,1,0,1,ڈ س س ے,front
+T+K,False,average,signer1-F,ڈوسے.MP4,ڈوسے,4,4,4,1,0,1,ڈ س س ے,front
+T+K,False,majority,signer1-F,ڈوسے.MP4,ڈوسے,4,4,4,1,0,1,ڈ س س ے,front
+T+K,False,one frame,signer2-F,تخلیق.MP4,تخلیق,5,5,5,1,0,1,ت ء ل ی ق,front
+T+K,False,average,signer2-F,تخلیق.MP4,تخلیق,5,5,5,1,0,1,ت ء ل ی ق,front
+T+K,False,majority,signer2-F,تخلیق.MP4,تخلیق,5,5,5,1,0,1,ت ء ل ی ق,front
+T+K,False,one frame,signer2-F,ذرات.MP4,ذرات,4,4,4,0,0,1,ذ ر ا ت,front
+T+K,False,average,signer2-F,ذرات.MP4,ذرات,4,4,4,0,0,1,ذ ر ا ت,front
+T+K,False,majority,signer2-F,ذرات.MP4,ذرات,4,4,4,0,0,1,ذ ر ا ت,front
+T+K,False,one frame,signer2-F,راحت.MP4,راحت,4,5,4,2,0,1,ر ا س ت ت,front
+T+K,False,average,signer2-F,راحت.MP4,راحت,4,5,4,2,0,1,ر ا گ ت ت,front
+T+K,False,majority,signer2-F,راحت.MP4,راحت,4,5,4,2,2,0,ر ا گ ت ت,front
+T+K,False,one frame,signer2-F,سروسز.MP4,سروسز,5,4,5,1,0,1,ر و س ز,front
+T+K,False,average,signer2-F,سروسز.MP4,سروسز,5,4,5,3,0,1,ذ و س ت,front
+T+K,False,majority,signer2-F,سروسز.MP4,سروسز,5,4,5,1,0,1,ر و س ز,front
+T+K,False,one frame,signer2-F,ضلع.MP4,ضلع,3,4,3,1,0,1,ض ض ل ع,front
+T+K,False,average,signer2-F,ضلع.MP4,ضلع,3,4,3,1,0,1,ض ض ل ع,front
+T+K,False,majority,signer2-F,ضلع.MP4,ضلع,3,4,3,1,0,1,ض ض ل ع,front
+T+K,False,one frame,signer2-F,طاقت.MP4,طاقت,4,5,4,1,0,1,ط ا گ ق ت,front
+T+K,False,average,signer2-F,طاقت.MP4,طاقت,4,5,4,1,0,1,ط ا گ ق ت,front
+T+K,False,majority,signer2-F,طاقت.MP4,طاقت,4,5,4,1,0,1,ط ا گ ق ت,front
+T+K,False,one frame,signer2-F,ظروف.MP4,ظروف,4,3,4,1,0,1,ر و ف,front
+T+K,False,average,signer2-F,ظروف.MP4,ظروف,4,3,4,1,0,1,ر و ف,front
+T+K,False,majority,signer2-F,ظروف.MP4,ظروف,4,3,4,1,0,1,ر و ف,front
+T+K,False,one frame,signer2-F,غیر حاضر.MP4,غیر حاضر,7,6,7,4,0,1,غ و ذ ا ا ر,front
+T+K,False,average,signer2-F,غیر حاضر.MP4,غیر حاضر,7,6,7,4,0,1,ح و ح ا ا ر,front
+T+K,False,majority,signer2-F,غیر حاضر.MP4,غیر حاضر,7,6,7,5,0,1,ح و ت ا ا ر,front
+T+K,False,one frame,signer2-F,ولید.MP4,ولید,4,4,4,1,0,1,و ل ث د,front
+T+K,False,average,signer2-F,ولید.MP4,ولید,4,4,4,1,0,1,و ل ث د,front
+T+K,False,majority,signer2-F,ولید.MP4,ولید,4,4,4,1,0,1,و ل ث د,front
+T+K,False,one frame,signer2-F,ڈوسے.MP4,ڈوسے,4,6,4,2,0,1,ڈ ڈ و س ے ے,front
+T+K,False,average,signer2-F,ڈوسے.MP4,ڈوسے,4,6,4,2,0,1,ڈ ڈ و س ے ے,front
+T+K,False,majority,signer2-F,ڈوسے.MP4,ڈوسے,4,6,4,2,0,1,ڈ ڈ و س ے ے,front
+T+K,False,one frame,signer3-F,تخلیق.MP4,تخلیق,5,7,5,5,0,1,ص ل ز ی ی ق ع,front
+T+K,False,average,signer3-F,تخلیق.MP4,تخلیق,5,7,5,5,0,1,گ ص ز د ی ق ق,front
+T+K,False,majority,signer3-F,تخلیق.MP4,تخلیق,5,7,5,5,0,1,ص ل ز ی ی ق ق,front
+T+K,False,one frame,signer3-F,ذرات.MP4,ذرات,4,5,4,2,0,1,ذ ذ ذ ا ت,front
+T+K,False,average,signer3-F,ذرات.MP4,ذرات,4,5,4,2,0,1,ذ ذ ت ا ت,front
+T+K,False,majority,signer3-F,ذرات.MP4,ذرات,4,5,4,2,0,1,ذ ذ ت ا ت,front
+T+K,False,one frame,signer3-F,راحت.MP4,راحت,4,6,4,3,0,1,ر ا گ ت ت ا,front
+T+K,False,average,signer3-F,راحت.MP4,راحت,4,6,4,2,0,1,ر ا ح ت ت س,front
+T+K,False,majority,signer3-F,راحت.MP4,راحت,4,6,4,3,2,0,ر ا گ ت ت س,front
+T+K,False,one frame,signer3-F,سروسز.MP4,سروسز,5,4,5,2,0,1,س ر س ت,front
+T+K,False,average,signer3-F,سروسز.MP4,سروسز,5,4,5,2,0,1,س ر س س,front
+T+K,False,majority,signer3-F,سروسز.MP4,سروسز,5,4,5,2,0,1,س ر س س,front
+T+K,False,one frame,signer3-F,ضلع.MP4,ضلع,3,4,3,2,0,1,ظ ع ل ع,front
+T+K,False,average,signer3-F,ضلع.MP4,ضلع,3,4,3,2,0,1,ظ ل ل ع,front
+T+K,False,majority,signer3-F,ضلع.MP4,ضلع,3,4,3,2,2,0,ظ ع ل ع,front
+T+K,False,one frame,signer3-F,طاقت.MP4,طاقت,4,5,4,3,0,1,ط ا گ چ س,front
+T+K,False,average,signer3-F,طاقت.MP4,طاقت,4,5,4,2,0,1,ط ا ت ق س,front
+T+K,False,majority,signer3-F,طاقت.MP4,طاقت,4,5,4,2,0,1,ط ا ت ق س,front
+T+K,False,one frame,signer3-F,ظروف.MP4,ظروف,4,7,4,3,0,1,د ظ ر و و ف ف,front
+T+K,False,average,signer3-F,ظروف.MP4,ظروف,4,7,4,4,0,1,ز ض ر و و ث ف,front
+T+K,False,majority,signer3-F,ظروف.MP4,ظروف,4,7,4,4,0,1,ڈ ض ر و و ف ف,front
+T+K,False,one frame,signer3-F,غیر حاضر.MP4,غیر حاضر,7,8,7,4,0,1,غ ر ح ح ا ی ظ ر,front
+T+K,False,average,signer3-F,غیر حاضر.MP4,غیر حاضر,7,8,7,5,0,1,ع ر ح ح ا ی ظ ر,front
+T+K,False,majority,signer3-F,غیر حاضر.MP4,غیر حاضر,7,8,7,5,0,1,ع ر ح ح ا ی ظ ر,front
+T+K,False,one frame,signer3-F,ولید.MP4,ولید,4,6,4,2,0,1,و ل ث ی و د,front
+T+K,False,average,signer3-F,ولید.MP4,ولید,4,6,4,3,0,1,و گ ث ی ی د,front
+T+K,False,majority,signer3-F,ولید.MP4,ولید,4,6,4,2,0,1,و ل ل ی ی د,front
+T+K,False,one frame,signer3-F,ڈوسے.MP4,ڈوسے,4,4,4,0,0,1,ڈ و س ے,front
+T+K,False,average,signer3-F,ڈوسے.MP4,ڈوسے,4,4,4,0,0,1,ڈ و س ے,front
+T+K,False,majority,signer3-F,ڈوسے.MP4,ڈوسے,4,4,4,0,0,1,ڈ و س ے,front
+T+K,False,one frame,signer4-L,تخلیق.MP4,تخلیق,5,5,5,1,0,1,ت خ ز ی ق,tilted
+T+K,False,average,signer4-L,تخلیق.MP4,تخلیق,5,5,5,0,0,1,ت خ ل ی ق,tilted
+T+K,False,majority,signer4-L,تخلیق.MP4,تخلیق,5,5,5,0,0,1,ت خ ل ی ق,tilted
+T+K,False,one frame,signer4-L,ذرات.MP4,ذرات,4,4,4,2,0,1,ر ر ا ز,tilted
+T+K,False,average,signer4-L,ذرات.MP4,ذرات,4,4,4,1,0,1,ر ر ا ت,tilted
+T+K,False,majority,signer4-L,ذرات.MP4,ذرات,4,4,4,1,0,1,ر ر ا ت,tilted
+T+K,False,one frame,signer4-L,راحت.MP4,راحت,4,3,4,2,0,1,ا ا ت,tilted
+T+K,False,average,signer4-L,راحت.MP4,راحت,4,3,4,2,0,1,ا ز ت,tilted
+T+K,False,majority,signer4-L,راحت.MP4,راحت,4,3,4,2,2,0,ا ا ت,tilted
+T+K,False,one frame,signer4-L,سروسز.MP4,سروسز,5,5,5,2,0,1,س غ ی س ز,tilted
+T+K,False,average,signer4-L,سروسز.MP4,سروسز,5,5,5,2,0,1,س غ ی س ز,tilted
+T+K,False,majority,signer4-L,سروسز.MP4,سروسز,5,5,12,3,11,0,ی غ ی س ز,tilted
+T+K,False,one frame,signer4-L,ضلع.MP4,ضلع,3,2,3,1,0,1,ل ع,tilted
+T+K,False,average,signer4-L,ضلع.MP4,ضلع,3,2,3,1,0,1,ل ع,tilted
+T+K,False,majority,signer4-L,ضلع.MP4,ضلع,3,2,3,1,0,1,ل ع,tilted
+T+K,False,one frame,signer4-L,طاقت.MP4,طاقت,4,1,3,3,4,0,ت,tilted
+T+K,False,average,signer4-L,طاقت.MP4,طاقت,4,1,3,3,4,0,ق,tilted
+T+K,False,majority,signer4-L,طاقت.MP4,طاقت,4,1,4,3,0,1,ق,tilted
+T+K,False,one frame,signer4-L,ظروف.MP4,ظروف,4,4,4,1,0,1,ظ ر ی ف,tilted
+T+K,False,average,signer4-L,ظروف.MP4,ظروف,4,4,4,2,0,1,ظ ذ ی ف,tilted
+T+K,False,majority,signer4-L,ظروف.MP4,ظروف,4,4,4,2,0,1,ظ ذ ی ف,tilted
+T+K,False,one frame,signer4-L,غیر حاضر.MP4,غیر حاضر,7,7,7,0,0,1,غ ی ر ح ا ض ر,tilted
+T+K,False,average,signer4-L,غیر حاضر.MP4,غیر حاضر,7,7,7,2,0,1,غ ی ب ح ا ز ر,tilted
+T+K,False,majority,signer4-L,غیر حاضر.MP4,غیر حاضر,7,7,7,0,0,1,غ ی ر ح ا ض ر,tilted
+T+K,False,one frame,signer4-L,ولید.MP4,ولید,4,4,4,3,4,0,ز ی ز د,tilted
+T+K,False,average,signer4-L,ولید.MP4,ولید,4,4,4,3,4,0,ز ی د ع,tilted
+T+K,False,majority,signer4-L,ولید.MP4,ولید,4,4,4,2,0,1,ل ی د د,tilted
+T+K,False,one frame,signer4-L,ڈوسے.MP4,ڈوسے,4,2,4,2,0,1,و ے,tilted
+T+K,False,average,signer4-L,ڈوسے.MP4,ڈوسے,4,2,4,3,0,1,و ص,tilted
+T+K,False,majority,signer4-L,ڈوسے.MP4,ڈوسے,4,2,4,2,0,1,و ے,tilted
+T+K,False,one frame,signer5-R,تخلیق.MP4,تخلیق,5,6,5,4,0,1,ز ی ا ل د ق,tilted
+T+K,False,average,signer5-R,تخلیق.MP4,تخلیق,5,6,5,4,0,1,ز س د ل گ ق,tilted
+T+K,False,majority,signer5-R,تخلیق.MP4,تخلیق,5,6,5,3,0,1,ز ی د ل ی ق,tilted
+T+K,False,one frame,signer5-R,ذرات.MP4,ذرات,4,5,4,1,0,1,ذ ذ ر ا ت,tilted
+T+K,False,average,signer5-R,ذرات.MP4,ذرات,4,5,4,1,0,1,د ذ ر ا ت,tilted
+T+K,False,majority,signer5-R,ذرات.MP4,ذرات,4,5,4,1,0,1,د ذ ر ا ت,tilted
+T+K,False,one frame,signer5-R,ضلع.MP4,ضلع,3,4,3,2,0,1,ض ڈ ل غ,tilted
+T+K,False,average,signer5-R,ضلع.MP4,ضلع,3,4,3,3,0,1,ض ڈ ز غ,tilted
+T+K,False,majority,signer5-R,ضلع.MP4,ضلع,3,4,3,2,0,1,ض ل ل غ,tilted
+T+K,False,one frame,signer5-R,طاقت.MP4,طاقت,4,4,4,2,4,0,ط ط ق ء,tilted
+T+K,False,average,signer5-R,طاقت.MP4,طاقت,4,4,4,2,0,1,ط د ق ء,tilted
+T+K,False,majority,signer5-R,طاقت.MP4,طاقت,4,4,4,2,0,1,ط ط ق ء,tilted
+T+K,False,one frame,signer5-R,ظروف.MP4,ظروف,4,4,4,0,0,1,ظ ر و ف,tilted
+T+K,False,average,signer5-R,ظروف.MP4,ظروف,4,4,4,0,0,1,ظ ر و ف,tilted
+T+K,False,majority,signer5-R,ظروف.MP4,ظروف,4,4,4,0,0,1,ظ ر و ف,tilted
+T+K,False,one frame,signer5-R,غیر حاضر.MP4,غیر حاضر,7,9,7,4,0,1,غ ی ر ذ ح ا ر ذ ذ,tilted
+T+K,False,average,signer5-R,غیر حاضر.MP4,غیر حاضر,7,9,7,3,0,1,غ ی ر ذ ح ا ظ ر ذ,tilted
+T+K,False,majority,signer5-R,غیر حاضر.MP4,غیر حاضر,7,9,7,4,0,1,غ ی ر ذ ح ا ر ذ ذ,tilted
+T+K,False,one frame,signer5-R,ڈوسے.MP4,ڈوسے,4,3,4,1,0,1,ڈ و ے,tilted
+T+K,False,average,signer5-R,ڈوسے.MP4,ڈوسے,4,3,4,1,0,1,ڈ و ے,tilted
+T+K,False,majority,signer5-R,ڈوسے.MP4,ڈوسے,4,3,4,1,0,1,ڈ و ے,tilted
+T+K,True,one frame,signer1-F,تخلیق.MP4,تخلیق,5,6,5,2,0,1,ت ح ء ل ی ق,front
+T+K,True,average,signer1-F,تخلیق.MP4,تخلیق,5,6,5,3,0,1,ت ح ل ل ی پ,front
+T+K,True,majority,signer1-F,تخلیق.MP4,تخلیق,5,6,5,2,0,1,ت ح ء ل ی ق,front
+T+K,True,one frame,signer1-F,ذرات.MP4,ذرات,4,5,4,1,0,1,ذ ر ر ا ت,front
+T+K,True,average,signer1-F,ذرات.MP4,ذرات,4,5,4,1,0,1,ذ ک ر ا ت,front
+T+K,True,majority,signer1-F,ذرات.MP4,ذرات,4,5,4,1,0,1,ذ ذ ر ا ت,front
+T+K,True,one frame,signer1-F,راحت.MP4,راحت,4,5,4,1,0,1,ر ا ا ح ت,front
+T+K,True,average,signer1-F,راحت.MP4,راحت,4,5,4,2,0,1,ر ا ز گ ت,front
+T+K,True,majority,signer1-F,راحت.MP4,راحت,4,5,4,2,2,0,ر ا ا گ ت,front
+T+K,True,one frame,signer1-F,سروسز.MP4,سروسز,5,5,5,1,0,1,س ر و س د,front
+T+K,True,average,signer1-F,سروسز.MP4,سروسز,5,5,5,1,0,1,س ر و س د,front
+T+K,True,majority,signer1-F,سروسز.MP4,سروسز,5,5,5,1,0,1,س ر و س د,front
+T+K,True,one frame,signer1-F,ضلع.MP4,ضلع,3,3,3,0,0,1,ض ل ع,front
+T+K,True,average,signer1-F,ضلع.MP4,ضلع,3,3,3,1,0,1,ض ل ق,front
+T+K,True,majority,signer1-F,ضلع.MP4,ضلع,3,3,3,1,0,1,ض ل ق,front
+T+K,True,one frame,signer1-F,طاقت.MP4,طاقت,4,6,4,3,0,1,ط ط ز ق ت ز,front
+T+K,True,average,signer1-F,طاقت.MP4,طاقت,4,6,4,3,0,1,ط ط ز ق ت ت,front
+T+K,True,majority,signer1-F,طاقت.MP4,طاقت,4,6,4,3,0,1,ط ط ز ق ت ت,front
+T+K,True,one frame,signer1-F,ظروف.MP4,ظروف,4,5,4,1,0,1,ظ ر و و ف,front
+T+K,True,average,signer1-F,ظروف.MP4,ظروف,4,5,4,1,0,1,ظ ر و و ف,front
+T+K,True,majority,signer1-F,ظروف.MP4,ظروف,4,5,4,1,0,1,ظ ر و و ف,front
+T+K,True,one frame,signer1-F,غیر حاضر.MP4,غیر حاضر,7,9,7,4,0,1,غ ر ر ت ا ا ض ک ر,front
+T+K,True,average,signer1-F,غیر حاضر.MP4,غیر حاضر,7,9,7,4,0,1,غ ذ ر ز ا ا ض ر ر,front
+T+K,True,majority,signer1-F,غیر حاضر.MP4,غیر حاضر,7,9,7,3,0,1,غ ر ر ح ا ا ض ر ر,front
+T+K,True,one frame,signer1-F,ولید.MP4,ولید,4,7,4,3,0,1,و و ل ی ی د د,front
+T+K,True,average,signer1-F,ولید.MP4,ولید,4,7,4,3,0,1,و و ل ث ی د د,front
+T+K,True,majority,signer1-F,ولید.MP4,ولید,4,7,4,3,0,1,و و ل ی ی د د,front
+T+K,True,one frame,signer1-F,ڈوسے.MP4,ڈوسے,4,4,4,1,0,1,ڈ س س ے,front
+T+K,True,average,signer1-F,ڈوسے.MP4,ڈوسے,4,4,4,1,0,1,ڈ س س ے,front
+T+K,True,majority,signer1-F,ڈوسے.MP4,ڈوسے,4,4,4,1,0,1,ڈ س س ے,front
+T+K,True,one frame,signer2-F,تخلیق.MP4,تخلیق,5,5,5,1,0,1,ت ء ل ی ق,front
+T+K,True,average,signer2-F,تخلیق.MP4,تخلیق,5,5,5,1,0,1,ت گ ل ی ق,front
+T+K,True,majority,signer2-F,تخلیق.MP4,تخلیق,5,5,5,1,0,1,ت ء ل ی ق,front
+T+K,True,one frame,signer2-F,ذرات.MP4,ذرات,4,4,4,0,0,1,ذ ر ا ت,front
+T+K,True,average,signer2-F,ذرات.MP4,ذرات,4,4,4,0,0,1,ذ ر ا ت,front
+T+K,True,majority,signer2-F,ذرات.MP4,ذرات,4,4,4,0,0,1,ذ ر ا ت,front
+T+K,True,one frame,signer2-F,راحت.MP4,راحت,4,5,4,2,0,1,ر ا س ت ت,front
+T+K,True,average,signer2-F,راحت.MP4,راحت,4,5,4,2,0,1,ر ا گ ت ت,front
+T+K,True,majority,signer2-F,راحت.MP4,راحت,4,5,4,2,2,0,ر ا گ ت ت,front
+T+K,True,one frame,signer2-F,سروسز.MP4,سروسز,5,4,5,1,0,1,ر و س ز,front
+T+K,True,average,signer2-F,سروسز.MP4,سروسز,5,4,5,2,0,1,ر و س ت,front
+T+K,True,majority,signer2-F,سروسز.MP4,سروسز,5,4,5,1,0,1,ر و س ز,front
+T+K,True,one frame,signer2-F,ضلع.MP4,ضلع,3,4,3,1,0,1,ض ض ل ع,front
+T+K,True,average,signer2-F,ضلع.MP4,ضلع,3,4,3,1,0,1,ض ض ل ع,front
+T+K,True,majority,signer2-F,ضلع.MP4,ضلع,3,4,3,1,0,1,ض ض ل ع,front
+T+K,True,one frame,signer2-F,طاقت.MP4,طاقت,4,5,4,1,0,1,ط ا گ ق ت,front
+T+K,True,average,signer2-F,طاقت.MP4,طاقت,4,5,4,1,0,1,ط ا پ ق ت,front
+T+K,True,majority,signer2-F,طاقت.MP4,طاقت,4,5,4,1,0,1,ط ا گ ق ت,front
+T+K,True,one frame,signer2-F,ظروف.MP4,ظروف,4,3,4,1,0,1,ر و ف,front
+T+K,True,average,signer2-F,ظروف.MP4,ظروف,4,3,4,1,0,1,ر و ف,front
+T+K,True,majority,signer2-F,ظروف.MP4,ظروف,4,3,4,1,0,1,ر و ف,front
+T+K,True,one frame,signer2-F,غیر حاضر.MP4,غیر حاضر,7,6,7,4,0,1,غ و ذ ا ا ر,front
+T+K,True,average,signer2-F,غیر حاضر.MP4,غیر حاضر,7,6,7,4,0,1,ح و ح ا ا ر,front
+T+K,True,majority,signer2-F,غیر حاضر.MP4,غیر حاضر,7,6,7,5,0,1,ح و ذ ا ا ر,front
+T+K,True,one frame,signer2-F,ولید.MP4,ولید,4,4,4,1,0,1,و ل ث د,front
+T+K,True,average,signer2-F,ولید.MP4,ولید,4,4,4,1,0,1,و ل ث د,front
+T+K,True,majority,signer2-F,ولید.MP4,ولید,4,4,4,1,0,1,و ل ث د,front
+T+K,True,one frame,signer2-F,ڈوسے.MP4,ڈوسے,4,6,4,2,0,1,ڈ ڈ و س ے ے,front
+T+K,True,average,signer2-F,ڈوسے.MP4,ڈوسے,4,6,4,3,0,1,ڈ ڈ و ا ے ے,front
+T+K,True,majority,signer2-F,ڈوسے.MP4,ڈوسے,4,6,4,2,0,1,ڈ ڈ و س ے ے,front
+T+K,True,one frame,signer3-F,تخلیق.MP4,تخلیق,5,7,5,5,0,1,ص ص ز ی ی ق پ,front
+T+K,True,average,signer3-F,تخلیق.MP4,تخلیق,5,7,5,5,0,1,ز ص ز د ی ق ق,front
+T+K,True,majority,signer3-F,تخلیق.MP4,تخلیق,5,7,7,5,6,0,ص ص ز ی ی ق ق,front
+T+K,True,one frame,signer3-F,ذرات.MP4,ذرات,4,5,4,2,0,1,ذ ذ ذ ا ت,front
+T+K,True,average,signer3-F,ذرات.MP4,ذرات,4,5,4,2,0,1,ذ ذ ت ا ت,front
+T+K,True,majority,signer3-F,ذرات.MP4,ذرات,4,5,4,2,0,1,ذ ذ ت ا ت,front
+T+K,True,one frame,signer3-F,راحت.MP4,راحت,4,6,4,3,0,1,ر ا گ ت ت ا,front
+T+K,True,average,signer3-F,راحت.MP4,راحت,4,6,4,3,0,1,ر ا گ ت ت س,front
+T+K,True,majority,signer3-F,راحت.MP4,راحت,4,6,4,3,2,0,ر ا گ ت ت س,front
+T+K,True,one frame,signer3-F,سروسز.MP4,سروسز,5,4,5,2,0,1,س ر س ت,front
+T+K,True,average,signer3-F,سروسز.MP4,سروسز,5,4,5,2,0,1,س ر س س,front
+T+K,True,majority,signer3-F,سروسز.MP4,سروسز,5,4,5,2,0,1,س ر س س,front
+T+K,True,one frame,signer3-F,ضلع.MP4,ضلع,3,4,3,2,0,1,ظ د ل ع,front
+T+K,True,average,signer3-F,ضلع.MP4,ضلع,3,4,3,2,0,1,ظ ل ل ع,front
+T+K,True,majority,signer3-F,ضلع.MP4,ضلع,3,4,3,2,2,0,ظ ل ل ع,front
+T+K,True,one frame,signer3-F,طاقت.MP4,طاقت,4,5,4,3,0,1,ط ا گ چ س,front
+T+K,True,average,signer3-F,طاقت.MP4,طاقت,4,5,4,2,0,1,ط ا ت ق س,front
+T+K,True,majority,signer3-F,طاقت.MP4,طاقت,4,5,4,2,0,1,ط ا گ ق س,front
+T+K,True,one frame,signer3-F,ظروف.MP4,ظروف,4,7,4,4,0,1,د ض ر و و ف ف,front
+T+K,True,average,signer3-F,ظروف.MP4,ظروف,4,7,4,4,0,1,ط ض ر و و ث ف,front
+T+K,True,majority,signer3-F,ظروف.MP4,ظروف,4,7,4,4,0,1,ح ض ر و و ف ف,front
+T+K,True,one frame,signer3-F,غیر حاضر.MP4,غیر حاضر,7,8,7,3,0,1,غ ر ح ح ا ی ض ر,front
+T+K,True,average,signer3-F,غیر حاضر.MP4,غیر حاضر,7,8,7,5,0,1,ع ر ح ح ا ی ظ ر,front
+T+K,True,majority,signer3-F,غیر حاضر.MP4,غیر حاضر,7,8,7,4,0,1,غ ر ح گ ا ی ظ ر,front
+T+K,True,one frame,signer3-F,ولید.MP4,ولید,4,6,4,2,0,1,و ل ث ی و د,front
+T+K,True,average,signer3-F,ولید.MP4,ولید,4,6,4,3,0,1,و د ث ی و د,front
+T+K,True,majority,signer3-F,ولید.MP4,ولید,4,6,4,2,0,1,و ل ل ی ی د,front
+T+K,True,one frame,signer3-F,ڈوسے.MP4,ڈوسے,4,4,4,0,0,1,ڈ و س ے,front
+T+K,True,average,signer3-F,ڈوسے.MP4,ڈوسے,4,4,4,0,0,1,ڈ و س ے,front
+T+K,True,majority,signer3-F,ڈوسے.MP4,ڈوسے,4,4,4,0,0,1,ڈ و س ے,front
+T+K,True,one frame,signer4-L,تخلیق.MP4,تخلیق,5,5,5,1,0,1,ت خ ز ی ق,tilted
+T+K,True,average,signer4-L,تخلیق.MP4,تخلیق,5,5,5,0,0,1,ت خ ل ی ق,tilted
+T+K,True,majority,signer4-L,تخلیق.MP4,تخلیق,5,5,5,0,0,1,ت خ ل ی ق,tilted
+T+K,True,one frame,signer4-L,ذرات.MP4,ذرات,4,4,4,2,0,1,ر ر ا ز,tilted
+T+K,True,average,signer4-L,ذرات.MP4,ذرات,4,4,4,2,0,1,ر ر ا ز,tilted
+T+K,True,majority,signer4-L,ذرات.MP4,ذرات,4,4,5,2,3,0,ر ر ا ز,tilted
+T+K,True,one frame,signer4-L,راحت.MP4,راحت,4,3,4,2,2,0,ا ا ت,tilted
+T+K,True,average,signer4-L,راحت.MP4,راحت,4,3,4,2,0,1,ا ز ت,tilted
+T+K,True,majority,signer4-L,راحت.MP4,راحت,4,3,4,2,2,0,ا ا ت,tilted
+T+K,True,one frame,signer4-L,سروسز.MP4,سروسز,5,5,5,2,0,1,س غ ی س ز,tilted
+T+K,True,average,signer4-L,سروسز.MP4,سروسز,5,5,5,2,0,1,س غ ی س ز,tilted
+T+K,True,majority,signer4-L,سروسز.MP4,سروسز,5,5,5,2,0,1,س غ ی س ز,tilted
+T+K,True,one frame,signer4-L,ضلع.MP4,ضلع,3,2,3,2,0,1,ل ق,tilted
+T+K,True,average,signer4-L,ضلع.MP4,ضلع,3,2,3,1,0,1,ل ع,tilted
+T+K,True,majority,signer4-L,ضلع.MP4,ضلع,3,2,3,1,0,1,ل ع,tilted
+T+K,True,one frame,signer4-L,طاقت.MP4,طاقت,4,1,3,4,4,0,ع,tilted
+T+K,True,average,signer4-L,طاقت.MP4,طاقت,4,1,3,4,4,0,ع,tilted
+T+K,True,majority,signer4-L,طاقت.MP4,طاقت,4,1,3,4,4,0,ع,tilted
+T+K,True,one frame,signer4-L,ظروف.MP4,ظروف,4,4,4,1,0,1,ظ ر ی ف,tilted
+T+K,True,average,signer4-L,ظروف.MP4,ظروف,4,4,4,2,0,1,ظ ذ ی ف,tilted
+T+K,True,majority,signer4-L,ظروف.MP4,ظروف,4,4,4,2,0,1,ظ ذ ی ف,tilted
+T+K,True,one frame,signer4-L,غیر حاضر.MP4,غیر حاضر,7,7,7,1,0,1,غ ی ر ح ا ض ب,tilted
+T+K,True,average,signer4-L,غیر حاضر.MP4,غیر حاضر,7,7,7,1,0,1,غ ی ر ح ا ز ر,tilted
+T+K,True,majority,signer4-L,غیر حاضر.MP4,غیر حاضر,7,7,7,0,0,1,غ ی ر ح ا ض ر,tilted
+T+K,True,one frame,signer4-L,ولید.MP4,ولید,4,4,4,3,4,0,ز ی ز د,tilted
+T+K,True,average,signer4-L,ولید.MP4,ولید,4,4,4,3,4,0,ز ی د ز,tilted
+T+K,True,majority,signer4-L,ولید.MP4,ولید,4,4,4,2,0,1,ل ی د د,tilted
+T+K,True,one frame,signer4-L,ڈوسے.MP4,ڈوسے,4,2,4,2,0,1,و ے,tilted
+T+K,True,average,signer4-L,ڈوسے.MP4,ڈوسے,4,2,4,3,0,1,و ص,tilted
+T+K,True,majority,signer4-L,ڈوسے.MP4,ڈوسے,4,2,4,2,0,1,و ے,tilted
+T+K,True,one frame,signer5-R,تخلیق.MP4,تخلیق,5,6,5,4,0,1,ز س ا ل د ق,tilted
+T+K,True,average,signer5-R,تخلیق.MP4,تخلیق,5,6,5,3,0,1,ت ا ا ل گ ق,tilted
+T+K,True,majority,signer5-R,تخلیق.MP4,تخلیق,5,6,5,3,0,1,ز د ص ل ی ق,tilted
+T+K,True,one frame,signer5-R,ذرات.MP4,ذرات,4,5,4,1,0,1,ذ ذ ر ا ت,tilted
+T+K,True,average,signer5-R,ذرات.MP4,ذرات,4,5,4,1,0,1,د ذ ر ا ت,tilted
+T+K,True,majority,signer5-R,ذرات.MP4,ذرات,4,5,4,1,0,1,د ذ ر ا ت,tilted
+T+K,True,one frame,signer5-R,ضلع.MP4,ضلع,3,4,3,2,0,1,ض ڈ ل غ,tilted
+T+K,True,average,signer5-R,ضلع.MP4,ضلع,3,4,3,3,0,1,ض ڈ ز غ,tilted
+T+K,True,majority,signer5-R,ضلع.MP4,ضلع,3,4,3,2,0,1,ض ل ل غ,tilted
+T+K,True,one frame,signer5-R,طاقت.MP4,طاقت,4,4,4,2,4,0,ط ط ق ق,tilted
+T+K,True,average,signer5-R,طاقت.MP4,طاقت,4,4,4,2,0,1,ط د ق ق,tilted
+T+K,True,majority,signer5-R,طاقت.MP4,طاقت,4,4,4,2,0,1,ط ط ق ق,tilted
+T+K,True,one frame,signer5-R,ظروف.MP4,ظروف,4,4,4,0,0,1,ظ ر و ف,tilted
+T+K,True,average,signer5-R,ظروف.MP4,ظروف,4,4,4,0,0,1,ظ ر و ف,tilted
+T+K,True,majority,signer5-R,ظروف.MP4,ظروف,4,4,4,0,0,1,ظ ر و ف,tilted
+T+K,True,one frame,signer5-R,غیر حاضر.MP4,غیر حاضر,7,9,7,4,0,1,غ ی ر ذ ح ا ر ذ ذ,tilted
+T+K,True,average,signer5-R,غیر حاضر.MP4,غیر حاضر,7,9,7,3,0,1,غ ی ر ذ ح ا ظ ر ذ,tilted
+T+K,True,majority,signer5-R,غیر حاضر.MP4,غیر حاضر,7,9,7,4,0,1,غ ی ر ذ ح ا ر ذ ذ,tilted
+T+K,True,one frame,signer5-R,ڈوسے.MP4,ڈوسے,4,3,4,1,0,1,ڈ و ے,tilted
+T+K,True,average,signer5-R,ڈوسے.MP4,ڈوسے,4,3,4,1,0,1,ڈ و ے,tilted
+T+K,True,majority,signer5-R,ڈوسے.MP4,ڈوسے,4,3,4,1,0,1,ڈ و ے,tilted
+T+S,False,one frame,signer1-F,تخلیق.MP4,تخلیق,5,6,5,3,0,1,ر ح ء ل ی ق,front
+T+S,False,average,signer1-F,تخلیق.MP4,تخلیق,5,6,5,3,0,1,ر ح ء ل ی ق,front
+T+S,False,majority,signer1-F,تخلیق.MP4,تخلیق,5,6,5,3,0,1,ر ح ء ل ی ق,front
+T+S,False,one frame,signer1-F,ذرات.MP4,ذرات,4,5,4,1,0,1,ذ ر ر ا ت,front
+T+S,False,average,signer1-F,ذرات.MP4,ذرات,4,5,4,1,0,1,ذ ر ر ا ت,front
+T+S,False,majority,signer1-F,ذرات.MP4,ذرات,4,5,4,1,0,1,ذ ر ر ا ت,front
+T+S,False,one frame,signer1-F,راحت.MP4,راحت,4,5,4,1,0,1,ر ا ت ح ت,front
+T+S,False,average,signer1-F,راحت.MP4,راحت,4,5,4,1,0,1,ر ا ت ح ت,front
+T+S,False,majority,signer1-F,راحت.MP4,راحت,4,5,4,1,0,1,ر ا ا ح ت,front
+T+S,False,one frame,signer1-F,سروسز.MP4,سروسز,5,5,5,1,0,1,س ر و س د,front
+T+S,False,average,signer1-F,سروسز.MP4,سروسز,5,5,5,1,0,1,س ر و س د,front
+T+S,False,majority,signer1-F,سروسز.MP4,سروسز,5,5,5,0,0,1,س ر و س ز,front
+T+S,False,one frame,signer1-F,ضلع.MP4,ضلع,3,3,3,1,0,1,ض ل ق,front
+T+S,False,average,signer1-F,ضلع.MP4,ضلع,3,3,3,1,0,1,ض ل ق,front
+T+S,False,majority,signer1-F,ضلع.MP4,ضلع,3,3,3,1,0,1,ض ل ق,front
+T+S,False,one frame,signer1-F,طاقت.MP4,طاقت,4,6,4,3,0,1,ڈ د ا ق ت ت,front
+T+S,False,average,signer1-F,طاقت.MP4,طاقت,4,6,4,3,0,1,ڈ ڈ ا ق ت پ,front
+T+S,False,majority,signer1-F,طاقت.MP4,طاقت,4,6,4,3,0,1,ڈ ڈ ا ق ت ت,front
+T+S,False,one frame,signer1-F,ظروف.MP4,ظروف,4,5,4,1,0,1,ظ ر و و ف,front
+T+S,False,average,signer1-F,ظروف.MP4,ظروف,4,5,4,1,0,1,ظ ر و و ف,front
+T+S,False,majority,signer1-F,ظروف.MP4,ظروف,4,5,4,1,0,1,ظ ر و و ف,front
+T+S,False,one frame,signer1-F,غیر حاضر.MP4,غیر حاضر,7,9,7,5,0,1,پ ر ر پ ا ا ض ر ر,front
+T+S,False,average,signer1-F,غیر حاضر.MP4,غیر حاضر,7,9,7,5,0,1,ق ت ر پ ا ا ض ر ر,front
+T+S,False,majority,signer1-F,غیر حاضر.MP4,غیر حاضر,7,9,7,4,0,1,ق ر ر ح ا ا ض ر ر,front
+T+S,False,one frame,signer1-F,ولید.MP4,ولید,4,7,6,3,5,0,و و ل ی ی د د,front
+T+S,False,average,signer1-F,ولید.MP4,ولید,4,7,4,3,0,1,و و ل ی ی د د,front
+T+S,False,majority,signer1-F,ولید.MP4,ولید,4,7,4,3,0,1,و و ل ی ی د د,front
+T+S,False,one frame,signer1-F,ڈوسے.MP4,ڈوسے,4,4,4,1,0,1,ڈ س س ے,front
+T+S,False,average,signer1-F,ڈوسے.MP4,ڈوسے,4,4,4,1,0,1,ڈ س س ے,front
+T+S,False,majority,signer1-F,ڈوسے.MP4,ڈوسے,4,4,4,1,0,1,ڈ س س ے,front
+T+S,False,one frame,signer2-F,تخلیق.MP4,تخلیق,5,5,5,1,0,1,ت ء ل ی ق,front
+T+S,False,average,signer2-F,تخلیق.MP4,تخلیق,5,5,5,1,0,1,ت ء ل ی ق,front
+T+S,False,majority,signer2-F,تخلیق.MP4,تخلیق,5,5,5,1,0,1,ت ء ل ی ق,front
+T+S,False,one frame,signer2-F,ذرات.MP4,ذرات,4,4,4,0,0,1,ذ ر ا ت,front
+T+S,False,average,signer2-F,ذرات.MP4,ذرات,4,4,4,0,0,1,ذ ر ا ت,front
+T+S,False,majority,signer2-F,ذرات.MP4,ذرات,4,4,4,0,0,1,ذ ر ا ت,front
+T+S,False,one frame,signer2-F,راحت.MP4,راحت,4,5,4,2,0,1,ر ا ی ت ت,front
+T+S,False,average,signer2-F,راحت.MP4,راحت,4,5,4,2,0,1,ر ا ی ت پ,front
+T+S,False,majority,signer2-F,راحت.MP4,راحت,4,5,4,2,2,0,ر ا ی ت ت,front
+T+S,False,one frame,signer2-F,سروسز.MP4,سروسز,5,4,4,2,3,0,ر و س پ,front
+T+S,False,average,signer2-F,سروسز.MP4,سروسز,5,4,4,2,4,0,ر و س پ,front
+T+S,False,majority,signer2-F,سروسز.MP4,سروسز,5,4,5,2,0,1,ر و س ت,front
+T+S,False,one frame,signer2-F,ضلع.MP4,ضلع,3,4,3,1,0,1,ض ض ل ع,front
+T+S,False,average,signer2-F,ضلع.MP4,ضلع,3,4,3,1,0,1,ض ض ل ع,front
+T+S,False,majority,signer2-F,ضلع.MP4,ضلع,3,4,3,1,0,1,ض ض ل ع,front
+T+S,False,one frame,signer2-F,طاقت.MP4,طاقت,4,5,4,2,0,1,ط ا ق ق پ,front
+T+S,False,average,signer2-F,طاقت.MP4,طاقت,4,5,4,2,0,1,ط ا ق ق پ,front
+T+S,False,majority,signer2-F,طاقت.MP4,طاقت,4,5,4,2,0,1,ط ا ق ق پ,front
+T+S,False,one frame,signer2-F,ظروف.MP4,ظروف,4,3,4,1,0,1,ر و ف,front
+T+S,False,average,signer2-F,ظروف.MP4,ظروف,4,3,4,1,0,1,ر و ف,front
+T+S,False,majority,signer2-F,ظروف.MP4,ظروف,4,3,4,1,0,1,ر و ف,front
+T+S,False,one frame,signer2-F,غیر حاضر.MP4,غیر حاضر,7,6,7,3,0,1,ق ی ح ا ا ر,front
+T+S,False,average,signer2-F,غیر حاضر.MP4,غیر حاضر,7,6,4,4,5,0,ح ی ک ا ا ر,front
+T+S,False,majority,signer2-F,غیر حاضر.MP4,غیر حاضر,7,6,7,3,0,1,ق ی ح ا ا ر,front
+T+S,False,one frame,signer2-F,ولید.MP4,ولید,4,4,4,1,0,1,و ل ب د,front
+T+S,False,average,signer2-F,ولید.MP4,ولید,4,4,4,1,0,1,و ل ث د,front
+T+S,False,majority,signer2-F,ولید.MP4,ولید,4,4,4,0,0,1,و ل ی د,front
+T+S,False,one frame,signer2-F,ڈوسے.MP4,ڈوسے,4,6,4,2,0,1,ڈ ڈ و س ے ے,front
+T+S,False,average,signer2-F,ڈوسے.MP4,ڈوسے,4,6,4,2,0,1,ڈ ذ و س ے ے,front
+T+S,False,majority,signer2-F,ڈوسے.MP4,ڈوسے,4,6,4,2,0,1,ڈ ڈ و س ے ے,front
+T+S,False,one frame,signer3-F,تخلیق.MP4,تخلیق,5,7,5,4,0,1,ص ع ل ی ی ق پ,front
+T+S,False,average,signer3-F,تخلیق.MP4,تخلیق,5,7,5,3,0,1,ت ع ل ی ی ق ق,front
+T+S,False,majority,signer3-F,تخلیق.MP4,تخلیق,5,7,5,4,0,1,ی ع ل ی ی ق ق,front
+T+S,False,one frame,signer3-F,ذرات.MP4,ذرات,4,5,4,2,0,1,ذ ذ ت ا ت,front
+T+S,False,average,signer3-F,ذرات.MP4,ذرات,4,5,4,2,0,1,ذ ذ ت ا ت,front
+T+S,False,majority,signer3-F,ذرات.MP4,ذرات,4,5,4,2,0,1,ذ ذ ت ا ت,front
+T+S,False,one frame,signer3-F,راحت.MP4,راحت,4,6,4,2,0,1,ر ا ح ت ت ا,front
+T+S,False,average,signer3-F,راحت.MP4,راحت,4,6,4,2,0,1,ر ا ح ت ت ا,front
+T+S,False,majority,signer3-F,راحت.MP4,راحت,4,6,4,2,0,1,ر ا ح ت ت ا,front
+T+S,False,one frame,signer3-F,سروسز.MP4,سروسز,5,4,5,2,0,1,س ر س س,front
+T+S,False,average,signer3-F,سروسز.MP4,سروسز,5,4,5,2,0,1,س ر س س,front
+T+S,False,majority,signer3-F,سروسز.MP4,سروسز,5,4,5,2,0,1,س ر س س,front
+T+S,False,one frame,signer3-F,ضلع.MP4,ضلع,3,4,3,2,0,1,ظ ع ل ع,front
+T+S,False,average,signer3-F,ضلع.MP4,ضلع,3,4,3,2,0,1,ظ ل ل ع,front
+T+S,False,majority,signer3-F,ضلع.MP4,ضلع,3,4,3,2,2,0,ظ ل ل ع,front
+T+S,False,one frame,signer3-F,طاقت.MP4,طاقت,4,5,4,2,0,1,ط ا پ پ ت,front
+T+S,False,average,signer3-F,طاقت.MP4,طاقت,4,5,4,1,0,1,ط ا پ ق ت,front
+T+S,False,majority,signer3-F,طاقت.MP4,طاقت,4,5,4,1,0,1,ط ا ق ق ت,front
+T+S,False,one frame,signer3-F,ظروف.MP4,ظروف,4,7,4,4,0,1,ز ض ر و و ف ف,front
+T+S,False,average,signer3-F,ظروف.MP4,ظروف,4,7,4,4,0,1,گ ض ر و و ث ف,front
+T+S,False,majority,signer3-F,ظروف.MP4,ظروف,4,7,4,4,0,1,ض ض ر و و ف ف,front
+T+S,False,one frame,signer3-F,غیر حاضر.MP4,غیر حاضر,7,8,7,5,0,1,ع ر ح ح ا ی ظ ر,front
+T+S,False,average,signer3-F,غیر حاضر.MP4,غیر حاضر,7,8,7,4,0,1,ق ر ک ح ا ی ض ر,front
+T+S,False,majority,signer3-F,غیر حاضر.MP4,غیر حاضر,7,8,7,4,0,1,ع ر ح ح ا ی ض ر,front
+T+S,False,one frame,signer3-F,ولید.MP4,ولید,4,6,4,3,0,1,و ع ڈ ی ی د,front
+T+S,False,average,signer3-F,ولید.MP4,ولید,4,6,4,3,0,1,و ڈ ڈ ی ی د,front
+T+S,False,majority,signer3-F,ولید.MP4,ولید,4,6,4,2,0,1,و ل ل ی ی د,front
+T+S,False,one frame,signer3-F,ڈوسے.MP4,ڈوسے,4,4,4,0,0,1,ڈ و س ے,front
+T+S,False,average,signer3-F,ڈوسے.MP4,ڈوسے,4,4,4,1,0,1,ڈ و س پ,front
+T+S,False,majority,signer3-F,ڈوسے.MP4,ڈوسے,4,4,4,0,0,1,ڈ و س ے,front
+T+S,False,one frame,signer4-L,تخلیق.MP4,تخلیق,5,5,5,3,0,1,ز پ ڈ ی ق,tilted
+T+S,False,average,signer4-L,تخلیق.MP4,تخلیق,5,5,5,2,0,1,ز پ ل ی ق,tilted
+T+S,False,majority,signer4-L,تخلیق.MP4,تخلیق,5,5,5,2,0,1,ز پ ل ی ق,tilted
+T+S,False,one frame,signer4-L,ذرات.MP4,ذرات,4,4,4,2,0,1,ر ر ا د,tilted
+T+S,False,average,signer4-L,ذرات.MP4,ذرات,4,4,4,2,0,1,ر ر ا د,tilted
+T+S,False,majority,signer4-L,ذرات.MP4,ذرات,4,4,5,2,3,0,ر ر ا د,tilted
+T+S,False,one frame,signer4-L,راحت.MP4,راحت,4,3,4,3,4,0,ا ا ز,tilted
+T+S,False,average,signer4-L,راحت.MP4,راحت,4,3,3,3,4,0,ا س ی,tilted
+T+S,False,majority,signer4-L,راحت.MP4,راحت,4,3,4,3,2,0,ا ا ق,tilted
+T+S,False,one frame,signer4-L,سروسز.MP4,سروسز,5,5,5,2,0,1,س غ ی س ز,tilted
+T+S,False,average,signer4-L,سروسز.MP4,سروسز,5,5,5,2,0,1,س غ ی س ز,tilted
+T+S,False,majority,signer4-L,سروسز.MP4,سروسز,5,5,5,2,0,1,س غ ی س ز,tilted
+T+S,False,one frame,signer4-L,ضلع.MP4,ضلع,3,2,3,2,0,1,ل ق,tilted
+T+S,False,average,signer4-L,ضلع.MP4,ضلع,3,2,3,1,0,1,ل ع,tilted
+T+S,False,majority,signer4-L,ضلع.MP4,ضلع,3,2,3,1,0,1,ل ع,tilted
+T+S,False,one frame,signer4-L,طاقت.MP4,طاقت,4,1,3,3,4,0,ق,tilted
+T+S,False,average,signer4-L,طاقت.MP4,طاقت,4,1,3,3,4,0,ق,tilted
+T+S,False,majority,signer4-L,طاقت.MP4,طاقت,4,1,4,3,0,1,ق,tilted
+T+S,False,one frame,signer4-L,ظروف.MP4,ظروف,4,4,4,1,0,1,ظ ر ی ف,tilted
+T+S,False,average,signer4-L,ظروف.MP4,ظروف,4,4,4,1,0,1,ظ ر ی ف,tilted
+T+S,False,majority,signer4-L,ظروف.MP4,ظروف,4,4,4,1,0,1,ظ ر ی ف,tilted
+T+S,False,one frame,signer4-L,غیر حاضر.MP4,غیر حاضر,7,7,7,3,0,1,ق ی ر ق ا ظ ر,tilted
+T+S,False,average,signer4-L,غیر حاضر.MP4,غیر حاضر,7,7,7,3,0,1,ق ی ر ق ا گ ر,tilted
+T+S,False,majority,signer4-L,غیر حاضر.MP4,غیر حاضر,7,7,7,3,0,1,ق ی ر ق ا ظ ر,tilted
+T+S,False,one frame,signer4-L,ولید.MP4,ولید,4,4,4,2,0,1,ل ی ل د,tilted
+T+S,False,average,signer4-L,ولید.MP4,ولید,4,4,4,3,0,1,ز ی ز د,tilted
+T+S,False,majority,signer4-L,ولید.MP4,ولید,4,4,4,2,0,1,ل ی ل د,tilted
+T+S,False,one frame,signer4-L,ڈوسے.MP4,ڈوسے,4,2,4,3,0,1,ی ے,tilted
+T+S,False,average,signer4-L,ڈوسے.MP4,ڈوسے,4,2,4,4,0,1,ی ص,tilted
+T+S,False,majority,signer4-L,ڈوسے.MP4,ڈوسے,4,2,3,3,4,0,ی ے,tilted
+T+S,False,one frame,signer5-R,تخلیق.MP4,تخلیق,5,6,5,3,0,1,ز ی ا ل ی ق,tilted
+T+S,False,average,signer5-R,تخلیق.MP4,تخلیق,5,6,5,4,0,1,د ی ی ل گ ق,tilted
+T+S,False,majority,signer5-R,تخلیق.MP4,تخلیق,5,6,5,3,0,1,ز ی ا ل ی ق,tilted
+T+S,False,one frame,signer5-R,ذرات.MP4,ذرات,4,5,4,1,0,1,د ذ ر ا ت,tilted
+T+S,False,average,signer5-R,ذرات.MP4,ذرات,4,5,4,1,0,1,د ذ ر ا ت,tilted
+T+S,False,majority,signer5-R,ذرات.MP4,ذرات,4,5,4,2,0,1,د ر ر ا ت,tilted
+T+S,False,one frame,signer5-R,ضلع.MP4,ضلع,3,4,3,2,0,1,ض ڈ ل غ,tilted
+T+S,False,average,signer5-R,ضلع.MP4,ضلع,3,4,3,2,0,1,ض ڈ ل غ,tilted
+T+S,False,majority,signer5-R,ضلع.MP4,ضلع,3,4,3,2,0,1,ض ل ل غ,tilted
+T+S,False,one frame,signer5-R,طاقت.MP4,طاقت,4,4,4,2,4,0,ط ط ق گ,tilted
+T+S,False,average,signer5-R,طاقت.MP4,طاقت,4,4,4,2,4,0,ط د ق گ,tilted
+T+S,False,majority,signer5-R,طاقت.MP4,طاقت,4,4,4,2,0,1,ط ط ق گ,tilted
+T+S,False,one frame,signer5-R,ظروف.MP4,ظروف,4,4,4,0,0,1,ظ ر و ف,tilted
+T+S,False,average,signer5-R,ظروف.MP4,ظروف,4,4,4,0,0,1,ظ ر و ف,tilted
+T+S,False,majority,signer5-R,ظروف.MP4,ظروف,4,4,4,0,0,1,ظ ر و ف,tilted
+T+S,False,one frame,signer5-R,غیر حاضر.MP4,غیر حاضر,7,9,7,4,0,1,غ ی ر ڈ ت ا ظ ر و,tilted
+T+S,False,average,signer5-R,غیر حاضر.MP4,غیر حاضر,7,9,7,5,0,1,ع ی ر ی ی ا ر ر ذ,tilted
+T+S,False,majority,signer5-R,غیر حاضر.MP4,غیر حاضر,7,9,13,5,9,0,ع ی ر ی ی ا ر ر ر,tilted
+T+S,False,one frame,signer5-R,ڈوسے.MP4,ڈوسے,4,3,4,1,0,1,ڈ و ے,tilted
+T+S,False,average,signer5-R,ڈوسے.MP4,ڈوسے,4,3,4,1,0,1,ڈ و ے,tilted
+T+S,False,majority,signer5-R,ڈوسے.MP4,ڈوسے,4,3,4,1,0,1,ڈ و ے,tilted
+T+S,True,one frame,signer1-F,تخلیق.MP4,تخلیق,5,6,5,3,0,1,ر ح ء ل ی ق,front
+T+S,True,average,signer1-F,تخلیق.MP4,تخلیق,5,6,5,3,0,1,ر ح ء ل ی ق,front
+T+S,True,majority,signer1-F,تخلیق.MP4,تخلیق,5,6,5,3,0,1,ر ح ء ل ی ق,front
+T+S,True,one frame,signer1-F,ذرات.MP4,ذرات,4,5,4,1,0,1,ذ ر ر ا ت,front
+T+S,True,average,signer1-F,ذرات.MP4,ذرات,4,5,4,1,0,1,ذ ر ر ا ت,front
+T+S,True,majority,signer1-F,ذرات.MP4,ذرات,4,5,4,1,0,1,ذ ر ر ا ت,front
+T+S,True,one frame,signer1-F,راحت.MP4,راحت,4,5,4,1,0,1,ر ا ت ح ت,front
+T+S,True,average,signer1-F,راحت.MP4,راحت,4,5,4,1,0,1,ر ا ت ح ت,front
+T+S,True,majority,signer1-F,راحت.MP4,راحت,4,5,4,1,0,1,ر ا ا ح ت,front
+T+S,True,one frame,signer1-F,سروسز.MP4,سروسز,5,5,5,1,0,1,س ر و س د,front
+T+S,True,average,signer1-F,سروسز.MP4,سروسز,5,5,5,1,0,1,س ر و س د,front
+T+S,True,majority,signer1-F,سروسز.MP4,سروسز,5,5,5,0,0,1,س ر و س ز,front
+T+S,True,one frame,signer1-F,ضلع.MP4,ضلع,3,3,3,1,0,1,ض ل ق,front
+T+S,True,average,signer1-F,ضلع.MP4,ضلع,3,3,3,1,0,1,ض ل ق,front
+T+S,True,majority,signer1-F,ضلع.MP4,ضلع,3,3,3,1,0,1,ض ل ق,front
+T+S,True,one frame,signer1-F,طاقت.MP4,طاقت,4,6,4,3,0,1,ڈ د ا ق ت ت,front
+T+S,True,average,signer1-F,طاقت.MP4,طاقت,4,6,4,3,0,1,ڈ ڈ ا ق ت پ,front
+T+S,True,majority,signer1-F,طاقت.MP4,طاقت,4,6,4,3,0,1,ڈ ڈ ا ق ت ت,front
+T+S,True,one frame,signer1-F,ظروف.MP4,ظروف,4,5,4,1,0,1,ظ ر و و ف,front
+T+S,True,average,signer1-F,ظروف.MP4,ظروف,4,5,4,1,0,1,ظ ر و و ف,front
+T+S,True,majority,signer1-F,ظروف.MP4,ظروف,4,5,4,1,0,1,ظ ر و و ف,front
+T+S,True,one frame,signer1-F,غیر حاضر.MP4,غیر حاضر,7,9,7,5,0,1,پ ر ر پ ا ا ض ر ر,front
+T+S,True,average,signer1-F,غیر حاضر.MP4,غیر حاضر,7,9,7,5,0,1,ق ت ر پ ا ا ض ر ر,front
+T+S,True,majority,signer1-F,غیر حاضر.MP4,غیر حاضر,7,9,7,4,0,1,ق ر ر ح ا ا ض ر ر,front
+T+S,True,one frame,signer1-F,ولید.MP4,ولید,4,7,6,3,5,0,و و ل ی ی د د,front
+T+S,True,average,signer1-F,ولید.MP4,ولید,4,7,4,3,0,1,و و ل ی ی د د,front
+T+S,True,majority,signer1-F,ولید.MP4,ولید,4,7,4,3,0,1,و و ل ی ی د د,front
+T+S,True,one frame,signer1-F,ڈوسے.MP4,ڈوسے,4,4,4,1,0,1,ڈ س س ے,front
+T+S,True,average,signer1-F,ڈوسے.MP4,ڈوسے,4,4,4,1,0,1,ڈ س س ے,front
+T+S,True,majority,signer1-F,ڈوسے.MP4,ڈوسے,4,4,4,1,0,1,ڈ س س ے,front
+T+S,True,one frame,signer2-F,تخلیق.MP4,تخلیق,5,5,5,1,0,1,ت ء ل ی ق,front
+T+S,True,average,signer2-F,تخلیق.MP4,تخلیق,5,5,5,1,0,1,ت ء ل ی ق,front
+T+S,True,majority,signer2-F,تخلیق.MP4,تخلیق,5,5,5,1,0,1,ت ء ل ی ق,front
+T+S,True,one frame,signer2-F,ذرات.MP4,ذرات,4,4,4,0,0,1,ذ ر ا ت,front
+T+S,True,average,signer2-F,ذرات.MP4,ذرات,4,4,4,0,0,1,ذ ر ا ت,front
+T+S,True,majority,signer2-F,ذرات.MP4,ذرات,4,4,4,0,0,1,ذ ر ا ت,front
+T+S,True,one frame,signer2-F,راحت.MP4,راحت,4,5,4,2,0,1,ر ا ی ت ت,front
+T+S,True,average,signer2-F,راحت.MP4,راحت,4,5,4,2,0,1,ر ا گ ت پ,front
+T+S,True,majority,signer2-F,راحت.MP4,راحت,4,5,4,2,2,0,ر ا گ ت ت,front
+T+S,True,one frame,signer2-F,سروسز.MP4,سروسز,5,4,4,2,3,0,ر و س پ,front
+T+S,True,average,signer2-F,سروسز.MP4,سروسز,5,4,4,2,3,0,ر و س پ,front
+T+S,True,majority,signer2-F,سروسز.MP4,سروسز,5,4,5,2,0,1,ر و س پ,front
+T+S,True,one frame,signer2-F,ضلع.MP4,ضلع,3,4,3,1,0,1,ض ض ل ع,front
+T+S,True,average,signer2-F,ضلع.MP4,ضلع,3,4,3,1,0,1,ض ض ل ع,front
+T+S,True,majority,signer2-F,ضلع.MP4,ضلع,3,4,3,1,0,1,ض ض ل ع,front
+T+S,True,one frame,signer2-F,طاقت.MP4,طاقت,4,5,4,2,0,1,ط ا ق ق پ,front
+T+S,True,average,signer2-F,طاقت.MP4,طاقت,4,5,4,2,0,1,ط ا پ ق پ,front
+T+S,True,majority,signer2-F,طاقت.MP4,طاقت,4,5,4,2,0,1,ط ا ق ق پ,front
+T+S,True,one frame,signer2-F,ظروف.MP4,ظروف,4,3,4,1,0,1,ر و ف,front
+T+S,True,average,signer2-F,ظروف.MP4,ظروف,4,3,4,1,0,1,ر و ف,front
+T+S,True,majority,signer2-F,ظروف.MP4,ظروف,4,3,4,1,0,1,ر و ف,front
+T+S,True,one frame,signer2-F,غیر حاضر.MP4,غیر حاضر,7,6,7,3,0,1,ق ی ح ا ا ر,front
+T+S,True,average,signer2-F,غیر حاضر.MP4,غیر حاضر,7,6,4,4,5,0,ق ی ک ا ا ر,front
+T+S,True,majority,signer2-F,غیر حاضر.MP4,غیر حاضر,7,6,7,3,0,1,ق ی ح ا ا ر,front
+T+S,True,one frame,signer2-F,ولید.MP4,ولید,4,4,4,1,0,1,و ل ب د,front
+T+S,True,average,signer2-F,ولید.MP4,ولید,4,4,4,1,0,1,و ل ث د,front
+T+S,True,majority,signer2-F,ولید.MP4,ولید,4,4,4,0,0,1,و ل ی د,front
+T+S,True,one frame,signer2-F,ڈوسے.MP4,ڈوسے,4,6,4,2,0,1,ڈ ڈ و س ے ے,front
+T+S,True,average,signer2-F,ڈوسے.MP4,ڈوسے,4,6,4,2,0,1,ڈ ذ و س ے ے,front
+T+S,True,majority,signer2-F,ڈوسے.MP4,ڈوسے,4,6,4,2,0,1,ڈ ڈ و س ے ے,front
+T+S,True,one frame,signer3-F,تخلیق.MP4,تخلیق,5,7,5,4,0,1,ل ی ل ی ی ق پ,front
+T+S,True,average,signer3-F,تخلیق.MP4,تخلیق,5,7,5,3,0,1,ت گ ل ی ی ق ق,front
+T+S,True,majority,signer3-F,تخلیق.MP4,تخلیق,5,7,5,4,0,1,ی ء ل ی ی ق ق,front
+T+S,True,one frame,signer3-F,ذرات.MP4,ذرات,4,5,4,2,0,1,ذ ذ ت ا ت,front
+T+S,True,average,signer3-F,ذرات.MP4,ذرات,4,5,4,2,0,1,ذ ذ ت ا ت,front
+T+S,True,majority,signer3-F,ذرات.MP4,ذرات,4,5,4,2,0,1,ذ ذ ت ا ت,front
+T+S,True,one frame,signer3-F,راحت.MP4,راحت,4,6,4,2,0,1,ر ا ح ت ت ا,front
+T+S,True,average,signer3-F,راحت.MP4,راحت,4,6,4,2,0,1,ر ا ح ت ت ا,front
+T+S,True,majority,signer3-F,راحت.MP4,راحت,4,6,4,2,0,1,ر ا ح ت ت ا,front
+T+S,True,one frame,signer3-F,سروسز.MP4,سروسز,5,4,5,2,0,1,س ر س س,front
+T+S,True,average,signer3-F,سروسز.MP4,سروسز,5,4,5,2,0,1,س ر س س,front
+T+S,True,majority,signer3-F,سروسز.MP4,سروسز,5,4,5,2,0,1,س ر س س,front
+T+S,True,one frame,signer3-F,ضلع.MP4,ضلع,3,4,3,2,0,1,ظ ل ل ع,front
+T+S,True,average,signer3-F,ضلع.MP4,ضلع,3,4,3,2,0,1,ظ ل ل ع,front
+T+S,True,majority,signer3-F,ضلع.MP4,ضلع,3,4,3,2,2,0,ظ ل ل ع,front
+T+S,True,one frame,signer3-F,طاقت.MP4,طاقت,4,5,4,2,0,1,ط ا پ پ ت,front
+T+S,True,average,signer3-F,طاقت.MP4,طاقت,4,5,4,1,0,1,ط ا پ ق ت,front
+T+S,True,majority,signer3-F,طاقت.MP4,طاقت,4,5,4,1,0,1,ط ا ق ق ت,front
+T+S,True,one frame,signer3-F,ظروف.MP4,ظروف,4,7,4,4,0,1,ڈ ض ر و و ف ف,front
+T+S,True,average,signer3-F,ظروف.MP4,ظروف,4,7,4,4,0,1,گ ض ر و و ث ف,front
+T+S,True,majority,signer3-F,ظروف.MP4,ظروف,4,7,4,4,0,1,ض ض ر و و ف ف,front
+T+S,True,one frame,signer3-F,غیر حاضر.MP4,غیر حاضر,7,8,7,4,0,1,ع ر ح ح ا ی ض ر,front
+T+S,True,average,signer3-F,غیر حاضر.MP4,غیر حاضر,7,8,7,4,0,1,ع ر ک ح ا ی ض ر,front
+T+S,True,majority,signer3-F,غیر حاضر.MP4,غیر حاضر,7,8,7,4,0,1,ع ر ح ح ا ی ض ر,front
+T+S,True,one frame,signer3-F,ولید.MP4,ولید,4,6,4,3,0,1,و ڈ ڈ ی ی د,front
+T+S,True,average,signer3-F,ولید.MP4,ولید,4,6,5,3,5,0,و ڈ ڈ ی ی د,front
+T+S,True,majority,signer3-F,ولید.MP4,ولید,4,6,4,2,0,1,و ل ل ی ی د,front
+T+S,True,one frame,signer3-F,ڈوسے.MP4,ڈوسے,4,4,4,0,0,1,ڈ و س ے,front
+T+S,True,average,signer3-F,ڈوسے.MP4,ڈوسے,4,4,4,1,0,1,ڈ و س پ,front
+T+S,True,majority,signer3-F,ڈوسے.MP4,ڈوسے,4,4,4,0,0,1,ڈ و س ے,front
+T+S,True,one frame,signer4-L,تخلیق.MP4,تخلیق,5,5,5,3,0,1,ز پ ڈ ی ق,tilted
+T+S,True,average,signer4-L,تخلیق.MP4,تخلیق,5,5,5,2,0,1,ز پ ل ی ق,tilted
+T+S,True,majority,signer4-L,تخلیق.MP4,تخلیق,5,5,5,2,0,1,ز پ ل ی ق,tilted
+T+S,True,one frame,signer4-L,ذرات.MP4,ذرات,4,4,4,2,0,1,ر ر ا د,tilted
+T+S,True,average,signer4-L,ذرات.MP4,ذرات,4,4,4,2,0,1,ر ر ا د,tilted
+T+S,True,majority,signer4-L,ذرات.MP4,ذرات,4,4,7,2,6,0,ر ر ا ی,tilted
+T+S,True,one frame,signer4-L,راحت.MP4,راحت,4,3,4,3,2,0,ا ا ز,tilted
+T+S,True,average,signer4-L,راحت.MP4,راحت,4,3,3,3,4,0,ا س ی,tilted
+T+S,True,majority,signer4-L,راحت.MP4,راحت,4,3,7,3,6,0,ا ا ف,tilted
+T+S,True,one frame,signer4-L,سروسز.MP4,سروسز,5,5,5,2,0,1,س غ ی س ز,tilted
+T+S,True,average,signer4-L,سروسز.MP4,سروسز,5,5,5,2,0,1,س غ ی س ز,tilted
+T+S,True,majority,signer4-L,سروسز.MP4,سروسز,5,5,5,2,0,1,س غ ی س ز,tilted
+T+S,True,one frame,signer4-L,ضلع.MP4,ضلع,3,2,3,1,0,1,ل ع,tilted
+T+S,True,average,signer4-L,ضلع.MP4,ضلع,3,2,3,1,0,1,ل ع,tilted
+T+S,True,majority,signer4-L,ضلع.MP4,ضلع,3,2,3,1,0,1,ل ع,tilted
+T+S,True,one frame,signer4-L,طاقت.MP4,طاقت,4,1,3,3,4,0,ق,tilted
+T+S,True,average,signer4-L,طاقت.MP4,طاقت,4,1,3,3,4,0,ق,tilted
+T+S,True,majority,signer4-L,طاقت.MP4,طاقت,4,1,4,3,0,1,ق,tilted
+T+S,True,one frame,signer4-L,ظروف.MP4,ظروف,4,4,4,1,0,1,ظ ر ی ف,tilted
+T+S,True,average,signer4-L,ظروف.MP4,ظروف,4,4,4,1,0,1,ظ ر ی ف,tilted
+T+S,True,majority,signer4-L,ظروف.MP4,ظروف,4,4,4,1,0,1,ظ ر ی ف,tilted
+T+S,True,one frame,signer4-L,غیر حاضر.MP4,غیر حاضر,7,7,7,3,0,1,ع ی ر ق ا ظ ر,tilted
+T+S,True,average,signer4-L,غیر حاضر.MP4,غیر حاضر,7,7,7,3,0,1,ع ی ر ق ا ڈ ر,tilted
+T+S,True,majority,signer4-L,غیر حاضر.MP4,غیر حاضر,7,7,7,3,0,1,ع ی ر ق ا ظ ر,tilted
+T+S,True,one frame,signer4-L,ولید.MP4,ولید,4,4,4,2,0,1,ل ی ل د,tilted
+T+S,True,average,signer4-L,ولید.MP4,ولید,4,4,4,3,4,0,ز ی ز د,tilted
+T+S,True,majority,signer4-L,ولید.MP4,ولید,4,4,4,2,0,1,ل ی ل د,tilted
+T+S,True,one frame,signer4-L,ڈوسے.MP4,ڈوسے,4,2,4,3,0,1,ی ے,tilted
+T+S,True,average,signer4-L,ڈوسے.MP4,ڈوسے,4,2,4,4,0,1,ی ص,tilted
+T+S,True,majority,signer4-L,ڈوسے.MP4,ڈوسے,4,2,3,3,4,0,ی ے,tilted
+T+S,True,one frame,signer5-R,تخلیق.MP4,تخلیق,5,6,5,4,0,1,ز ی ا ل ذ ق,tilted
+T+S,True,average,signer5-R,تخلیق.MP4,تخلیق,5,6,5,4,0,1,د س د ل گ ق,tilted
+T+S,True,majority,signer5-R,تخلیق.MP4,تخلیق,5,6,5,3,0,1,ز ی ا ل ی ق,tilted
+T+S,True,one frame,signer5-R,ذرات.MP4,ذرات,4,5,4,2,0,1,د ر ر ا ت,tilted
+T+S,True,average,signer5-R,ذرات.MP4,ذرات,4,5,4,1,0,1,د ذ ر ا ت,tilted
+T+S,True,majority,signer5-R,ذرات.MP4,ذرات,4,5,4,2,0,1,د ر ر ا ت,tilted
+T+S,True,one frame,signer5-R,ضلع.MP4,ضلع,3,4,3,2,0,1,ض ڈ ل غ,tilted
+T+S,True,average,signer5-R,ضلع.MP4,ضلع,3,4,3,3,0,1,ض ڈ ڈ غ,tilted
+T+S,True,majority,signer5-R,ضلع.MP4,ضلع,3,4,3,2,0,1,ض ل ل غ,tilted
+T+S,True,one frame,signer5-R,طاقت.MP4,طاقت,4,4,4,2,4,0,ط ط ق ق,tilted
+T+S,True,average,signer5-R,طاقت.MP4,طاقت,4,4,4,2,4,0,ط د ق ق,tilted
+T+S,True,majority,signer5-R,طاقت.MP4,طاقت,4,4,4,2,0,1,ط ط ق ق,tilted
+T+S,True,one frame,signer5-R,ظروف.MP4,ظروف,4,4,4,0,0,1,ظ ر و ف,tilted
+T+S,True,average,signer5-R,ظروف.MP4,ظروف,4,4,4,0,0,1,ظ ر و ف,tilted
+T+S,True,majority,signer5-R,ظروف.MP4,ظروف,4,4,4,0,0,1,ظ ر و ف,tilted
+T+S,True,one frame,signer5-R,غیر حاضر.MP4,غیر حاضر,7,9,7,4,0,1,غ ی ر ڈ ر ا ظ ر ذ,tilted
+T+S,True,average,signer5-R,غیر حاضر.MP4,غیر حاضر,7,9,7,4,0,1,غ ی ر ی گ ا ظ ر ذ,tilted
+T+S,True,majority,signer5-R,غیر حاضر.MP4,غیر حاضر,7,9,7,4,0,1,غ ی ر ی گ ا ر ر ر,tilted
+T+S,True,one frame,signer5-R,ڈوسے.MP4,ڈوسے,4,3,4,1,0,1,ڈ و ے,tilted
+T+S,True,average,signer5-R,ڈوسے.MP4,ڈوسے,4,3,4,1,0,1,ڈ و ے,tilted
+T+S,True,majority,signer5-R,ڈوسے.MP4,ڈوسے,4,3,4,1,0,1,ڈ و ے,tilted
+T+K+S,False,one frame,signer1-F,تخلیق.MP4,تخلیق,5,6,5,3,0,1,ر ح ء ل ی ق,front
+T+K+S,False,average,signer1-F,تخلیق.MP4,تخلیق,5,6,5,4,0,1,ر ح ل ل ی پ,front
+T+K+S,False,majority,signer1-F,تخلیق.MP4,تخلیق,5,6,5,3,0,1,ر ح ء ل ی ق,front
+T+K+S,False,one frame,signer1-F,ذرات.MP4,ذرات,4,5,4,1,0,1,ذ ت ر ا ت,front
+T+K+S,False,average,signer1-F,ذرات.MP4,ذرات,4,5,4,1,0,1,ذ ک ر ا ت,front
+T+K+S,False,majority,signer1-F,ذرات.MP4,ذرات,4,5,4,1,0,1,ذ ذ ر ا ت,front
+T+K+S,False,one frame,signer1-F,راحت.MP4,راحت,4,5,4,1,0,1,ر ا ا ح ت,front
+T+K+S,False,average,signer1-F,راحت.MP4,راحت,4,5,4,1,0,1,ر ا ت ح ت,front
+T+K+S,False,majority,signer1-F,راحت.MP4,راحت,4,5,4,1,0,1,ر ا ا ح ت,front
+T+K+S,False,one frame,signer1-F,سروسز.MP4,سروسز,5,5,5,1,0,1,س ر و س د,front
+T+K+S,False,average,signer1-F,سروسز.MP4,سروسز,5,5,5,1,0,1,س ر و س د,front
+T+K+S,False,majority,signer1-F,سروسز.MP4,سروسز,5,5,5,1,0,1,س ر و س د,front
+T+K+S,False,one frame,signer1-F,ضلع.MP4,ضلع,3,3,3,1,0,1,ض ل ق,front
+T+K+S,False,average,signer1-F,ضلع.MP4,ضلع,3,3,3,1,0,1,ض ل ق,front
+T+K+S,False,majority,signer1-F,ضلع.MP4,ضلع,3,3,3,1,0,1,ض ل ق,front
+T+K+S,False,one frame,signer1-F,طاقت.MP4,طاقت,4,6,4,2,0,1,ط ط ا ق ت ز,front
+T+K+S,False,average,signer1-F,طاقت.MP4,طاقت,4,6,4,2,0,1,ط ط ا ق ت ت,front
+T+K+S,False,majority,signer1-F,طاقت.MP4,طاقت,4,6,4,2,0,1,ط ط ا ق ت ت,front
+T+K+S,False,one frame,signer1-F,ظروف.MP4,ظروف,4,5,4,1,0,1,ظ ر و و ف,front
+T+K+S,False,average,signer1-F,ظروف.MP4,ظروف,4,5,4,1,0,1,ظ ر و و ف,front
+T+K+S,False,majority,signer1-F,ظروف.MP4,ظروف,4,5,4,1,0,1,ظ ر و و ف,front
+T+K+S,False,one frame,signer1-F,غیر حاضر.MP4,غیر حاضر,7,9,7,4,0,1,غ ر ر ت ا ا ض ر ر,front
+T+K+S,False,average,signer1-F,غیر حاضر.MP4,غیر حاضر,7,9,7,5,0,1,ح ت ر ت ا ا ض ر ر,front
+T+K+S,False,majority,signer1-F,غیر حاضر.MP4,غیر حاضر,7,9,7,3,0,1,غ ر ر ح ا ا ض ر ر,front
+T+K+S,False,one frame,signer1-F,ولید.MP4,ولید,4,7,4,3,0,1,و و ل ی ی د د,front
+T+K+S,False,average,signer1-F,ولید.MP4,ولید,4,7,4,3,0,1,و و ل ا ی د د,front
+T+K+S,False,majority,signer1-F,ولید.MP4,ولید,4,7,4,3,0,1,و و ل ی ی د د,front
+T+K+S,False,one frame,signer1-F,ڈوسے.MP4,ڈوسے,4,4,4,1,0,1,ڈ س س ے,front
+T+K+S,False,average,signer1-F,ڈوسے.MP4,ڈوسے,4,4,4,1,0,1,ڈ س س ے,front
+T+K+S,False,majority,signer1-F,ڈوسے.MP4,ڈوسے,4,4,4,1,0,1,ڈ س س ے,front
+T+K+S,False,one frame,signer2-F,تخلیق.MP4,تخلیق,5,5,5,1,0,1,ت ء ل ی ق,front
+T+K+S,False,average,signer2-F,تخلیق.MP4,تخلیق,5,5,5,1,0,1,ت گ ل ی ق,front
+T+K+S,False,majority,signer2-F,تخلیق.MP4,تخلیق,5,5,5,1,0,1,ت ء ل ی ق,front
+T+K+S,False,one frame,signer2-F,ذرات.MP4,ذرات,4,4,4,0,0,1,ذ ر ا ت,front
+T+K+S,False,average,signer2-F,ذرات.MP4,ذرات,4,4,4,0,0,1,ذ ر ا ت,front
+T+K+S,False,majority,signer2-F,ذرات.MP4,ذرات,4,4,4,0,0,1,ذ ر ا ت,front
+T+K+S,False,one frame,signer2-F,راحت.MP4,راحت,4,5,4,2,0,1,ر ا س ت ت,front
+T+K+S,False,average,signer2-F,راحت.MP4,راحت,4,5,4,2,0,1,ر ا گ ت ت,front
+T+K+S,False,majority,signer2-F,راحت.MP4,راحت,4,5,4,1,0,1,ر ا ح ت ت,front
+T+K+S,False,one frame,signer2-F,سروسز.MP4,سروسز,5,4,5,1,0,1,ر و س ز,front
+T+K+S,False,average,signer2-F,سروسز.MP4,سروسز,5,4,5,1,0,1,ر و س ز,front
+T+K+S,False,majority,signer2-F,سروسز.MP4,سروسز,5,4,5,1,0,1,ر و س ز,front
+T+K+S,False,one frame,signer2-F,ضلع.MP4,ضلع,3,4,3,1,0,1,ض ض ل ع,front
+T+K+S,False,average,signer2-F,ضلع.MP4,ضلع,3,4,3,1,0,1,ض ض ل ع,front
+T+K+S,False,majority,signer2-F,ضلع.MP4,ضلع,3,4,3,1,0,1,ض ض ل ع,front
+T+K+S,False,one frame,signer2-F,طاقت.MP4,طاقت,4,5,4,1,0,1,ط ا گ ق ت,front
+T+K+S,False,average,signer2-F,طاقت.MP4,طاقت,4,5,4,1,0,1,ط ا گ ق ت,front
+T+K+S,False,majority,signer2-F,طاقت.MP4,طاقت,4,5,4,1,0,1,ط ا گ ق ت,front
+T+K+S,False,one frame,signer2-F,ظروف.MP4,ظروف,4,3,4,1,0,1,ر و ف,front
+T+K+S,False,average,signer2-F,ظروف.MP4,ظروف,4,3,4,1,0,1,ر و ف,front
+T+K+S,False,majority,signer2-F,ظروف.MP4,ظروف,4,3,4,1,0,1,ر و ف,front
+T+K+S,False,one frame,signer2-F,غیر حاضر.MP4,غیر حاضر,7,6,7,4,0,1,غ و ذ ا ا ر,front
+T+K+S,False,average,signer2-F,غیر حاضر.MP4,غیر حاضر,7,6,7,4,0,1,ح و ح ا ا ر,front
+T+K+S,False,majority,signer2-F,غیر حاضر.MP4,غیر حاضر,7,6,7,4,0,1,ح و ح ا ا ر,front
+T+K+S,False,one frame,signer2-F,ولید.MP4,ولید,4,4,4,1,0,1,و ل ث د,front
+T+K+S,False,average,signer2-F,ولید.MP4,ولید,4,4,4,1,0,1,و ل ث د,front
+T+K+S,False,majority,signer2-F,ولید.MP4,ولید,4,4,4,1,0,1,و ل ث د,front
+T+K+S,False,one frame,signer2-F,ڈوسے.MP4,ڈوسے,4,6,4,2,0,1,ڈ ڈ و س ے ے,front
+T+K+S,False,average,signer2-F,ڈوسے.MP4,ڈوسے,4,6,4,2,0,1,ڈ ڈ و س ے ے,front
+T+K+S,False,majority,signer2-F,ڈوسے.MP4,ڈوسے,4,6,4,2,0,1,ڈ ڈ و س ے ے,front
+T+K+S,False,one frame,signer3-F,تخلیق.MP4,تخلیق,5,7,5,4,0,1,ص ل ل ی ی ق ع,front
+T+K+S,False,average,signer3-F,تخلیق.MP4,تخلیق,5,7,5,4,0,1,ا ل ل ا ی ق ق,front
+T+K+S,False,majority,signer3-F,تخلیق.MP4,تخلیق,5,7,4,4,3,0,و ل ل ی ی ق ق,front
+T+K+S,False,one frame,signer3-F,ذرات.MP4,ذرات,4,5,4,2,0,1,ذ ذ ذ ا ت,front
+T+K+S,False,average,signer3-F,ذرات.MP4,ذرات,4,5,4,2,0,1,ذ ذ ت ا ت,front
+T+K+S,False,majority,signer3-F,ذرات.MP4,ذرات,4,5,4,2,0,1,ذ ذ ت ا ت,front
+T+K+S,False,one frame,signer3-F,راحت.MP4,راحت,4,6,5,2,4,0,ر ا ح ت ت ا,front
+T+K+S,False,average,signer3-F,راحت.MP4,راحت,4,6,5,2,4,0,ر ا ح ت ت ا,front
+T+K+S,False,majority,signer3-F,راحت.MP4,راحت,4,6,4,2,0,1,ر ا ح ت ت ا,front
+T+K+S,False,one frame,signer3-F,سروسز.MP4,سروسز,5,4,5,2,0,1,س ر س س,front
+T+K+S,False,average,signer3-F,سروسز.MP4,سروسز,5,4,5,2,0,1,س ر س س,front
+T+K+S,False,majority,signer3-F,سروسز.MP4,سروسز,5,4,5,2,0,1,س ر س س,front
+T+K+S,False,one frame,signer3-F,ضلع.MP4,ضلع,3,4,3,2,0,1,ظ ع ل ع,front
+T+K+S,False,average,signer3-F,ضلع.MP4,ضلع,3,4,3,2,0,1,ظ ل ل ع,front
+T+K+S,False,majority,signer3-F,ضلع.MP4,ضلع,3,4,3,2,2,0,ظ ل ل ع,front
+T+K+S,False,one frame,signer3-F,طاقت.MP4,طاقت,4,5,4,3,0,1,ط ا گ چ ا,front
+T+K+S,False,average,signer3-F,طاقت.MP4,طاقت,4,5,4,2,0,1,ط ا ت ق و,front
+T+K+S,False,majority,signer3-F,طاقت.MP4,طاقت,4,5,4,2,0,1,ط ا گ ق س,front
+T+K+S,False,one frame,signer3-F,ظروف.MP4,ظروف,4,7,4,4,0,1,د ض ر و و ف ف,front
+T+K+S,False,average,signer3-F,ظروف.MP4,ظروف,4,7,4,4,0,1,گ ض ر و و ث ف,front
+T+K+S,False,majority,signer3-F,ظروف.MP4,ظروف,4,7,4,4,0,1,ڈ ض ر و و ف ف,front
+T+K+S,False,one frame,signer3-F,غیر حاضر.MP4,غیر حاضر,7,8,7,3,0,1,غ ر ح ح ا ی ض ر,front
+T+K+S,False,average,signer3-F,غیر حاضر.MP4,غیر حاضر,7,8,7,4,0,1,ع ر ح ح ا ی ض ر,front
+T+K+S,False,majority,signer3-F,غیر حاضر.MP4,غیر حاضر,7,8,7,4,0,1,ع ر ح ح ا ی ض ر,front
+T+K+S,False,one frame,signer3-F,ولید.MP4,ولید,4,6,4,2,0,1,و ل ڈ ی و د,front
+T+K+S,False,average,signer3-F,ولید.MP4,ولید,4,6,4,3,0,1,و ڈ ڈ ی ی د,front
+T+K+S,False,majority,signer3-F,ولید.MP4,ولید,4,6,4,2,0,1,و ل ل ی و د,front
+T+K+S,False,one frame,signer3-F,ڈوسے.MP4,ڈوسے,4,4,4,0,0,1,ڈ و س ے,front
+T+K+S,False,average,signer3-F,ڈوسے.MP4,ڈوسے,4,4,4,0,0,1,ڈ و س ے,front
+T+K+S,False,majority,signer3-F,ڈوسے.MP4,ڈوسے,4,4,4,0,0,1,ڈ و س ے,front
+T+K+S,False,one frame,signer4-L,تخلیق.MP4,تخلیق,5,5,5,1,0,1,ت خ ز ی ق,tilted
+T+K+S,False,average,signer4-L,تخلیق.MP4,تخلیق,5,5,5,0,0,1,ت خ ل ی ق,tilted
+T+K+S,False,majority,signer4-L,تخلیق.MP4,تخلیق,5,5,5,0,0,1,ت خ ل ی ق,tilted
+T+K+S,False,one frame,signer4-L,ذرات.MP4,ذرات,4,4,4,1,0,1,ر ر ا ت,tilted
+T+K+S,False,average,signer4-L,ذرات.MP4,ذرات,4,4,4,1,0,1,ر ر ا ت,tilted
+T+K+S,False,majority,signer4-L,ذرات.MP4,ذرات,4,4,4,1,0,1,ر ر ا ت,tilted
+T+K+S,False,one frame,signer4-L,راحت.MP4,راحت,4,3,4,2,0,1,ا ا ت,tilted
+T+K+S,False,average,signer4-L,راحت.MP4,راحت,4,3,4,2,0,1,ا ز ت,tilted
+T+K+S,False,majority,signer4-L,راحت.MP4,راحت,4,3,4,2,2,0,ا ا ت,tilted
+T+K+S,False,one frame,signer4-L,سروسز.MP4,سروسز,5,5,5,2,0,1,س غ ی س ز,tilted
+T+K+S,False,average,signer4-L,سروسز.MP4,سروسز,5,5,5,2,0,1,س غ ی س ز,tilted
+T+K+S,False,majority,signer4-L,سروسز.MP4,سروسز,5,5,5,2,0,1,س غ ی س ز,tilted
+T+K+S,False,one frame,signer4-L,ضلع.MP4,ضلع,3,2,3,1,0,1,ل ع,tilted
+T+K+S,False,average,signer4-L,ضلع.MP4,ضلع,3,2,3,1,0,1,ل ع,tilted
+T+K+S,False,majority,signer4-L,ضلع.MP4,ضلع,3,2,3,1,0,1,ل ع,tilted
+T+K+S,False,one frame,signer4-L,طاقت.MP4,طاقت,4,1,3,3,4,0,ت,tilted
+T+K+S,False,average,signer4-L,طاقت.MP4,طاقت,4,1,3,3,4,0,ق,tilted
+T+K+S,False,majority,signer4-L,طاقت.MP4,طاقت,4,1,4,3,0,1,ق,tilted
+T+K+S,False,one frame,signer4-L,ظروف.MP4,ظروف,4,4,4,1,0,1,ظ ر ی ف,tilted
+T+K+S,False,average,signer4-L,ظروف.MP4,ظروف,4,4,4,1,0,1,ظ ر ی ف,tilted
+T+K+S,False,majority,signer4-L,ظروف.MP4,ظروف,4,4,4,1,0,1,ظ ر ی ف,tilted
+T+K+S,False,one frame,signer4-L,غیر حاضر.MP4,غیر حاضر,7,7,7,1,0,1,غ و ر ح ا ض ر,tilted
+T+K+S,False,average,signer4-L,غیر حاضر.MP4,غیر حاضر,7,7,7,1,0,1,غ ی ر ح ا ز ر,tilted
+T+K+S,False,majority,signer4-L,غیر حاضر.MP4,غیر حاضر,7,7,7,0,0,1,غ ی ر ح ا ض ر,tilted
+T+K+S,False,one frame,signer4-L,ولید.MP4,ولید,4,4,4,3,4,0,ز ی ل د,tilted
+T+K+S,False,average,signer4-L,ولید.MP4,ولید,4,4,4,3,4,0,ز ی د د,tilted
+T+K+S,False,majority,signer4-L,ولید.MP4,ولید,4,4,4,2,0,1,ل ی د د,tilted
+T+K+S,False,one frame,signer4-L,ڈوسے.MP4,ڈوسے,4,2,4,2,0,1,و ے,tilted
+T+K+S,False,average,signer4-L,ڈوسے.MP4,ڈوسے,4,2,4,3,0,1,و ص,tilted
+T+K+S,False,majority,signer4-L,ڈوسے.MP4,ڈوسے,4,2,4,2,0,1,و ے,tilted
+T+K+S,False,one frame,signer5-R,تخلیق.MP4,تخلیق,5,6,5,4,0,1,ز و ا ل ذ ق,tilted
+T+K+S,False,average,signer5-R,تخلیق.MP4,تخلیق,5,6,5,3,0,1,ت س ا ل گ ق,tilted
+T+K+S,False,majority,signer5-R,تخلیق.MP4,تخلیق,5,6,5,3,0,1,ز س ا ل ی ق,tilted
+T+K+S,False,one frame,signer5-R,ذرات.MP4,ذرات,4,5,4,1,0,1,د ذ ر ا ت,tilted
+T+K+S,False,average,signer5-R,ذرات.MP4,ذرات,4,5,4,1,0,1,د ذ ر ا ت,tilted
+T+K+S,False,majority,signer5-R,ذرات.MP4,ذرات,4,5,4,1,0,1,د ذ ر ا ت,tilted
+T+K+S,False,one frame,signer5-R,ضلع.MP4,ضلع,3,4,3,2,0,1,ض ل ل غ,tilted
+T+K+S,False,average,signer5-R,ضلع.MP4,ضلع,3,4,3,3,0,1,ض ڈ ز غ,tilted
+T+K+S,False,majority,signer5-R,ضلع.MP4,ضلع,3,4,3,2,0,1,ض ل ل غ,tilted
+T+K+S,False,one frame,signer5-R,طاقت.MP4,طاقت,4,4,4,2,4,0,ط ط ق ء,tilted
+T+K+S,False,average,signer5-R,طاقت.MP4,طاقت,4,4,4,2,0,1,ط د ق ء,tilted
+T+K+S,False,majority,signer5-R,طاقت.MP4,طاقت,4,4,4,2,0,1,ط ط ق ء,tilted
+T+K+S,False,one frame,signer5-R,ظروف.MP4,ظروف,4,4,4,0,0,1,ظ ر و ف,tilted
+T+K+S,False,average,signer5-R,ظروف.MP4,ظروف,4,4,4,0,0,1,ظ ر و ف,tilted
+T+K+S,False,majority,signer5-R,ظروف.MP4,ظروف,4,4,4,0,0,1,ظ ر و ف,tilted
+T+K+S,False,one frame,signer5-R,غیر حاضر.MP4,غیر حاضر,7,9,7,3,0,1,غ ی ر ڈ ح ا ر ر ذ,tilted
+T+K+S,False,average,signer5-R,غیر حاضر.MP4,غیر حاضر,7,9,7,3,0,1,غ ی ر و ح ا ر ر ذ,tilted
+T+K+S,False,majority,signer5-R,غیر حاضر.MP4,غیر حاضر,7,9,7,3,0,1,غ ی ر ر ح ا ر ر ر,tilted
+T+K+S,False,one frame,signer5-R,ڈوسے.MP4,ڈوسے,4,3,4,1,0,1,ڈ و ے,tilted
+T+K+S,False,average,signer5-R,ڈوسے.MP4,ڈوسے,4,3,4,1,0,1,ڈ و ے,tilted
+T+K+S,False,majority,signer5-R,ڈوسے.MP4,ڈوسے,4,3,4,1,0,1,ڈ و ے,tilted
+T+K+S,True,one frame,signer1-F,تخلیق.MP4,تخلیق,5,6,5,3,0,1,ر ح ء ل ی ق,front
+T+K+S,True,average,signer1-F,تخلیق.MP4,تخلیق,5,6,5,4,0,1,ر ح ء ل ی پ,front
+T+K+S,True,majority,signer1-F,تخلیق.MP4,تخلیق,5,6,5,3,0,1,ر ح ء ل ی ق,front
+T+K+S,True,one frame,signer1-F,ذرات.MP4,ذرات,4,5,4,1,0,1,ذ ک ر ا ت,front
+T+K+S,True,average,signer1-F,ذرات.MP4,ذرات,4,5,4,1,0,1,ذ ک ر ا ت,front
+T+K+S,True,majority,signer1-F,ذرات.MP4,ذرات,4,5,4,1,0,1,ذ ذ ر ا ت,front
+T+K+S,True,one frame,signer1-F,راحت.MP4,راحت,4,5,4,1,0,1,ر ا ا ح ت,front
+T+K+S,True,average,signer1-F,راحت.MP4,راحت,4,5,4,1,0,1,ر ا ت ح ت,front
+T+K+S,True,majority,signer1-F,راحت.MP4,راحت,4,5,4,1,0,1,ر ا ا ح ت,front
+T+K+S,True,one frame,signer1-F,سروسز.MP4,سروسز,5,5,5,1,0,1,س ر و س د,front
+T+K+S,True,average,signer1-F,سروسز.MP4,سروسز,5,5,5,1,0,1,س ر و س د,front
+T+K+S,True,majority,signer1-F,سروسز.MP4,سروسز,5,5,5,1,0,1,س ر و س د,front
+T+K+S,True,one frame,signer1-F,ضلع.MP4,ضلع,3,3,3,0,0,1,ض ل ع,front
+T+K+S,True,average,signer1-F,ضلع.MP4,ضلع,3,3,3,1,0,1,ض ل ق,front
+T+K+S,True,majority,signer1-F,ضلع.MP4,ضلع,3,3,3,1,0,1,ض ل ق,front
+T+K+S,True,one frame,signer1-F,طاقت.MP4,طاقت,4,6,4,2,0,1,ط ط ا ق ت ز,front
+T+K+S,True,average,signer1-F,طاقت.MP4,طاقت,4,6,4,2,0,1,ط ط ا ق ت ت,front
+T+K+S,True,majority,signer1-F,طاقت.MP4,طاقت,4,6,4,2,0,1,ط ط ا ق ت ت,front
+T+K+S,True,one frame,signer1-F,ظروف.MP4,ظروف,4,5,4,1,0,1,ظ ر و و ف,front
+T+K+S,True,average,signer1-F,ظروف.MP4,ظروف,4,5,4,1,0,1,ظ ر و و ف,front
+T+K+S,True,majority,signer1-F,ظروف.MP4,ظروف,4,5,4,1,0,1,ظ ر و و ف,front
+T+K+S,True,one frame,signer1-F,غیر حاضر.MP4,غیر حاضر,7,9,7,4,0,1,غ ر ر ت ا ا ض ر ر,front
+T+K+S,True,average,signer1-F,غیر حاضر.MP4,غیر حاضر,7,9,7,5,0,1,ح ت ر ت ا ا ض ر ر,front
+T+K+S,True,majority,signer1-F,غیر حاضر.MP4,غیر حاضر,7,9,7,3,0,1,غ ر ر ح ا ا ض ر ر,front
+T+K+S,True,one frame,signer1-F,ولید.MP4,ولید,4,7,4,3,0,1,و و ل ی ی د د,front
+T+K+S,True,average,signer1-F,ولید.MP4,ولید,4,7,4,3,0,1,و و ل ا ی د د,front
+T+K+S,True,majority,signer1-F,ولید.MP4,ولید,4,7,4,3,0,1,و و ل ی ی د د,front
+T+K+S,True,one frame,signer1-F,ڈوسے.MP4,ڈوسے,4,4,4,1,0,1,ڈ س س ے,front
+T+K+S,True,average,signer1-F,ڈوسے.MP4,ڈوسے,4,4,4,1,0,1,ڈ س س ے,front
+T+K+S,True,majority,signer1-F,ڈوسے.MP4,ڈوسے,4,4,4,1,0,1,ڈ س س ے,front
+T+K+S,True,one frame,signer2-F,تخلیق.MP4,تخلیق,5,5,5,1,0,1,ت ء ل ی ق,front
+T+K+S,True,average,signer2-F,تخلیق.MP4,تخلیق,5,5,5,1,0,1,ت گ ل ی ق,front
+T+K+S,True,majority,signer2-F,تخلیق.MP4,تخلیق,5,5,5,1,0,1,ت ء ل ی ق,front
+T+K+S,True,one frame,signer2-F,ذرات.MP4,ذرات,4,4,4,0,0,1,ذ ر ا ت,front
+T+K+S,True,average,signer2-F,ذرات.MP4,ذرات,4,4,4,0,0,1,ذ ر ا ت,front
+T+K+S,True,majority,signer2-F,ذرات.MP4,ذرات,4,4,4,0,0,1,ذ ر ا ت,front
+T+K+S,True,one frame,signer2-F,راحت.MP4,راحت,4,5,4,2,0,1,ر ا س ت ت,front
+T+K+S,True,average,signer2-F,راحت.MP4,راحت,4,5,4,1,0,1,ر ا ح ت ت,front
+T+K+S,True,majority,signer2-F,راحت.MP4,راحت,4,5,4,1,0,1,ر ا ح ت ت,front
+T+K+S,True,one frame,signer2-F,سروسز.MP4,سروسز,5,4,5,1,0,1,ر و س ز,front
+T+K+S,True,average,signer2-F,سروسز.MP4,سروسز,5,4,5,1,0,1,ر و س ز,front
+T+K+S,True,majority,signer2-F,سروسز.MP4,سروسز,5,4,5,1,0,1,ر و س ز,front
+T+K+S,True,one frame,signer2-F,ضلع.MP4,ضلع,3,4,3,1,0,1,ض ض ل ع,front
+T+K+S,True,average,signer2-F,ضلع.MP4,ضلع,3,4,3,1,0,1,ض ض ل ع,front
+T+K+S,True,majority,signer2-F,ضلع.MP4,ضلع,3,4,3,1,0,1,ض ض ل ع,front
+T+K+S,True,one frame,signer2-F,طاقت.MP4,طاقت,4,5,4,1,0,1,ط ا گ ق ت,front
+T+K+S,True,average,signer2-F,طاقت.MP4,طاقت,4,5,4,1,0,1,ط ا گ ق ت,front
+T+K+S,True,majority,signer2-F,طاقت.MP4,طاقت,4,5,4,1,0,1,ط ا گ ق ت,front
+T+K+S,True,one frame,signer2-F,ظروف.MP4,ظروف,4,3,4,1,0,1,ر و ف,front
+T+K+S,True,average,signer2-F,ظروف.MP4,ظروف,4,3,4,1,0,1,ر و ف,front
+T+K+S,True,majority,signer2-F,ظروف.MP4,ظروف,4,3,4,1,0,1,ر و ف,front
+T+K+S,True,one frame,signer2-F,غیر حاضر.MP4,غیر حاضر,7,6,7,4,0,1,غ و ذ ا ا ر,front
+T+K+S,True,average,signer2-F,غیر حاضر.MP4,غیر حاضر,7,6,7,4,0,1,ح و ح ا ا ر,front
+T+K+S,True,majority,signer2-F,غیر حاضر.MP4,غیر حاضر,7,6,7,4,0,1,ح و ح ا ا ر,front
+T+K+S,True,one frame,signer2-F,ولید.MP4,ولید,4,4,4,1,0,1,و ل ث د,front
+T+K+S,True,average,signer2-F,ولید.MP4,ولید,4,4,4,1,0,1,و ل ث د,front
+T+K+S,True,majority,signer2-F,ولید.MP4,ولید,4,4,4,1,0,1,و ل ث د,front
+T+K+S,True,one frame,signer2-F,ڈوسے.MP4,ڈوسے,4,6,4,2,0,1,ڈ ڈ و س ے ے,front
+T+K+S,True,average,signer2-F,ڈوسے.MP4,ڈوسے,4,6,4,2,0,1,ڈ ڈ و س ے ے,front
+T+K+S,True,majority,signer2-F,ڈوسے.MP4,ڈوسے,4,6,4,2,0,1,ڈ ڈ و س ے ے,front
+T+K+S,True,one frame,signer3-F,تخلیق.MP4,تخلیق,5,7,5,4,0,1,ل ص ل ی ی ق پ,front
+T+K+S,True,average,signer3-F,تخلیق.MP4,تخلیق,5,7,5,4,0,1,ا ص ل ی ی ق ق,front
+T+K+S,True,majority,signer3-F,تخلیق.MP4,تخلیق,5,7,4,4,3,0,و ث ل ی ی ق ق,front
+T+K+S,True,one frame,signer3-F,ذرات.MP4,ذرات,4,5,5,2,4,0,ذ ذ ذ ا ت,front
+T+K+S,True,average,signer3-F,ذرات.MP4,ذرات,4,5,4,2,0,1,ذ ذ ت ا ت,front
+T+K+S,True,majority,signer3-F,ذرات.MP4,ذرات,4,5,4,2,0,1,ذ ذ ت ا ت,front
+T+K+S,True,one frame,signer3-F,راحت.MP4,راحت,4,6,5,2,4,0,ر ا ح ت ت ا,front
+T+K+S,True,average,signer3-F,راحت.MP4,راحت,4,6,5,2,4,0,ر ا ح ت ت ا,front
+T+K+S,True,majority,signer3-F,راحت.MP4,راحت,4,6,4,2,0,1,ر ا ح ت ت ا,front
+T+K+S,True,one frame,signer3-F,سروسز.MP4,سروسز,5,4,5,2,0,1,س ر س س,front
+T+K+S,True,average,signer3-F,سروسز.MP4,سروسز,5,4,5,2,0,1,س ر س س,front
+T+K+S,True,majority,signer3-F,سروسز.MP4,سروسز,5,4,5,2,0,1,س ر س س,front
+T+K+S,True,one frame,signer3-F,ضلع.MP4,ضلع,3,4,3,2,0,1,ظ ل ل ع,front
+T+K+S,True,average,signer3-F,ضلع.MP4,ضلع,3,4,3,2,0,1,ظ ل ل ع,front
+T+K+S,True,majority,signer3-F,ضلع.MP4,ضلع,3,4,3,2,2,0,ظ ل ل ع,front
+T+K+S,True,one frame,signer3-F,طاقت.MP4,طاقت,4,5,4,3,0,1,ط ا گ چ ا,front
+T+K+S,True,average,signer3-F,طاقت.MP4,طاقت,4,5,4,2,0,1,ط ا ت ق و,front
+T+K+S,True,majority,signer3-F,طاقت.MP4,طاقت,4,5,4,2,0,1,ط ا گ ق ی,front
+T+K+S,True,one frame,signer3-F,ظروف.MP4,ظروف,4,7,4,4,0,1,د ض ر و و ف ف,front
+T+K+S,True,average,signer3-F,ظروف.MP4,ظروف,4,7,4,4,0,1,ل ض ر و و ث ف,front
+T+K+S,True,majority,signer3-F,ظروف.MP4,ظروف,4,7,4,4,0,1,ض ض ر و و ف ف,front
+T+K+S,True,one frame,signer3-F,غیر حاضر.MP4,غیر حاضر,7,8,7,3,0,1,غ ر ح ح ا ی ض ر,front
+T+K+S,True,average,signer3-F,غیر حاضر.MP4,غیر حاضر,7,8,7,4,0,1,ع ر ح ح ا ی ض ر,front
+T+K+S,True,majority,signer3-F,غیر حاضر.MP4,غیر حاضر,7,8,7,3,0,1,غ ر ح ح ا ی ض ر,front
+T+K+S,True,one frame,signer3-F,ولید.MP4,ولید,4,6,4,2,0,1,و ل ڈ ی و د,front
+T+K+S,True,average,signer3-F,ولید.MP4,ولید,4,6,4,3,0,1,و ڈ ڈ ی و د,front
+T+K+S,True,majority,signer3-F,ولید.MP4,ولید,4,6,4,2,0,1,و ل ل ی و د,front
+T+K+S,True,one frame,signer3-F,ڈوسے.MP4,ڈوسے,4,4,4,0,0,1,ڈ و س ے,front
+T+K+S,True,average,signer3-F,ڈوسے.MP4,ڈوسے,4,4,4,0,0,1,ڈ و س ے,front
+T+K+S,True,majority,signer3-F,ڈوسے.MP4,ڈوسے,4,4,4,0,0,1,ڈ و س ے,front
+T+K+S,True,one frame,signer4-L,تخلیق.MP4,تخلیق,5,5,5,1,0,1,ت خ ز ی ق,tilted
+T+K+S,True,average,signer4-L,تخلیق.MP4,تخلیق,5,5,5,0,0,1,ت خ ل ی ق,tilted
+T+K+S,True,majority,signer4-L,تخلیق.MP4,تخلیق,5,5,5,0,0,1,ت خ ل ی ق,tilted
+T+K+S,True,one frame,signer4-L,ذرات.MP4,ذرات,4,4,4,2,0,1,ر ر ا ز,tilted
+T+K+S,True,average,signer4-L,ذرات.MP4,ذرات,4,4,4,1,0,1,ر ر ا ت,tilted
+T+K+S,True,majority,signer4-L,ذرات.MP4,ذرات,4,4,4,1,0,1,ر ر ا ت,tilted
+T+K+S,True,one frame,signer4-L,راحت.MP4,راحت,4,3,4,2,4,0,ا ا ت,tilted
+T+K+S,True,average,signer4-L,راحت.MP4,راحت,4,3,4,2,0,1,ا ز ت,tilted
+T+K+S,True,majority,signer4-L,راحت.MP4,راحت,4,3,4,2,2,0,ا ا ت,tilted
+T+K+S,True,one frame,signer4-L,سروسز.MP4,سروسز,5,5,5,1,0,1,س غ و س ز,tilted
+T+K+S,True,average,signer4-L,سروسز.MP4,سروسز,5,5,5,1,0,1,س غ و س ز,tilted
+T+K+S,True,majority,signer4-L,سروسز.MP4,سروسز,5,5,5,1,0,1,س غ و س ز,tilted
+T+K+S,True,one frame,signer4-L,ضلع.MP4,ضلع,3,2,3,2,0,1,ل ق,tilted
+T+K+S,True,average,signer4-L,ضلع.MP4,ضلع,3,2,3,1,0,1,ل ع,tilted
+T+K+S,True,majority,signer4-L,ضلع.MP4,ضلع,3,2,3,1,0,1,ل ع,tilted
+T+K+S,True,one frame,signer4-L,طاقت.MP4,طاقت,4,1,3,3,4,0,ت,tilted
+T+K+S,True,average,signer4-L,طاقت.MP4,طاقت,4,1,3,3,4,0,ق,tilted
+T+K+S,True,majority,signer4-L,طاقت.MP4,طاقت,4,1,4,3,3,0,ت,tilted
+T+K+S,True,one frame,signer4-L,ظروف.MP4,ظروف,4,4,4,1,0,1,ظ ر ی ف,tilted
+T+K+S,True,average,signer4-L,ظروف.MP4,ظروف,4,4,4,1,0,1,ظ ر ی ف,tilted
+T+K+S,True,majority,signer4-L,ظروف.MP4,ظروف,4,4,4,1,0,1,ظ ر ی ف,tilted
+T+K+S,True,one frame,signer4-L,غیر حاضر.MP4,غیر حاضر,7,7,7,0,0,1,غ ی ر ح ا ض ر,tilted
+T+K+S,True,average,signer4-L,غیر حاضر.MP4,غیر حاضر,7,7,7,1,0,1,غ ی ر ح ا ز ر,tilted
+T+K+S,True,majority,signer4-L,غیر حاضر.MP4,غیر حاضر,7,7,7,0,0,1,غ ی ر ح ا ض ر,tilted
+T+K+S,True,one frame,signer4-L,ولید.MP4,ولید,4,4,4,3,4,0,ز ی ل د,tilted
+T+K+S,True,average,signer4-L,ولید.MP4,ولید,4,4,4,3,4,0,ز ی د ز,tilted
+T+K+S,True,majority,signer4-L,ولید.MP4,ولید,4,4,4,2,0,1,ل ی د د,tilted
+T+K+S,True,one frame,signer4-L,ڈوسے.MP4,ڈوسے,4,2,4,2,0,1,و ے,tilted
+T+K+S,True,average,signer4-L,ڈوسے.MP4,ڈوسے,4,2,4,3,0,1,و ص,tilted
+T+K+S,True,majority,signer4-L,ڈوسے.MP4,ڈوسے,4,2,4,2,0,1,و ے,tilted
+T+K+S,True,one frame,signer5-R,تخلیق.MP4,تخلیق,5,6,5,3,0,1,ت س د ل ذ ق,tilted
+T+K+S,True,average,signer5-R,تخلیق.MP4,تخلیق,5,6,5,3,0,1,ت س ا ل گ ق,tilted
+T+K+S,True,majority,signer5-R,تخلیق.MP4,تخلیق,5,6,5,2,0,1,ت ا ا ل ی ق,tilted
+T+K+S,True,one frame,signer5-R,ذرات.MP4,ذرات,4,5,4,1,0,1,ذ ذ ر ا ت,tilted
+T+K+S,True,average,signer5-R,ذرات.MP4,ذرات,4,5,4,1,0,1,د ذ ر ا ت,tilted
+T+K+S,True,majority,signer5-R,ذرات.MP4,ذرات,4,5,4,1,0,1,د ذ ر ا ت,tilted
+T+K+S,True,one frame,signer5-R,ضلع.MP4,ضلع,3,4,3,2,0,1,ض ل ل غ,tilted
+T+K+S,True,average,signer5-R,ضلع.MP4,ضلع,3,4,3,3,0,1,ض ڈ ز غ,tilted
+T+K+S,True,majority,signer5-R,ضلع.MP4,ضلع,3,4,3,2,0,1,ض ل ل غ,tilted
+T+K+S,True,one frame,signer5-R,طاقت.MP4,طاقت,4,4,4,2,4,0,ط ط ق ق,tilted
+T+K+S,True,average,signer5-R,طاقت.MP4,طاقت,4,4,4,3,0,1,ط د گ ق,tilted
+T+K+S,True,majority,signer5-R,طاقت.MP4,طاقت,4,4,4,2,0,1,ط ط ق ق,tilted
+T+K+S,True,one frame,signer5-R,ظروف.MP4,ظروف,4,4,4,0,0,1,ظ ر و ف,tilted
+T+K+S,True,average,signer5-R,ظروف.MP4,ظروف,4,4,4,0,0,1,ظ ر و ف,tilted
+T+K+S,True,majority,signer5-R,ظروف.MP4,ظروف,4,4,4,0,0,1,ظ ر و ف,tilted
+T+K+S,True,one frame,signer5-R,غیر حاضر.MP4,غیر حاضر,7,9,7,3,0,1,غ ی ر ڈ ح ا ر ر ذ,tilted
+T+K+S,True,average,signer5-R,غیر حاضر.MP4,غیر حاضر,7,9,7,3,0,1,غ ی ر ر ح ا ر ر ذ,tilted
+T+K+S,True,majority,signer5-R,غیر حاضر.MP4,غیر حاضر,7,9,7,3,0,1,غ ی ر ر ح ا ر ر ر,tilted
+T+K+S,True,one frame,signer5-R,ڈوسے.MP4,ڈوسے,4,3,4,1,0,1,ڈ و ے,tilted
+T+K+S,True,average,signer5-R,ڈوسے.MP4,ڈوسے,4,3,4,1,0,1,ڈ و ے,tilted
+T+K+S,True,majority,signer5-R,ڈوسے.MP4,ڈوسے,4,3,4,1,0,1,ڈ و ے,tilted
