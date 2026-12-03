@@ -1,0 +1,13 @@
+model,test,clips,raw 1-CER %,decoded 1-CER %,word right %
+public: our takes only,all signers,47,44.0,88.9,87.2
+public: our takes only,signer1-F,10,47.7,90.9,90.0
+public: our takes only,signer2-F,10,54.5,100.0,100.0
+public: our takes only,signer3-F,10,31.8,90.9,90.0
+public: our takes only,signer4-L,10,38.6,65.9,60.0
+public: our takes only,signer5-R,7,48.4,100.0,100.0
+local: our takes + Kamran,all signers,47,57.0,94.2,93.6
+local: our takes + Kamran,signer1-F,10,59.1,100.0,100.0
+local: our takes + Kamran,signer2-F,10,68.2,100.0,100.0
+local: our takes + Kamran,signer3-F,10,40.9,100.0,100.0
+local: our takes + Kamran,signer4-L,10,61.4,81.8,80.0
+local: our takes + Kamran,signer5-R,7,54.8,87.1,85.7

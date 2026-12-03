@@ -1,0 +1,95 @@
+model,signer,video,word,n_letters,n_holds,raw,raw_edits,decoded,decoded_edits,word_right
+public: our takes only,signer1-F,تخلیق.MP4,تخلیق,5,6,ت ح ء ل ی ق,2,تخلیق,0,1
+public: our takes only,signer1-F,ذرات.MP4,ذرات,4,5,ذ ر ر ا ت,1,ذرات,0,1
+public: our takes only,signer1-F,راحت.MP4,راحت,4,5,ر ا ا ک ت,2,راحت,0,1
+public: our takes only,signer1-F,سروسز.MP4,سروسز,5,5,س ر ذ س گ,2,سروسز,0,1
+public: our takes only,signer1-F,ضلع.MP4,ضلع,3,3,ظ ل ق,2,ضلع,0,1
+public: our takes only,signer1-F,طاقت.MP4,طاقت,4,6,ط ط ا ق ت ت,2,طاقت,0,1
+public: our takes only,signer1-F,ظروف.MP4,ظروف,4,5,ظ ر و و ف,1,ظروف,0,1
+public: our takes only,signer1-F,غیر حاضر.MP4,غیر حاضر,7,9,پ ت ر ذ ا ا ظ ر ر,6,غیر حاضر,0,1
+public: our takes only,signer1-F,ولید.MP4,ولید,4,7,و گ ء ی ی د د,4,ولید,0,1
+public: our takes only,signer1-F,ڈوسے.MP4,ڈوسے,4,4,ڈ س س ے,1,طاقت,4,0
+public: our takes only,signer2-F,تخلیق.MP4,تخلیق,5,5,ت ء ل ی ق,1,تخلیق,0,1
+public: our takes only,signer2-F,ذرات.MP4,ذرات,4,4,ذ ر ا ت,0,ذرات,0,1
+public: our takes only,signer2-F,راحت.MP4,راحت,4,5,ر س س ت پ,3,راحت,0,1
+public: our takes only,signer2-F,سروسز.MP4,سروسز,5,4,ر و س ت,2,سروسز,0,1
+public: our takes only,signer2-F,ضلع.MP4,ضلع,3,4,ظ ظ ل ع,2,ضلع,0,1
+public: our takes only,signer2-F,طاقت.MP4,طاقت,4,5,ط ا ق ق پ,2,طاقت,0,1
+public: our takes only,signer2-F,ظروف.MP4,ظروف,4,3,ر و ف,1,ظروف,0,1
+public: our takes only,signer2-F,غیر حاضر.MP4,غیر حاضر,7,6,ق ی ق ا ا ر,4,غیر حاضر,0,1
+public: our takes only,signer2-F,ولید.MP4,ولید,4,4,و ل ث ذ,2,ولید,0,1
+public: our takes only,signer2-F,ڈوسے.MP4,ڈوسے,4,6,ڈ د و س پ پ,3,ڈوسے,0,1
+public: our takes only,signer3-F,تخلیق.MP4,تخلیق,5,7,ص ء ت ی ی ق پ,5,تخلیق,0,1
+public: our takes only,signer3-F,ذرات.MP4,ذرات,4,5,ذ ذ ت ا ت,2,ذرات,0,1
+public: our takes only,signer3-F,راحت.MP4,راحت,4,6,ر ا ک ت ت گ,3,راحت,0,1
+public: our takes only,signer3-F,سروسز.MP4,سروسز,5,4,س ر س ت,2,ذرات,4,0
+public: our takes only,signer3-F,ضلع.MP4,ضلع,3,4,ظ ع ل ع,2,ضلع,0,1
+public: our takes only,signer3-F,طاقت.MP4,طاقت,4,5,ط ا پ پ س,3,طاقت,0,1
+public: our takes only,signer3-F,ظروف.MP4,ظروف,4,7,ز ظ ر و و ف ف,3,ظروف,0,1
+public: our takes only,signer3-F,غیر حاضر.MP4,غیر حاضر,7,8,ع ر ح ح ا ی ظ ر,5,غیر حاضر,0,1
+public: our takes only,signer3-F,ولید.MP4,ولید,4,6,ی گ ڈ ی ی د,4,ولید,0,1
+public: our takes only,signer3-F,ڈوسے.MP4,ڈوسے,4,4,ڈ و س پ,1,ڈوسے,0,1
+public: our takes only,signer4-L,تخلیق.MP4,تخلیق,5,5,ع پ ڈ ی ق,3,تخلیق,0,1
+public: our takes only,signer4-L,ذرات.MP4,ذرات,4,4,ر ر ا ع,2,ذرات,0,1
+public: our takes only,signer4-L,راحت.MP4,راحت,4,3,ا ا ع,3,سروسز,4,0
+public: our takes only,signer4-L,سروسز.MP4,سروسز,5,5,س غ ی س ز,2,سروسز,0,1
+public: our takes only,signer4-L,ضلع.MP4,ضلع,3,2,ل ق,2,ضلع,0,1
+public: our takes only,signer4-L,طاقت.MP4,طاقت,4,1,ق,3,آڑو,4,0
+public: our takes only,signer4-L,ظروف.MP4,ظروف,4,4,ظ ذ ی ف,2,ذرات,3,0
+public: our takes only,signer4-L,غیر حاضر.MP4,غیر حاضر,7,7,ق ی ر ق ا ظ غ,4,غیر حاضر,0,1
+public: our takes only,signer4-L,ولید.MP4,ولید,4,4,ز ی ل د,3,طاقت,4,0
+public: our takes only,signer4-L,ڈوسے.MP4,ڈوسے,4,2,ی ے,3,ڈوسے,0,1
+public: our takes only,signer5-R,تخلیق.MP4,تخلیق,5,6,د س ا ل ذ ق,4,تخلیق,0,1
+public: our takes only,signer5-R,ذرات.MP4,ذرات,4,5,ذ ذ ر س ت,2,ذرات,0,1
+public: our takes only,signer5-R,ضلع.MP4,ضلع,3,4,ظ ڈ ل غ,3,ضلع,0,1
+public: our takes only,signer5-R,طاقت.MP4,طاقت,4,4,ط ط ق گ,2,طاقت,0,1
+public: our takes only,signer5-R,ظروف.MP4,ظروف,4,4,ظ ر و ف,0,ظروف,0,1
+public: our takes only,signer5-R,غیر حاضر.MP4,غیر حاضر,7,9,غ ی ر گ ر ا ظ ر ذ,4,غیر حاضر,0,1
+public: our takes only,signer5-R,ڈوسے.MP4,ڈوسے,4,3,ڈ و ے,1,ڈوسے,0,1
+local: our takes + Kamran,signer1-F,تخلیق.MP4,تخلیق,5,6,ت ح ء ل ی ق,2,تخلیق,0,1
+local: our takes + Kamran,signer1-F,ذرات.MP4,ذرات,4,5,ذ ت ر ا ت,1,ذرات,0,1
+local: our takes + Kamran,signer1-F,راحت.MP4,راحت,4,5,ر ا ا ح ت,1,راحت,0,1
+local: our takes + Kamran,signer1-F,سروسز.MP4,سروسز,5,5,س ر و س د,1,سروسز,0,1
+local: our takes + Kamran,signer1-F,ضلع.MP4,ضلع,3,3,ض ل ق,1,ضلع,0,1
+local: our takes + Kamran,signer1-F,طاقت.MP4,طاقت,4,6,ط ط ز ق ت ز,3,طاقت,0,1
+local: our takes + Kamran,signer1-F,ظروف.MP4,ظروف,4,5,ظ ر و و ف,1,ظروف,0,1
+local: our takes + Kamran,signer1-F,غیر حاضر.MP4,غیر حاضر,7,9,غ ر ر ت ا ا ض ک ر,4,غیر حاضر,0,1
+local: our takes + Kamran,signer1-F,ولید.MP4,ولید,4,7,و و ل ی ی د د,3,ولید,0,1
+local: our takes + Kamran,signer1-F,ڈوسے.MP4,ڈوسے,4,4,ڈ س س ے,1,ڈوسے,0,1
+local: our takes + Kamran,signer2-F,تخلیق.MP4,تخلیق,5,5,ت ء ل ی ق,1,تخلیق,0,1
+local: our takes + Kamran,signer2-F,ذرات.MP4,ذرات,4,4,ذ ر ا ت,0,ذرات,0,1
+local: our takes + Kamran,signer2-F,راحت.MP4,راحت,4,5,ر ا س ت ت,2,راحت,0,1
+local: our takes + Kamran,signer2-F,سروسز.MP4,سروسز,5,4,ر و س ز,1,سروسز,0,1
+local: our takes + Kamran,signer2-F,ضلع.MP4,ضلع,3,4,ض ض ل ع,1,ضلع,0,1
+local: our takes + Kamran,signer2-F,طاقت.MP4,طاقت,4,5,ط ا گ ق ت,1,طاقت,0,1
+local: our takes + Kamran,signer2-F,ظروف.MP4,ظروف,4,3,ر و ف,1,ظروف,0,1
+local: our takes + Kamran,signer2-F,غیر حاضر.MP4,غیر حاضر,7,6,غ و ذ ا ا ر,4,غیر حاضر,0,1
+local: our takes + Kamran,signer2-F,ولید.MP4,ولید,4,4,و ل ث د,1,ولید,0,1
+local: our takes + Kamran,signer2-F,ڈوسے.MP4,ڈوسے,4,6,ڈ ڈ و س ے ے,2,ڈوسے,0,1
+local: our takes + Kamran,signer3-F,تخلیق.MP4,تخلیق,5,7,ص ل ز ی ی ق ع,5,تخلیق,0,1
+local: our takes + Kamran,signer3-F,ذرات.MP4,ذرات,4,5,ذ ذ ذ ا ت,2,ذرات,0,1
+local: our takes + Kamran,signer3-F,راحت.MP4,راحت,4,6,ر ا گ ت ت ا,3,راحت,0,1
+local: our takes + Kamran,signer3-F,سروسز.MP4,سروسز,5,4,س ر س ت,2,سروسز,0,1
+local: our takes + Kamran,signer3-F,ضلع.MP4,ضلع,3,4,ظ ع ل ع,2,ضلع,0,1
+local: our takes + Kamran,signer3-F,طاقت.MP4,طاقت,4,5,ط ا گ چ س,3,طاقت,0,1
+local: our takes + Kamran,signer3-F,ظروف.MP4,ظروف,4,7,د ظ ر و و ف ف,3,ظروف,0,1
+local: our takes + Kamran,signer3-F,غیر حاضر.MP4,غیر حاضر,7,8,غ ر ح ح ا ی ظ ر,4,غیر حاضر,0,1
+local: our takes + Kamran,signer3-F,ولید.MP4,ولید,4,6,و ل ث ی و د,2,ولید,0,1
+local: our takes + Kamran,signer3-F,ڈوسے.MP4,ڈوسے,4,4,ڈ و س ے,0,ڈوسے,0,1
+local: our takes + Kamran,signer4-L,تخلیق.MP4,تخلیق,5,5,ت خ ز ی ق,1,تخلیق,0,1
+local: our takes + Kamran,signer4-L,ذرات.MP4,ذرات,4,4,ر ر ا ز,2,ذرات,0,1
+local: our takes + Kamran,signer4-L,راحت.MP4,راحت,4,3,ا ا ت,2,راحت,0,1
+local: our takes + Kamran,signer4-L,سروسز.MP4,سروسز,5,5,س غ ی س ز,2,سروسز,0,1
+local: our takes + Kamran,signer4-L,ضلع.MP4,ضلع,3,2,ل ع,1,ضلع,0,1
+local: our takes + Kamran,signer4-L,طاقت.MP4,طاقت,4,1,ت,3,ضلع,4,0
+local: our takes + Kamran,signer4-L,ظروف.MP4,ظروف,4,4,ظ ر ی ف,1,ظروف,0,1
+local: our takes + Kamran,signer4-L,غیر حاضر.MP4,غیر حاضر,7,7,غ ی ر ح ا ض ر,0,غیر حاضر,0,1
+local: our takes + Kamran,signer4-L,ولید.MP4,ولید,4,4,ز ی ز د,3,طاقت,4,0
+local: our takes + Kamran,signer4-L,ڈوسے.MP4,ڈوسے,4,2,و ے,2,ڈوسے,0,1
+local: our takes + Kamran,signer5-R,تخلیق.MP4,تخلیق,5,6,ز ی ا ل د ق,4,تخلیق,0,1
+local: our takes + Kamran,signer5-R,ذرات.MP4,ذرات,4,5,ذ ذ ر ا ت,1,ذرات,0,1
+local: our takes + Kamran,signer5-R,ضلع.MP4,ضلع,3,4,ض ڈ ل غ,2,ضلع,0,1
+local: our takes + Kamran,signer5-R,طاقت.MP4,طاقت,4,4,ط ط ق ء,2,کومل,4,0
+local: our takes + Kamran,signer5-R,ظروف.MP4,ظروف,4,4,ظ ر و ف,0,ظروف,0,1
+local: our takes + Kamran,signer5-R,غیر حاضر.MP4,غیر حاضر,7,9,غ ی ر ذ ح ا ر ذ ذ,4,غیر حاضر,0,1
+local: our takes + Kamran,signer5-R,ڈوسے.MP4,ڈوسے,4,3,ڈ و ے,1,ڈوسے,0,1
