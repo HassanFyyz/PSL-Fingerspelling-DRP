@@ -1,5 +1,14 @@
 # Step 2: clean test — do the letter sheets help? (23 Nov 2026, final)
 
+> **Correction (3 Dec 2026).** Kamran's image set appears to be the annotated key frames of
+> PSL-CFRT: the same five signers as our video holds (clothing matches; partly other sessions).
+> So round A, when the sheets are in training, does **not** test people the model has never
+> seen, and its gains from the sheets come from seeing the same people, not from "people
+> variety". Round A with our takes only, and every round B figure, are unaffected. On true
+> strangers (two friends and a class fellow, `results/2026-12-02_new_signers/`), the sheets never
+> help and our takes alone are best.
+
+
 > **Data history.** First run: Kamran's landmarks included 1,348 idle hands. Second run: those
 > rows dropped (1,211 static images). **This run: the idle-hand images re-detected with two hands
 > (`python image_dataset.py`), 2,322 static images.** See `results/2026-11-23_kamran_idle_hand/`.

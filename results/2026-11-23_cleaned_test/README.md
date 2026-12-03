@@ -1,5 +1,14 @@
 # Step 3, point 3: the clean test with cleaned sheets (23 Nov 2026, final)
 
+> **Correction (3 Dec 2026).** Kamran's image set appears to be the annotated key frames of
+> PSL-CFRT: the same five signers as our video holds (clothing matches; partly other sessions).
+> So round A, when the sheets are in training, does **not** test people the model has never
+> seen, and its gains from the sheets come from seeing the same people, not from "people
+> variety". Round A with our takes only, and every round B figure, are unaffected. On true
+> strangers (two friends and a class fellow, `results/2026-12-02_new_signers/`), the sheets never
+> help and our takes alone are best.
+
+
 > **Data history** as in `results/2026-11-23_clean_test/`: this run uses Kamran's re-detected
 > images (2,322 static). Earlier numbers are at the end.
 

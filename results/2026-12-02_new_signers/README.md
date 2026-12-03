@@ -21,9 +21,9 @@ pictures that pass the label check; *private* = Kamran's 2,322 images + our take
 | Kamran's images only | 61.1 | 63.3 | 63.5 | 66.3 |
 | **private + the other friend** | **88.0** | **88.3** | **92.4** | **82.7** |
 
-- **New people recorded on our set-up get 79–86% right with the shipped models.** That is higher
-  than the 64–71% measured on Kamran's studio pictures: our calibration takes match the webcam
-  set-up. Kamran's images alone score only 61–63% on webcam takes.
+- **New people recorded on our set-up get 79–86% right with the shipped models.** Kamran's
+  images alone score only 61–63% on webcam takes. (The earlier 64–71% "Kamran-picture" figures
+  were not stranger tests: his images show the same five signers as the video holds.)
 - **Adding one more person helps most:** +3 to +9 points. One friend fixes whole letters for
   the other: Affan's ک 0% → 100% with Remu in training; Remu's ب 20% → 100% with Affan.
 - **Cleaning the sheets helps again** (public vs old public, SVM): +2.7 and +2.7 points.
@@ -86,6 +86,24 @@ Each friend tested in turn; training = our takes + the other friend + Abdullah 2
 rebuilt on everyone's takes only (`export_geometry_model.py --no-video`): 1,042 takes, 4 people,
 JS parity 0 mismatches. It no longer needs Kamran's images, so there is no separate private model.
 Caveat: two test people, one webcam set-up; other cameras may still benefit from varied data.
+
+## 6. Which training source helps on true strangers? (`training_sources_on_strangers.csv`)
+
+Three strangers (Affan, Remu, and a class fellow recorded 2 Dec and used as a test only, never
+added to the data). Training uses only data from before 1 Dec, so no friend is in it.
+
+| training | Affan | Remu | class fellow | mean (SVM) |
+|---|---|---|---|---|
+| **our takes only (2 people, 291 takes)** | **88.4** | **82.7** | **80.0** | **83.7** |
+| + cleaned sheets | 86.4 | 82.7 | 76.7 | 81.9 |
+| + all sheets | 83.7 | 80.0 | 67.8 | 77.2 |
+| + Kamran's images | 84.7 | 79.0 | 75.0 | 79.6 |
+| Kamran's images only | 61.1 | 63.3 | 62.8 | 62.4 |
+| sheets only | 38.9 | 43.3 | 37.2 | 39.8 |
+
+**Clean webcam takes are what make the model work on new people.** Neither the sheets nor Kamran's
+images add accuracy on webcam strangers for the SVM (ExtraTrees: same pattern, except the class
+fellow, where cleaned or all sheets add 2–4 points).
 
 ## Files
 

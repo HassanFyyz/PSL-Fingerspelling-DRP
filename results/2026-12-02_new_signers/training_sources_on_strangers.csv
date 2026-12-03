@@ -1,0 +1,37 @@
+training,type,test,acc
+our 2 people only (291 takes),SVM,Affan,88.37209302325581
+our 2 people only (291 takes),SVM,Remu,82.66666666666667
+our 2 people only (291 takes),SVM,class fellow,80.0
+our 2 people only (291 takes),ExtraTrees,Affan,87.04318936877077
+our 2 people only (291 takes),ExtraTrees,Remu,80.0
+our 2 people only (291 takes),ExtraTrees,class fellow,77.77777777777779
++ cleaned sheets,SVM,Affan,86.37873754152824
++ cleaned sheets,SVM,Remu,82.66666666666667
++ cleaned sheets,SVM,class fellow,76.66666666666667
++ cleaned sheets,ExtraTrees,Affan,85.04983388704319
++ cleaned sheets,ExtraTrees,Remu,80.0
++ cleaned sheets,ExtraTrees,class fellow,80.0
++ all sheets,SVM,Affan,83.72093023255815
++ all sheets,SVM,Remu,80.0
++ all sheets,SVM,class fellow,67.77777777777779
++ all sheets,ExtraTrees,Affan,87.04318936877077
++ all sheets,ExtraTrees,Remu,79.33333333333333
++ all sheets,ExtraTrees,class fellow,82.22222222222221
++ Kamran,SVM,Affan,84.71760797342192
++ Kamran,SVM,Remu,79.0
++ Kamran,SVM,class fellow,75.0
++ Kamran,ExtraTrees,Affan,84.0531561461794
++ Kamran,ExtraTrees,Remu,77.66666666666666
++ Kamran,ExtraTrees,class fellow,72.22222222222221
+sheets only,SVM,Affan,38.87043189368771
+sheets only,SVM,Remu,43.333333333333336
+sheets only,SVM,class fellow,37.22222222222222
+sheets only,ExtraTrees,Affan,45.182724252491695
+sheets only,ExtraTrees,Remu,53.666666666666664
+sheets only,ExtraTrees,class fellow,55.55555555555556
+Kamran only,SVM,Affan,61.12956810631229
+Kamran only,SVM,Remu,63.33333333333333
+Kamran only,SVM,class fellow,62.77777777777778
+Kamran only,ExtraTrees,Affan,63.45514950166113
+Kamran only,ExtraTrees,Remu,66.33333333333333
+Kamran only,ExtraTrees,class fellow,65.55555555555556

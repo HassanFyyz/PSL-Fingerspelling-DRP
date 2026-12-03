@@ -279,6 +279,11 @@
     - `web/model_geom`: 1,042 takes from Abdullah, Hassan, Affan and Remu (`export_geometry_model.py --no-video`), JS parity 0 mismatches. No sheets, no Kamran: the separate private model is no longer needed.
     - The friends' and Abdullah's 1–2 Dec takes are now in `hold_landmarks.npy` (consent given); the capture JSON files (with image crops) stay out of git.
 
+35. **Correction: Kamran's images show the same five signers as the video holds** (3 Dec).
+    - His set matches the PSL-CFRT annotated key frames (2,014 + 899 = 2,913, as in the papers' tables), and his signers' clothing matches our video signers (e.g. signer3-F's scarf, signer4-L's jacket). So round A of #26–#28 with the sheets in training is not a test on unseen people, and the "sheets add people variety" reading and the 70.8% public-model figure (#32) do not hold as stranger results.
+    - **On true strangers** (Affan, Remu, a class fellow tested but not added), training on our 291 takes alone scores **83.7%** on average (SVM); adding cleaned sheets 81.9%, all sheets 77.2%, Kamran's images 79.6%; Kamran's images alone 62.4%, sheets alone 39.8% (`results/2026-12-02_new_signers/` §6).
+    - **The class fellow (2 Dec, tested only):** GitHub model 78.9%, local model with Kamran 83.9%; with 1 / 3 own takes per letter 90.0 / 92.2%.
+
 **Immediate next actions (in progress or queued):**
 - [ ] **Rebuild the private browser model on other machines** (copy the new cache first, #31), as in #32: `python export_geometry_model.py --with-kamran --no-video`. Done on Abdullah's Mac. Old command for reference: `python export_geometry_model.py --with-kamran --with-official` (on the machine with the official images). The current `web/model_geom_kamran/` was trained on them (#29).
 - [x] **Recover Kamran's idle-hand images** — done: 1,316 recovered, 2,863 usable (#31). Copy the new cache to other copies of his folder.
