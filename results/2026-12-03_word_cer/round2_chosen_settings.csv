@@ -1,0 +1,121 @@
+model,takes,readout,test word,q,K
+T,1 frame,+ drop unsure,تخلیق,0.5,
+T,1 frame,+ drop unsure,ذرات,0.4,
+T,1 frame,+ drop unsure,راحت,0.4,
+T,1 frame,+ drop unsure,سروسز,0.4,
+T,1 frame,+ drop unsure,ضلع,0.3,
+T,1 frame,+ drop unsure,طاقت,0.4,
+T,1 frame,+ drop unsure,ظروف,0.4,
+T,1 frame,+ drop unsure,غیر حاضر,0.4,
+T,1 frame,+ drop unsure,ولید,0.5,
+T,1 frame,+ drop unsure,ڈوسے,0.4,
+T,1 frame,frame runs,تخلیق,,10.0
+T,1 frame,frame runs,ذرات,,10.0
+T,1 frame,frame runs,راحت,,10.0
+T,1 frame,frame runs,سروسز,,10.0
+T,1 frame,frame runs,ضلع,,10.0
+T,1 frame,frame runs,طاقت,,10.0
+T,1 frame,frame runs,ظروف,,10.0
+T,1 frame,frame runs,غیر حاضر,,10.0
+T,1 frame,frame runs,ولید,,10.0
+T,1 frame,frame runs,ڈوسے,,10.0
+T,10 frames,+ drop unsure,تخلیق,0.4,
+T,10 frames,+ drop unsure,ذرات,0.4,
+T,10 frames,+ drop unsure,راحت,0.4,
+T,10 frames,+ drop unsure,سروسز,0.4,
+T,10 frames,+ drop unsure,ضلع,0.4,
+T,10 frames,+ drop unsure,طاقت,0.4,
+T,10 frames,+ drop unsure,ظروف,0.4,
+T,10 frames,+ drop unsure,غیر حاضر,0.4,
+T,10 frames,+ drop unsure,ولید,0.4,
+T,10 frames,+ drop unsure,ڈوسے,0.4,
+T,10 frames,frame runs,تخلیق,,10.0
+T,10 frames,frame runs,ذرات,,10.0
+T,10 frames,frame runs,راحت,,10.0
+T,10 frames,frame runs,سروسز,,10.0
+T,10 frames,frame runs,ضلع,,10.0
+T,10 frames,frame runs,طاقت,,10.0
+T,10 frames,frame runs,ظروف,,10.0
+T,10 frames,frame runs,غیر حاضر,,10.0
+T,10 frames,frame runs,ولید,,10.0
+T,10 frames,frame runs,ڈوسے,,10.0
+T+S,1 frame,+ drop unsure,تخلیق,0.3,
+T+S,1 frame,+ drop unsure,ذرات,0.3,
+T+S,1 frame,+ drop unsure,راحت,0.3,
+T+S,1 frame,+ drop unsure,سروسز,0.3,
+T+S,1 frame,+ drop unsure,ضلع,0.3,
+T+S,1 frame,+ drop unsure,طاقت,0.3,
+T+S,1 frame,+ drop unsure,ظروف,0.3,
+T+S,1 frame,+ drop unsure,غیر حاضر,0.0,
+T+S,1 frame,+ drop unsure,ولید,0.4,
+T+S,1 frame,+ drop unsure,ڈوسے,0.3,
+T+S,1 frame,frame runs,تخلیق,,10.0
+T+S,1 frame,frame runs,ذرات,,10.0
+T+S,1 frame,frame runs,راحت,,10.0
+T+S,1 frame,frame runs,سروسز,,10.0
+T+S,1 frame,frame runs,ضلع,,10.0
+T+S,1 frame,frame runs,طاقت,,10.0
+T+S,1 frame,frame runs,ظروف,,10.0
+T+S,1 frame,frame runs,غیر حاضر,,10.0
+T+S,1 frame,frame runs,ولید,,10.0
+T+S,1 frame,frame runs,ڈوسے,,10.0
+T+S,10 frames,+ drop unsure,تخلیق,0.4,
+T+S,10 frames,+ drop unsure,ذرات,0.4,
+T+S,10 frames,+ drop unsure,راحت,0.4,
+T+S,10 frames,+ drop unsure,سروسز,0.4,
+T+S,10 frames,+ drop unsure,ضلع,0.4,
+T+S,10 frames,+ drop unsure,طاقت,0.4,
+T+S,10 frames,+ drop unsure,ظروف,0.4,
+T+S,10 frames,+ drop unsure,غیر حاضر,0.4,
+T+S,10 frames,+ drop unsure,ولید,0.4,
+T+S,10 frames,+ drop unsure,ڈوسے,0.4,
+T+S,10 frames,frame runs,تخلیق,,10.0
+T+S,10 frames,frame runs,ذرات,,10.0
+T+S,10 frames,frame runs,راحت,,10.0
+T+S,10 frames,frame runs,سروسز,,10.0
+T+S,10 frames,frame runs,ضلع,,10.0
+T+S,10 frames,frame runs,طاقت,,10.0
+T+S,10 frames,frame runs,ظروف,,10.0
+T+S,10 frames,frame runs,غیر حاضر,,10.0
+T+S,10 frames,frame runs,ولید,,10.0
+T+S,10 frames,frame runs,ڈوسے,,10.0
+T+K+S,1 frame,+ drop unsure,تخلیق,0.0,
+T+K+S,1 frame,+ drop unsure,ذرات,0.0,
+T+K+S,1 frame,+ drop unsure,راحت,0.0,
+T+K+S,1 frame,+ drop unsure,سروسز,0.0,
+T+K+S,1 frame,+ drop unsure,ضلع,0.0,
+T+K+S,1 frame,+ drop unsure,طاقت,0.0,
+T+K+S,1 frame,+ drop unsure,ظروف,0.0,
+T+K+S,1 frame,+ drop unsure,غیر حاضر,0.0,
+T+K+S,1 frame,+ drop unsure,ولید,0.0,
+T+K+S,1 frame,+ drop unsure,ڈوسے,0.0,
+T+K+S,1 frame,frame runs,تخلیق,,10.0
+T+K+S,1 frame,frame runs,ذرات,,10.0
+T+K+S,1 frame,frame runs,راحت,,10.0
+T+K+S,1 frame,frame runs,سروسز,,10.0
+T+K+S,1 frame,frame runs,ضلع,,10.0
+T+K+S,1 frame,frame runs,طاقت,,10.0
+T+K+S,1 frame,frame runs,ظروف,,10.0
+T+K+S,1 frame,frame runs,غیر حاضر,,10.0
+T+K+S,1 frame,frame runs,ولید,,10.0
+T+K+S,1 frame,frame runs,ڈوسے,,10.0
+T+K+S,10 frames,+ drop unsure,تخلیق,0.3,
+T+K+S,10 frames,+ drop unsure,ذرات,0.4,
+T+K+S,10 frames,+ drop unsure,راحت,0.4,
+T+K+S,10 frames,+ drop unsure,سروسز,0.4,
+T+K+S,10 frames,+ drop unsure,ضلع,0.4,
+T+K+S,10 frames,+ drop unsure,طاقت,0.4,
+T+K+S,10 frames,+ drop unsure,ظروف,0.4,
+T+K+S,10 frames,+ drop unsure,غیر حاضر,0.4,
+T+K+S,10 frames,+ drop unsure,ولید,0.4,
+T+K+S,10 frames,+ drop unsure,ڈوسے,0.4,
+T+K+S,10 frames,frame runs,تخلیق,,10.0
+T+K+S,10 frames,frame runs,ذرات,,10.0
+T+K+S,10 frames,frame runs,راحت,,10.0
+T+K+S,10 frames,frame runs,سروسز,,10.0
+T+K+S,10 frames,frame runs,ضلع,,10.0
+T+K+S,10 frames,frame runs,طاقت,,10.0
+T+K+S,10 frames,frame runs,ظروف,,10.0
+T+K+S,10 frames,frame runs,غیر حاضر,,10.0
+T+K+S,10 frames,frame runs,ولید,,10.0
+T+K+S,10 frames,frame runs,ڈوسے,,10.0

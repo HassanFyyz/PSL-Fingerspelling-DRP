@@ -1,0 +1,1129 @@
+model,takes,readout,signer,word,truth,output
+T,1 frame,majority,signer1-F,تخلیق,ت خ ل ی ق,ت ح ء ء ی ق
+T,1 frame,majority,signer1-F,ذرات,ذ ر ا ت,ذ ر ر ا ت
+T,1 frame,majority,signer1-F,راحت,ر ا ح ت,ر ا ا ح ت
+T,1 frame,majority,signer1-F,سروسز,س ر و س ز,س ر ی س د
+T,1 frame,majority,signer1-F,ضلع,ض ل ع,ظ ل ق
+T,1 frame,majority,signer1-F,طاقت,ط ا ق ت,ط ط ص ق ت ت
+T,1 frame,majority,signer1-F,ظروف,ظ ر و ف,ظ ر و و ف
+T,1 frame,majority,signer1-F,غیر حاضر,غ ی ر ح ا ض ر,ق ر ر ح ا ا ظ ر ر
+T,1 frame,majority,signer1-F,ولید,و ل ی د,و گ ء ی ی د د
+T,1 frame,majority,signer1-F,ڈوسے,ڈ و س ے,ڈ س س ے
+T,1 frame,majority,signer2-F,تخلیق,ت خ ل ی ق,ت ء ل ی ق
+T,1 frame,majority,signer2-F,ذرات,ذ ر ا ت,ذ ر ا ت
+T,1 frame,majority,signer2-F,راحت,ر ا ح ت,ر س گ ت پ
+T,1 frame,majority,signer2-F,سروسز,س ر و س ز,ر و س ت
+T,1 frame,majority,signer2-F,ضلع,ض ل ع,ظ ظ ل گ
+T,1 frame,majority,signer2-F,طاقت,ط ا ق ت,ط ا ق ق پ
+T,1 frame,majority,signer2-F,ظروف,ظ ر و ف,ر و ف
+T,1 frame,majority,signer2-F,غیر حاضر,غ ی ر ح ا ض ر,ق ی ح ا ا ر
+T,1 frame,majority,signer2-F,ولید,و ل ی د,و ل ث د
+T,1 frame,majority,signer2-F,ڈوسے,ڈ و س ے,ڈ ڈ و س ص پ
+T,1 frame,majority,signer3-F,تخلیق,ت خ ل ی ق,ص ء ت ی ی ق ق
+T,1 frame,majority,signer3-F,ذرات,ذ ر ا ت,ذ ذ ت ا ت
+T,1 frame,majority,signer3-F,راحت,ر ا ح ت,ر ا ح ت ت س
+T,1 frame,majority,signer3-F,سروسز,س ر و س ز,س ر س س
+T,1 frame,majority,signer3-F,ضلع,ض ل ع,ظ د ل ع
+T,1 frame,majority,signer3-F,طاقت,ط ا ق ت,ط ا پ ق س
+T,1 frame,majority,signer3-F,ظروف,ظ ر و ف,ز ظ ر و و ف ف
+T,1 frame,majority,signer3-F,غیر حاضر,غ ی ر ح ا ض ر,ع ر ح ح ا ی ظ ر
+T,1 frame,majority,signer3-F,ولید,و ل ی د,ی ل ی ی ی د
+T,1 frame,majority,signer3-F,ڈوسے,ڈ و س ے,ڈ و س پ
+T,1 frame,majority,signer4-L,تخلیق,ت خ ل ی ق,ز پ ل ی ق
+T,1 frame,majority,signer4-L,ذرات,ذ ر ا ت,ر ر ا د
+T,1 frame,majority,signer4-L,راحت,ر ا ح ت,ا ا ق
+T,1 frame,majority,signer4-L,سروسز,س ر و س ز,س غ ی س ز
+T,1 frame,majority,signer4-L,ضلع,ض ل ع,ل ع
+T,1 frame,majority,signer4-L,طاقت,ط ا ق ت,ق
+T,1 frame,majority,signer4-L,ظروف,ظ ر و ف,ظ ذ ی ف
+T,1 frame,majority,signer4-L,غیر حاضر,غ ی ر ح ا ض ر,ق ی ر ق ا ظ ر
+T,1 frame,majority,signer4-L,ولید,و ل ی د,ل ی د ت
+T,1 frame,majority,signer4-L,ڈوسے,ڈ و س ے,ی ے
+T,1 frame,majority,signer5-R,تخلیق,ت خ ل ی ق,د س ص ل ی ق
+T,1 frame,majority,signer5-R,ذرات,ذ ر ا ت,د ذ ر س ت
+T,1 frame,majority,signer5-R,ضلع,ض ل ع,ظ ڈ ل ع
+T,1 frame,majority,signer5-R,طاقت,ط ا ق ت,ط ط ق ق
+T,1 frame,majority,signer5-R,ظروف,ظ ر و ف,ث ر و ف
+T,1 frame,majority,signer5-R,غیر حاضر,غ ی ر ح ا ض ر,غ ی ر ذ گ ا ظ ر ذ
+T,1 frame,majority,signer5-R,ڈوسے,ڈ و س ے,ڈ و ے
+T,1 frame,+ merge repeats,signer1-F,تخلیق,ت خ ل ی ق,ت ح ء ی ق
+T,1 frame,+ merge repeats,signer1-F,ذرات,ذ ر ا ت,ذ ر ا ت
+T,1 frame,+ merge repeats,signer1-F,راحت,ر ا ح ت,ر ا ح ت
+T,1 frame,+ merge repeats,signer1-F,سروسز,س ر و س ز,س ر ی س د
+T,1 frame,+ merge repeats,signer1-F,ضلع,ض ل ع,ظ ل ق
+T,1 frame,+ merge repeats,signer1-F,طاقت,ط ا ق ت,ط ص ق ت
+T,1 frame,+ merge repeats,signer1-F,ظروف,ظ ر و ف,ظ ر و ف
+T,1 frame,+ merge repeats,signer1-F,غیر حاضر,غ ی ر ح ا ض ر,ق ر ح ا ظ ر
+T,1 frame,+ merge repeats,signer1-F,ولید,و ل ی د,و گ ء ی د
+T,1 frame,+ merge repeats,signer1-F,ڈوسے,ڈ و س ے,ڈ س ے
+T,1 frame,+ merge repeats,signer2-F,تخلیق,ت خ ل ی ق,ت ء ل ی ق
+T,1 frame,+ merge repeats,signer2-F,ذرات,ذ ر ا ت,ذ ر ا ت
+T,1 frame,+ merge repeats,signer2-F,راحت,ر ا ح ت,ر س گ ت پ
+T,1 frame,+ merge repeats,signer2-F,سروسز,س ر و س ز,ر و س ت
+T,1 frame,+ merge repeats,signer2-F,ضلع,ض ل ع,ظ ل گ
+T,1 frame,+ merge repeats,signer2-F,طاقت,ط ا ق ت,ط ا ق پ
+T,1 frame,+ merge repeats,signer2-F,ظروف,ظ ر و ف,ر و ف
+T,1 frame,+ merge repeats,signer2-F,غیر حاضر,غ ی ر ح ا ض ر,ق ی ح ا ر
+T,1 frame,+ merge repeats,signer2-F,ولید,و ل ی د,و ل ث د
+T,1 frame,+ merge repeats,signer2-F,ڈوسے,ڈ و س ے,ڈ و س ص پ
+T,1 frame,+ merge repeats,signer3-F,تخلیق,ت خ ل ی ق,ص ء ت ی ق
+T,1 frame,+ merge repeats,signer3-F,ذرات,ذ ر ا ت,ذ ت ا ت
+T,1 frame,+ merge repeats,signer3-F,راحت,ر ا ح ت,ر ا ح ت س
+T,1 frame,+ merge repeats,signer3-F,سروسز,س ر و س ز,س ر س
+T,1 frame,+ merge repeats,signer3-F,ضلع,ض ل ع,ظ د ل ع
+T,1 frame,+ merge repeats,signer3-F,طاقت,ط ا ق ت,ط ا پ ق س
+T,1 frame,+ merge repeats,signer3-F,ظروف,ظ ر و ف,ز ظ ر و ف
+T,1 frame,+ merge repeats,signer3-F,غیر حاضر,غ ی ر ح ا ض ر,ع ر ح ا ی ظ ر
+T,1 frame,+ merge repeats,signer3-F,ولید,و ل ی د,ی ل ی د
+T,1 frame,+ merge repeats,signer3-F,ڈوسے,ڈ و س ے,ڈ و س پ
+T,1 frame,+ merge repeats,signer4-L,تخلیق,ت خ ل ی ق,ز پ ل ی ق
+T,1 frame,+ merge repeats,signer4-L,ذرات,ذ ر ا ت,ر ا د
+T,1 frame,+ merge repeats,signer4-L,راحت,ر ا ح ت,ا ق
+T,1 frame,+ merge repeats,signer4-L,سروسز,س ر و س ز,س غ ی س ز
+T,1 frame,+ merge repeats,signer4-L,ضلع,ض ل ع,ل ع
+T,1 frame,+ merge repeats,signer4-L,طاقت,ط ا ق ت,ق
+T,1 frame,+ merge repeats,signer4-L,ظروف,ظ ر و ف,ظ ذ ی ف
+T,1 frame,+ merge repeats,signer4-L,غیر حاضر,غ ی ر ح ا ض ر,ق ی ر ق ا ظ ر
+T,1 frame,+ merge repeats,signer4-L,ولید,و ل ی د,ل ی د ت
+T,1 frame,+ merge repeats,signer4-L,ڈوسے,ڈ و س ے,ی ے
+T,1 frame,+ merge repeats,signer5-R,تخلیق,ت خ ل ی ق,د س ص ل ی ق
+T,1 frame,+ merge repeats,signer5-R,ذرات,ذ ر ا ت,د ذ ر س ت
+T,1 frame,+ merge repeats,signer5-R,ضلع,ض ل ع,ظ ڈ ل ع
+T,1 frame,+ merge repeats,signer5-R,طاقت,ط ا ق ت,ط ق
+T,1 frame,+ merge repeats,signer5-R,ظروف,ظ ر و ف,ث ر و ف
+T,1 frame,+ merge repeats,signer5-R,غیر حاضر,غ ی ر ح ا ض ر,غ ی ر ذ گ ا ظ ر ذ
+T,1 frame,+ merge repeats,signer5-R,ڈوسے,ڈ و س ے,ڈ و ے
+T,1 frame,+ drop unsure,signer1-F,تخلیق,ت خ ل ی ق,ت ح ء ی ق
+T,1 frame,+ drop unsure,signer1-F,ذرات,ذ ر ا ت,ذ ر ا ت
+T,1 frame,+ drop unsure,signer1-F,راحت,ر ا ح ت,ر ا ح ت
+T,1 frame,+ drop unsure,signer1-F,سروسز,س ر و س ز,س ر ی س د
+T,1 frame,+ drop unsure,signer1-F,ضلع,ض ل ع,ظ ل ق
+T,1 frame,+ drop unsure,signer1-F,طاقت,ط ا ق ت,ط ص ق ت
+T,1 frame,+ drop unsure,signer1-F,ظروف,ظ ر و ف,ظ ر و ف
+T,1 frame,+ drop unsure,signer1-F,غیر حاضر,غ ی ر ح ا ض ر,ق ر ح ا ظ ر
+T,1 frame,+ drop unsure,signer1-F,ولید,و ل ی د,و گ ء ی د
+T,1 frame,+ drop unsure,signer1-F,ڈوسے,ڈ و س ے,ڈ س ے
+T,1 frame,+ drop unsure,signer2-F,تخلیق,ت خ ل ی ق,ت ء ل ی ق
+T,1 frame,+ drop unsure,signer2-F,ذرات,ذ ر ا ت,ذ ر ا ت
+T,1 frame,+ drop unsure,signer2-F,راحت,ر ا ح ت,ر س گ ت پ
+T,1 frame,+ drop unsure,signer2-F,سروسز,س ر و س ز,ر و س
+T,1 frame,+ drop unsure,signer2-F,ضلع,ض ل ع,ظ ل گ
+T,1 frame,+ drop unsure,signer2-F,طاقت,ط ا ق ت,ط ا ق پ
+T,1 frame,+ drop unsure,signer2-F,ظروف,ظ ر و ف,ر و ف
+T,1 frame,+ drop unsure,signer2-F,غیر حاضر,غ ی ر ح ا ض ر,ق ی ح ا ر
+T,1 frame,+ drop unsure,signer2-F,ولید,و ل ی د,و ل ث د
+T,1 frame,+ drop unsure,signer2-F,ڈوسے,ڈ و س ے,ڈ و س ص پ
+T,1 frame,+ drop unsure,signer3-F,تخلیق,ت خ ل ی ق,ء ی ق
+T,1 frame,+ drop unsure,signer3-F,ذرات,ذ ر ا ت,ذ ت ا ت
+T,1 frame,+ drop unsure,signer3-F,راحت,ر ا ح ت,ر ا ح ت س
+T,1 frame,+ drop unsure,signer3-F,سروسز,س ر و س ز,س ر س
+T,1 frame,+ drop unsure,signer3-F,ضلع,ض ل ع,ظ د ل ع
+T,1 frame,+ drop unsure,signer3-F,طاقت,ط ا ق ت,ط ا پ ق س
+T,1 frame,+ drop unsure,signer3-F,ظروف,ظ ر و ف,ز ظ ر و ف
+T,1 frame,+ drop unsure,signer3-F,غیر حاضر,غ ی ر ح ا ض ر,ع ر ح ا ی ظ ر
+T,1 frame,+ drop unsure,signer3-F,ولید,و ل ی د,ی د
+T,1 frame,+ drop unsure,signer3-F,ڈوسے,ڈ و س ے,ڈ و س پ
+T,1 frame,+ drop unsure,signer4-L,تخلیق,ت خ ل ی ق,ز پ ل ی ق
+T,1 frame,+ drop unsure,signer4-L,ذرات,ذ ر ا ت,ر ا د
+T,1 frame,+ drop unsure,signer4-L,راحت,ر ا ح ت,ا
+T,1 frame,+ drop unsure,signer4-L,سروسز,س ر و س ز,س غ ی س ز
+T,1 frame,+ drop unsure,signer4-L,ضلع,ض ل ع,ل ع
+T,1 frame,+ drop unsure,signer4-L,طاقت,ط ا ق ت,ق
+T,1 frame,+ drop unsure,signer4-L,ظروف,ظ ر و ف,ظ ذ ی ف
+T,1 frame,+ drop unsure,signer4-L,غیر حاضر,غ ی ر ح ا ض ر,ق ی ر ق ا ظ ر
+T,1 frame,+ drop unsure,signer4-L,ولید,و ل ی د,ی
+T,1 frame,+ drop unsure,signer4-L,ڈوسے,ڈ و س ے,ی ے
+T,1 frame,+ drop unsure,signer5-R,تخلیق,ت خ ل ی ق,د ل ق
+T,1 frame,+ drop unsure,signer5-R,ذرات,ذ ر ا ت,د ذ ر ت
+T,1 frame,+ drop unsure,signer5-R,ضلع,ض ل ع,ظ ڈ ل ع
+T,1 frame,+ drop unsure,signer5-R,طاقت,ط ا ق ت,ط ق
+T,1 frame,+ drop unsure,signer5-R,ظروف,ظ ر و ف,ث ر و ف
+T,1 frame,+ drop unsure,signer5-R,غیر حاضر,غ ی ر ح ا ض ر,غ ی ر ذ گ ا ظ ر ذ
+T,1 frame,+ drop unsure,signer5-R,ڈوسے,ڈ و س ے,ڈ و ے
+T,1 frame,frame runs,signer1-F,تخلیق,ت خ ل ی ق,ت خ ء ی ق
+T,1 frame,frame runs,signer1-F,ذرات,ذ ر ا ت,ذ ر ا ت
+T,1 frame,frame runs,signer1-F,راحت,ر ا ح ت,پ ر ژ ا ت
+T,1 frame,frame runs,signer1-F,سروسز,س ر و س ز,س ر ی س ز
+T,1 frame,frame runs,signer1-F,ضلع,ض ل ع,ظ ل ع ق ع
+T,1 frame,frame runs,signer1-F,طاقت,ط ا ق ت,ط ص ق ت
+T,1 frame,frame runs,signer1-F,ظروف,ظ ر و ف,ظ ر و ف
+T,1 frame,frame runs,signer1-F,غیر حاضر,غ ی ر ح ا ض ر,ی ر ژ ا ظ ز ر
+T,1 frame,frame runs,signer1-F,ولید,و ل ی د,و ء ی گ د
+T,1 frame,frame runs,signer1-F,ڈوسے,ڈ و س ے,ڈ و س ے
+T,1 frame,frame runs,signer2-F,تخلیق,ت خ ل ی ق,ت ء ل ی ق
+T,1 frame,frame runs,signer2-F,ذرات,ذ ر ا ت,ذ ر ا ت
+T,1 frame,frame runs,signer2-F,راحت,ر ا ح ت,ر ت
+T,1 frame,frame runs,signer2-F,سروسز,س ر و س ز,ا ر س د
+T,1 frame,frame runs,signer2-F,ضلع,ض ل ع,ل
+T,1 frame,frame runs,signer2-F,طاقت,ط ا ق ت,ط ا ق پ
+T,1 frame,frame runs,signer2-F,ظروف,ظ ر و ف,ظ ر و ف
+T,1 frame,frame runs,signer2-F,غیر حاضر,غ ی ر ح ا ض ر,ق ی ر ح ا ظ ر
+T,1 frame,frame runs,signer2-F,ولید,و ل ی د,و ل ی د ذ
+T,1 frame,frame runs,signer2-F,ڈوسے,ڈ و س ے,ڈ و پ
+T,1 frame,frame runs,signer3-F,تخلیق,ت خ ل ی ق,ت ء ل ی ق
+T,1 frame,frame runs,signer3-F,ذرات,ذ ر ا ت,ذ ت ر ا ت
+T,1 frame,frame runs,signer3-F,راحت,ر ا ح ت,ر ا ت س
+T,1 frame,frame runs,signer3-F,سروسز,س ر و س ز,س ر و س
+T,1 frame,frame runs,signer3-F,ضلع,ض ل ع,ظ ل ع
+T,1 frame,frame runs,signer3-F,طاقت,ط ا ق ت,ط ا ق
+T,1 frame,frame runs,signer3-F,ظروف,ظ ر و ف,ظ ر و ف
+T,1 frame,frame runs,signer3-F,غیر حاضر,غ ی ر ح ا ض ر,ع ی ر گ ا ی ظ ر
+T,1 frame,frame runs,signer3-F,ولید,و ل ی د,ی ل ی د
+T,1 frame,frame runs,signer3-F,ڈوسے,ڈ و س ے,ڈ و ی س پ
+T,1 frame,frame runs,signer4-L,تخلیق,ت خ ل ی ق,پ ل ی ق
+T,1 frame,frame runs,signer4-L,ذرات,ذ ر ا ت,ر ا ز
+T,1 frame,frame runs,signer4-L,راحت,ر ا ح ت,ذ ا
+T,1 frame,frame runs,signer4-L,سروسز,س ر و س ز,س غ ی س ز
+T,1 frame,frame runs,signer4-L,ضلع,ض ل ع,ل
+T,1 frame,frame runs,signer4-L,طاقت,ط ا ق ت,ق
+T,1 frame,frame runs,signer4-L,ظروف,ظ ر و ف,ظ ی ف
+T,1 frame,frame runs,signer4-L,غیر حاضر,غ ی ر ح ا ض ر,ق ی ر ق ا ظ ر
+T,1 frame,frame runs,signer4-L,ولید,و ل ی د,ی ل ی
+T,1 frame,frame runs,signer4-L,ڈوسے,ڈ و س ے,ز ی س ے
+T,1 frame,frame runs,signer5-R,تخلیق,ت خ ل ی ق,گ ل ی ق
+T,1 frame,frame runs,signer5-R,ذرات,ذ ر ا ت,ر ت
+T,1 frame,frame runs,signer5-R,ضلع,ض ل ع,ظ ل غ ع
+T,1 frame,frame runs,signer5-R,طاقت,ط ا ق ت,ط ق
+T,1 frame,frame runs,signer5-R,ظروف,ظ ر و ف,ث و ف
+T,1 frame,frame runs,signer5-R,غیر حاضر,غ ی ر ح ا ض ر,غ ی ذ گ ا ر
+T,1 frame,frame runs,signer5-R,ڈوسے,ڈ و س ے,ڈ و ے
+T,10 frames,majority,signer1-F,تخلیق,ت خ ل ی ق,ت ح ء ل ی ق
+T,10 frames,majority,signer1-F,ذرات,ذ ر ا ت,ذ ر ر ا ت
+T,10 frames,majority,signer1-F,راحت,ر ا ح ت,ر ا ا ح ت
+T,10 frames,majority,signer1-F,سروسز,س ر و س ز,س ر ی س ر
+T,10 frames,majority,signer1-F,ضلع,ض ل ع,ظ ل ق
+T,10 frames,majority,signer1-F,طاقت,ط ا ق ت,ط ط ص ق ت ت
+T,10 frames,majority,signer1-F,ظروف,ظ ر و ف,ظ ر و و ف
+T,10 frames,majority,signer1-F,غیر حاضر,غ ی ر ح ا ض ر,ق ر ر ح ا ا ظ ر ر
+T,10 frames,majority,signer1-F,ولید,و ل ی د,و گ ء ی ی د ذ
+T,10 frames,majority,signer1-F,ڈوسے,ڈ و س ے,ڈ س س ے
+T,10 frames,majority,signer2-F,تخلیق,ت خ ل ی ق,ت ء ل ی ق
+T,10 frames,majority,signer2-F,ذرات,ذ ر ا ت,ذ ر ا ت
+T,10 frames,majority,signer2-F,راحت,ر ا ح ت,ر ا گ ت ت
+T,10 frames,majority,signer2-F,سروسز,س ر و س ز,ذ و س پ
+T,10 frames,majority,signer2-F,ضلع,ض ل ع,ظ ظ ل گ
+T,10 frames,majority,signer2-F,طاقت,ط ا ق ت,ط ا ق ق پ
+T,10 frames,majority,signer2-F,ظروف,ظ ر و ف,ر و ف
+T,10 frames,majority,signer2-F,غیر حاضر,غ ی ر ح ا ض ر,ق ی ح ا ا ر
+T,10 frames,majority,signer2-F,ولید,و ل ی د,و ل ث ذ
+T,10 frames,majority,signer2-F,ڈوسے,ڈ و س ے,ڈ ڈ و س پ پ
+T,10 frames,majority,signer3-F,تخلیق,ت خ ل ی ق,ص ء ت ی ی ق ق
+T,10 frames,majority,signer3-F,ذرات,ذ ر ا ت,ذ ذ ت ا ت
+T,10 frames,majority,signer3-F,راحت,ر ا ح ت,ر ا ح ت ت س
+T,10 frames,majority,signer3-F,سروسز,س ر و س ز,س ر س ت
+T,10 frames,majority,signer3-F,ضلع,ض ل ع,ظ ل ل ع
+T,10 frames,majority,signer3-F,طاقت,ط ا ق ت,ط ا پ ق ت
+T,10 frames,majority,signer3-F,ظروف,ظ ر و ف,پ ظ ر و و ف ف
+T,10 frames,majority,signer3-F,غیر حاضر,غ ی ر ح ا ض ر,ع ر ح ح ا ی ظ ر
+T,10 frames,majority,signer3-F,ولید,و ل ی د,ی ل ی ی ی ذ
+T,10 frames,majority,signer3-F,ڈوسے,ڈ و س ے,ڈ و س پ
+T,10 frames,majority,signer4-L,تخلیق,ت خ ل ی ق,ق ق ل ی ق
+T,10 frames,majority,signer4-L,ذرات,ذ ر ا ت,ر ر ا د
+T,10 frames,majority,signer4-L,راحت,ر ا ح ت,ا ا ت
+T,10 frames,majority,signer4-L,سروسز,س ر و س ز,س غ ی س ز
+T,10 frames,majority,signer4-L,ضلع,ض ل ع,ل ع
+T,10 frames,majority,signer4-L,طاقت,ط ا ق ت,ق
+T,10 frames,majority,signer4-L,ظروف,ظ ر و ف,ظ ر ی ف
+T,10 frames,majority,signer4-L,غیر حاضر,غ ی ر ح ا ض ر,ق ی ر ق ا ظ ر
+T,10 frames,majority,signer4-L,ولید,و ل ی د,ر ی ر ت
+T,10 frames,majority,signer4-L,ڈوسے,ڈ و س ے,ی ص
+T,10 frames,majority,signer5-R,تخلیق,ت خ ل ی ق,د س گ ل ی ق
+T,10 frames,majority,signer5-R,ذرات,ذ ر ا ت,ذ ذ ر ا ت
+T,10 frames,majority,signer5-R,ضلع,ض ل ع,ظ ڈ ل ع
+T,10 frames,majority,signer5-R,طاقت,ط ا ق ت,ط ط ق ق
+T,10 frames,majority,signer5-R,ظروف,ظ ر و ف,ظ ر و ف
+T,10 frames,majority,signer5-R,غیر حاضر,غ ی ر ح ا ض ر,غ ی ر ذ گ ا ظ ذ ذ
+T,10 frames,majority,signer5-R,ڈوسے,ڈ و س ے,ڈ و ے
+T,10 frames,+ merge repeats,signer1-F,تخلیق,ت خ ل ی ق,ت ح ء ل ی ق
+T,10 frames,+ merge repeats,signer1-F,ذرات,ذ ر ا ت,ذ ر ا ت
+T,10 frames,+ merge repeats,signer1-F,راحت,ر ا ح ت,ر ا ح ت
+T,10 frames,+ merge repeats,signer1-F,سروسز,س ر و س ز,س ر ی س ر
+T,10 frames,+ merge repeats,signer1-F,ضلع,ض ل ع,ظ ل ق
+T,10 frames,+ merge repeats,signer1-F,طاقت,ط ا ق ت,ط ص ق ت
+T,10 frames,+ merge repeats,signer1-F,ظروف,ظ ر و ف,ظ ر و ف
+T,10 frames,+ merge repeats,signer1-F,غیر حاضر,غ ی ر ح ا ض ر,ق ر ح ا ظ ر
+T,10 frames,+ merge repeats,signer1-F,ولید,و ل ی د,و گ ء ی د ذ
+T,10 frames,+ merge repeats,signer1-F,ڈوسے,ڈ و س ے,ڈ س ے
+T,10 frames,+ merge repeats,signer2-F,تخلیق,ت خ ل ی ق,ت ء ل ی ق
+T,10 frames,+ merge repeats,signer2-F,ذرات,ذ ر ا ت,ذ ر ا ت
+T,10 frames,+ merge repeats,signer2-F,راحت,ر ا ح ت,ر ا گ ت
+T,10 frames,+ merge repeats,signer2-F,سروسز,س ر و س ز,ذ و س پ
+T,10 frames,+ merge repeats,signer2-F,ضلع,ض ل ع,ظ ل گ
+T,10 frames,+ merge repeats,signer2-F,طاقت,ط ا ق ت,ط ا ق پ
+T,10 frames,+ merge repeats,signer2-F,ظروف,ظ ر و ف,ر و ف
+T,10 frames,+ merge repeats,signer2-F,غیر حاضر,غ ی ر ح ا ض ر,ق ی ح ا ر
+T,10 frames,+ merge repeats,signer2-F,ولید,و ل ی د,و ل ث ذ
+T,10 frames,+ merge repeats,signer2-F,ڈوسے,ڈ و س ے,ڈ و س پ
+T,10 frames,+ merge repeats,signer3-F,تخلیق,ت خ ل ی ق,ص ء ت ی ق
+T,10 frames,+ merge repeats,signer3-F,ذرات,ذ ر ا ت,ذ ت ا ت
+T,10 frames,+ merge repeats,signer3-F,راحت,ر ا ح ت,ر ا ح ت س
+T,10 frames,+ merge repeats,signer3-F,سروسز,س ر و س ز,س ر س ت
+T,10 frames,+ merge repeats,signer3-F,ضلع,ض ل ع,ظ ل ع
+T,10 frames,+ merge repeats,signer3-F,طاقت,ط ا ق ت,ط ا پ ق ت
+T,10 frames,+ merge repeats,signer3-F,ظروف,ظ ر و ف,پ ظ ر و ف
+T,10 frames,+ merge repeats,signer3-F,غیر حاضر,غ ی ر ح ا ض ر,ع ر ح ا ی ظ ر
+T,10 frames,+ merge repeats,signer3-F,ولید,و ل ی د,ی ل ی ذ
+T,10 frames,+ merge repeats,signer3-F,ڈوسے,ڈ و س ے,ڈ و س پ
+T,10 frames,+ merge repeats,signer4-L,تخلیق,ت خ ل ی ق,ق ل ی ق
+T,10 frames,+ merge repeats,signer4-L,ذرات,ذ ر ا ت,ر ا د
+T,10 frames,+ merge repeats,signer4-L,راحت,ر ا ح ت,ا ت
+T,10 frames,+ merge repeats,signer4-L,سروسز,س ر و س ز,س غ ی س ز
+T,10 frames,+ merge repeats,signer4-L,ضلع,ض ل ع,ل ع
+T,10 frames,+ merge repeats,signer4-L,طاقت,ط ا ق ت,ق
+T,10 frames,+ merge repeats,signer4-L,ظروف,ظ ر و ف,ظ ر ی ف
+T,10 frames,+ merge repeats,signer4-L,غیر حاضر,غ ی ر ح ا ض ر,ق ی ر ق ا ظ ر
+T,10 frames,+ merge repeats,signer4-L,ولید,و ل ی د,ر ی ر ت
+T,10 frames,+ merge repeats,signer4-L,ڈوسے,ڈ و س ے,ی ص
+T,10 frames,+ merge repeats,signer5-R,تخلیق,ت خ ل ی ق,د س گ ل ی ق
+T,10 frames,+ merge repeats,signer5-R,ذرات,ذ ر ا ت,ذ ر ا ت
+T,10 frames,+ merge repeats,signer5-R,ضلع,ض ل ع,ظ ڈ ل ع
+T,10 frames,+ merge repeats,signer5-R,طاقت,ط ا ق ت,ط ق
+T,10 frames,+ merge repeats,signer5-R,ظروف,ظ ر و ف,ظ ر و ف
+T,10 frames,+ merge repeats,signer5-R,غیر حاضر,غ ی ر ح ا ض ر,غ ی ر ذ گ ا ظ ذ
+T,10 frames,+ merge repeats,signer5-R,ڈوسے,ڈ و س ے,ڈ و ے
+T,10 frames,+ drop unsure,signer1-F,تخلیق,ت خ ل ی ق,ت ح ء ل ی ق
+T,10 frames,+ drop unsure,signer1-F,ذرات,ذ ر ا ت,ذ ر ا ت
+T,10 frames,+ drop unsure,signer1-F,راحت,ر ا ح ت,ر ا ح ت
+T,10 frames,+ drop unsure,signer1-F,سروسز,س ر و س ز,س ر ی س ر
+T,10 frames,+ drop unsure,signer1-F,ضلع,ض ل ع,ظ ل ق
+T,10 frames,+ drop unsure,signer1-F,طاقت,ط ا ق ت,ط ص ق ت
+T,10 frames,+ drop unsure,signer1-F,ظروف,ظ ر و ف,ظ ر و ف
+T,10 frames,+ drop unsure,signer1-F,غیر حاضر,غ ی ر ح ا ض ر,ق ر ح ا ظ ر
+T,10 frames,+ drop unsure,signer1-F,ولید,و ل ی د,و گ ء ی د ذ
+T,10 frames,+ drop unsure,signer1-F,ڈوسے,ڈ و س ے,ڈ س ے
+T,10 frames,+ drop unsure,signer2-F,تخلیق,ت خ ل ی ق,ت ء ل ی ق
+T,10 frames,+ drop unsure,signer2-F,ذرات,ذ ر ا ت,ذ ر ا ت
+T,10 frames,+ drop unsure,signer2-F,راحت,ر ا ح ت,ر ا گ ت
+T,10 frames,+ drop unsure,signer2-F,سروسز,س ر و س ز,ذ و س پ
+T,10 frames,+ drop unsure,signer2-F,ضلع,ض ل ع,ظ ل گ
+T,10 frames,+ drop unsure,signer2-F,طاقت,ط ا ق ت,ط ا ق پ
+T,10 frames,+ drop unsure,signer2-F,ظروف,ظ ر و ف,ر و ف
+T,10 frames,+ drop unsure,signer2-F,غیر حاضر,غ ی ر ح ا ض ر,ق ی ح ا ر
+T,10 frames,+ drop unsure,signer2-F,ولید,و ل ی د,و ل ث ذ
+T,10 frames,+ drop unsure,signer2-F,ڈوسے,ڈ و س ے,ڈ و س پ
+T,10 frames,+ drop unsure,signer3-F,تخلیق,ت خ ل ی ق,ء ت ی ق
+T,10 frames,+ drop unsure,signer3-F,ذرات,ذ ر ا ت,ذ ت ا ت
+T,10 frames,+ drop unsure,signer3-F,راحت,ر ا ح ت,ر ا ح ت س
+T,10 frames,+ drop unsure,signer3-F,سروسز,س ر و س ز,س ر س ت
+T,10 frames,+ drop unsure,signer3-F,ضلع,ض ل ع,ظ ل ع
+T,10 frames,+ drop unsure,signer3-F,طاقت,ط ا ق ت,ط ا ق ت
+T,10 frames,+ drop unsure,signer3-F,ظروف,ظ ر و ف,ظ ر و ف
+T,10 frames,+ drop unsure,signer3-F,غیر حاضر,غ ی ر ح ا ض ر,ع ر ح ا ی ظ ر
+T,10 frames,+ drop unsure,signer3-F,ولید,و ل ی د,ی ل ی ذ
+T,10 frames,+ drop unsure,signer3-F,ڈوسے,ڈ و س ے,ڈ و س پ
+T,10 frames,+ drop unsure,signer4-L,تخلیق,ت خ ل ی ق,ق ل ی ق
+T,10 frames,+ drop unsure,signer4-L,ذرات,ذ ر ا ت,ر ا د
+T,10 frames,+ drop unsure,signer4-L,راحت,ر ا ح ت,ا ت
+T,10 frames,+ drop unsure,signer4-L,سروسز,س ر و س ز,س غ ی س ز
+T,10 frames,+ drop unsure,signer4-L,ضلع,ض ل ع,ل ع
+T,10 frames,+ drop unsure,signer4-L,طاقت,ط ا ق ت,ق
+T,10 frames,+ drop unsure,signer4-L,ظروف,ظ ر و ف,ظ ر ی ف
+T,10 frames,+ drop unsure,signer4-L,غیر حاضر,غ ی ر ح ا ض ر,ق ی ر ق ا ظ ر
+T,10 frames,+ drop unsure,signer4-L,ولید,و ل ی د,ر ی ر ت
+T,10 frames,+ drop unsure,signer4-L,ڈوسے,ڈ و س ے,ی ص
+T,10 frames,+ drop unsure,signer5-R,تخلیق,ت خ ل ی ق,د س ل ی ق
+T,10 frames,+ drop unsure,signer5-R,ذرات,ذ ر ا ت,ذ ر ا ت
+T,10 frames,+ drop unsure,signer5-R,ضلع,ض ل ع,ظ ل ع
+T,10 frames,+ drop unsure,signer5-R,طاقت,ط ا ق ت,ط ق
+T,10 frames,+ drop unsure,signer5-R,ظروف,ظ ر و ف,ظ ر و ف
+T,10 frames,+ drop unsure,signer5-R,غیر حاضر,غ ی ر ح ا ض ر,غ ی ر ذ گ ا ظ ذ
+T,10 frames,+ drop unsure,signer5-R,ڈوسے,ڈ و س ے,ڈ و ے
+T,10 frames,frame runs,signer1-F,تخلیق,ت خ ل ی ق,ت خ ء ی ق
+T,10 frames,frame runs,signer1-F,ذرات,ذ ر ا ت,ذ ر ا ت
+T,10 frames,frame runs,signer1-F,راحت,ر ا ح ت,پ ر ژ ا ت
+T,10 frames,frame runs,signer1-F,سروسز,س ر و س ز,س ر ی س ر
+T,10 frames,frame runs,signer1-F,ضلع,ض ل ع,ظ ل ع
+T,10 frames,frame runs,signer1-F,طاقت,ط ا ق ت,ط ص ق ت
+T,10 frames,frame runs,signer1-F,ظروف,ظ ر و ف,ظ ر و ف
+T,10 frames,frame runs,signer1-F,غیر حاضر,غ ی ر ح ا ض ر,ق ی ر ژ ا ظ ر
+T,10 frames,frame runs,signer1-F,ولید,و ل ی د,و ء ی گ د
+T,10 frames,frame runs,signer1-F,ڈوسے,ڈ و س ے,ڈ و س ے
+T,10 frames,frame runs,signer2-F,تخلیق,ت خ ل ی ق,ت ء ل ی ق
+T,10 frames,frame runs,signer2-F,ذرات,ذ ر ا ت,ذ ر ا ت
+T,10 frames,frame runs,signer2-F,راحت,ر ا ح ت,ر ا ت
+T,10 frames,frame runs,signer2-F,سروسز,س ر و س ز,ا ر س د
+T,10 frames,frame runs,signer2-F,ضلع,ض ل ع,ل ع
+T,10 frames,frame runs,signer2-F,طاقت,ط ا ق ت,ط ا ق پ
+T,10 frames,frame runs,signer2-F,ظروف,ظ ر و ف,ظ ر و ف
+T,10 frames,frame runs,signer2-F,غیر حاضر,غ ی ر ح ا ض ر,غ ق ی ر ح ا ظ ر
+T,10 frames,frame runs,signer2-F,ولید,و ل ی د,و ل ی د ذ
+T,10 frames,frame runs,signer2-F,ڈوسے,ڈ و س ے,ڈ و س پ
+T,10 frames,frame runs,signer3-F,تخلیق,ت خ ل ی ق,ت ل ی ق
+T,10 frames,frame runs,signer3-F,ذرات,ذ ر ا ت,ذ ت ر ا ت
+T,10 frames,frame runs,signer3-F,راحت,ر ا ح ت,ر ا ت
+T,10 frames,frame runs,signer3-F,سروسز,س ر و س ز,س ر و س
+T,10 frames,frame runs,signer3-F,ضلع,ض ل ع,ظ ل ع
+T,10 frames,frame runs,signer3-F,طاقت,ط ا ق ت,ط ا ق ت
+T,10 frames,frame runs,signer3-F,ظروف,ظ ر و ف,ظ ر و ف
+T,10 frames,frame runs,signer3-F,غیر حاضر,غ ی ر ح ا ض ر,غ ع ی ر گ ح ا ی ظ ر
+T,10 frames,frame runs,signer3-F,ولید,و ل ی د,ی ل ی ذ
+T,10 frames,frame runs,signer3-F,ڈوسے,ڈ و س ے,ڈ و ی س پ
+T,10 frames,frame runs,signer4-L,تخلیق,ت خ ل ی ق,ق ل ی ق
+T,10 frames,frame runs,signer4-L,ذرات,ذ ر ا ت,ر ا
+T,10 frames,frame runs,signer4-L,راحت,ر ا ح ت,ا
+T,10 frames,frame runs,signer4-L,سروسز,س ر و س ز,ت س غ ی س
+T,10 frames,frame runs,signer4-L,ضلع,ض ل ع,ل
+T,10 frames,frame runs,signer4-L,طاقت,ط ا ق ت,ق
+T,10 frames,frame runs,signer4-L,ظروف,ظ ر و ف,ظ ر ی ف
+T,10 frames,frame runs,signer4-L,غیر حاضر,غ ی ر ح ا ض ر,ق ی ر ق ا ڈ ظ ر
+T,10 frames,frame runs,signer4-L,ولید,و ل ی د,ی ل ی
+T,10 frames,frame runs,signer4-L,ڈوسے,ڈ و س ے,ی س ے
+T,10 frames,frame runs,signer5-R,تخلیق,ت خ ل ی ق,ت گ ل ی ق
+T,10 frames,frame runs,signer5-R,ذرات,ذ ر ا ت,ذ ر ت
+T,10 frames,frame runs,signer5-R,ضلع,ض ل ع,ظ ل ع
+T,10 frames,frame runs,signer5-R,طاقت,ط ا ق ت,ط ق ت
+T,10 frames,frame runs,signer5-R,ظروف,ظ ر و ف,ظ ث ر و ف
+T,10 frames,frame runs,signer5-R,غیر حاضر,غ ی ر ح ا ض ر,غ ی ر ذ گ ا ر ذ
+T,10 frames,frame runs,signer5-R,ڈوسے,ڈ و س ے,و گ ے
+T+S,1 frame,majority,signer1-F,تخلیق,ت خ ل ی ق,ر ح ء ل ی ق
+T+S,1 frame,majority,signer1-F,ذرات,ذ ر ا ت,ذ ر ر ا ت
+T+S,1 frame,majority,signer1-F,راحت,ر ا ح ت,ر ا ا ح ت
+T+S,1 frame,majority,signer1-F,سروسز,س ر و س ز,س ر و س ز
+T+S,1 frame,majority,signer1-F,ضلع,ض ل ع,ض ل ق
+T+S,1 frame,majority,signer1-F,طاقت,ط ا ق ت,ڈ ڈ ا ق ت ت
+T+S,1 frame,majority,signer1-F,ظروف,ظ ر و ف,ظ ر و و ف
+T+S,1 frame,majority,signer1-F,غیر حاضر,غ ی ر ح ا ض ر,ق ر ر ح ا ا ض ر ر
+T+S,1 frame,majority,signer1-F,ولید,و ل ی د,و و ل ی ی د د
+T+S,1 frame,majority,signer1-F,ڈوسے,ڈ و س ے,ڈ س س ے
+T+S,1 frame,majority,signer2-F,تخلیق,ت خ ل ی ق,ت ء ل ی ق
+T+S,1 frame,majority,signer2-F,ذرات,ذ ر ا ت,ذ ر ا ت
+T+S,1 frame,majority,signer2-F,راحت,ر ا ح ت,ر ا گ ت ت
+T+S,1 frame,majority,signer2-F,سروسز,س ر و س ز,ر و س پ
+T+S,1 frame,majority,signer2-F,ضلع,ض ل ع,ض ض ل ع
+T+S,1 frame,majority,signer2-F,طاقت,ط ا ق ت,ط ا ق ق پ
+T+S,1 frame,majority,signer2-F,ظروف,ظ ر و ف,ر و ف
+T+S,1 frame,majority,signer2-F,غیر حاضر,غ ی ر ح ا ض ر,ق ی ح ا ا ر
+T+S,1 frame,majority,signer2-F,ولید,و ل ی د,و ل ی د
+T+S,1 frame,majority,signer2-F,ڈوسے,ڈ و س ے,ڈ ڈ و س ے ے
+T+S,1 frame,majority,signer3-F,تخلیق,ت خ ل ی ق,ی ء ل ی ی ق ق
+T+S,1 frame,majority,signer3-F,ذرات,ذ ر ا ت,ذ ذ ت ا ت
+T+S,1 frame,majority,signer3-F,راحت,ر ا ح ت,ر ا ح ت ت ا
+T+S,1 frame,majority,signer3-F,سروسز,س ر و س ز,س ر س س
+T+S,1 frame,majority,signer3-F,ضلع,ض ل ع,ظ ل ل ع
+T+S,1 frame,majority,signer3-F,طاقت,ط ا ق ت,ط ا ق ق ت
+T+S,1 frame,majority,signer3-F,ظروف,ظ ر و ف,ض ض ر و و ف ف
+T+S,1 frame,majority,signer3-F,غیر حاضر,غ ی ر ح ا ض ر,ع ر ح ح ا ی ض ر
+T+S,1 frame,majority,signer3-F,ولید,و ل ی د,و ل ل ی ی د
+T+S,1 frame,majority,signer3-F,ڈوسے,ڈ و س ے,ڈ و س ے
+T+S,1 frame,majority,signer4-L,تخلیق,ت خ ل ی ق,ز پ ل ی ق
+T+S,1 frame,majority,signer4-L,ذرات,ذ ر ا ت,ر ر ا ی
+T+S,1 frame,majority,signer4-L,راحت,ر ا ح ت,ا ا ف
+T+S,1 frame,majority,signer4-L,سروسز,س ر و س ز,س غ ی س ز
+T+S,1 frame,majority,signer4-L,ضلع,ض ل ع,ل ع
+T+S,1 frame,majority,signer4-L,طاقت,ط ا ق ت,ق
+T+S,1 frame,majority,signer4-L,ظروف,ظ ر و ف,ظ ر ی ف
+T+S,1 frame,majority,signer4-L,غیر حاضر,غ ی ر ح ا ض ر,ع ی ر ق ا ظ ر
+T+S,1 frame,majority,signer4-L,ولید,و ل ی د,ل ی ل د
+T+S,1 frame,majority,signer4-L,ڈوسے,ڈ و س ے,ی ے
+T+S,1 frame,majority,signer5-R,تخلیق,ت خ ل ی ق,ز ی ا ل ی ق
+T+S,1 frame,majority,signer5-R,ذرات,ذ ر ا ت,د ر ر ا ت
+T+S,1 frame,majority,signer5-R,ضلع,ض ل ع,ض ل ل غ
+T+S,1 frame,majority,signer5-R,طاقت,ط ا ق ت,ط ط ق ق
+T+S,1 frame,majority,signer5-R,ظروف,ظ ر و ف,ظ ر و ف
+T+S,1 frame,majority,signer5-R,غیر حاضر,غ ی ر ح ا ض ر,غ ی ر ی گ ا ر ر ر
+T+S,1 frame,majority,signer5-R,ڈوسے,ڈ و س ے,ڈ و ے
+T+S,1 frame,+ merge repeats,signer1-F,تخلیق,ت خ ل ی ق,ر ح ء ل ی ق
+T+S,1 frame,+ merge repeats,signer1-F,ذرات,ذ ر ا ت,ذ ر ا ت
+T+S,1 frame,+ merge repeats,signer1-F,راحت,ر ا ح ت,ر ا ح ت
+T+S,1 frame,+ merge repeats,signer1-F,سروسز,س ر و س ز,س ر و س ز
+T+S,1 frame,+ merge repeats,signer1-F,ضلع,ض ل ع,ض ل ق
+T+S,1 frame,+ merge repeats,signer1-F,طاقت,ط ا ق ت,ڈ ا ق ت
+T+S,1 frame,+ merge repeats,signer1-F,ظروف,ظ ر و ف,ظ ر و ف
+T+S,1 frame,+ merge repeats,signer1-F,غیر حاضر,غ ی ر ح ا ض ر,ق ر ح ا ض ر
+T+S,1 frame,+ merge repeats,signer1-F,ولید,و ل ی د,و ل ی د
+T+S,1 frame,+ merge repeats,signer1-F,ڈوسے,ڈ و س ے,ڈ س ے
+T+S,1 frame,+ merge repeats,signer2-F,تخلیق,ت خ ل ی ق,ت ء ل ی ق
+T+S,1 frame,+ merge repeats,signer2-F,ذرات,ذ ر ا ت,ذ ر ا ت
+T+S,1 frame,+ merge repeats,signer2-F,راحت,ر ا ح ت,ر ا گ ت
+T+S,1 frame,+ merge repeats,signer2-F,سروسز,س ر و س ز,ر و س پ
+T+S,1 frame,+ merge repeats,signer2-F,ضلع,ض ل ع,ض ل ع
+T+S,1 frame,+ merge repeats,signer2-F,طاقت,ط ا ق ت,ط ا ق پ
+T+S,1 frame,+ merge repeats,signer2-F,ظروف,ظ ر و ف,ر و ف
+T+S,1 frame,+ merge repeats,signer2-F,غیر حاضر,غ ی ر ح ا ض ر,ق ی ح ا ر
+T+S,1 frame,+ merge repeats,signer2-F,ولید,و ل ی د,و ل ی د
+T+S,1 frame,+ merge repeats,signer2-F,ڈوسے,ڈ و س ے,ڈ و س ے
+T+S,1 frame,+ merge repeats,signer3-F,تخلیق,ت خ ل ی ق,ی ء ل ی ق
+T+S,1 frame,+ merge repeats,signer3-F,ذرات,ذ ر ا ت,ذ ت ا ت
+T+S,1 frame,+ merge repeats,signer3-F,راحت,ر ا ح ت,ر ا ح ت ا
+T+S,1 frame,+ merge repeats,signer3-F,سروسز,س ر و س ز,س ر س
+T+S,1 frame,+ merge repeats,signer3-F,ضلع,ض ل ع,ظ ل ع
+T+S,1 frame,+ merge repeats,signer3-F,طاقت,ط ا ق ت,ط ا ق ت
+T+S,1 frame,+ merge repeats,signer3-F,ظروف,ظ ر و ف,ض ر و ف
+T+S,1 frame,+ merge repeats,signer3-F,غیر حاضر,غ ی ر ح ا ض ر,ع ر ح ا ی ض ر
+T+S,1 frame,+ merge repeats,signer3-F,ولید,و ل ی د,و ل ی د
+T+S,1 frame,+ merge repeats,signer3-F,ڈوسے,ڈ و س ے,ڈ و س ے
+T+S,1 frame,+ merge repeats,signer4-L,تخلیق,ت خ ل ی ق,ز پ ل ی ق
+T+S,1 frame,+ merge repeats,signer4-L,ذرات,ذ ر ا ت,ر ا ی
+T+S,1 frame,+ merge repeats,signer4-L,راحت,ر ا ح ت,ا ف
+T+S,1 frame,+ merge repeats,signer4-L,سروسز,س ر و س ز,س غ ی س ز
+T+S,1 frame,+ merge repeats,signer4-L,ضلع,ض ل ع,ل ع
+T+S,1 frame,+ merge repeats,signer4-L,طاقت,ط ا ق ت,ق
+T+S,1 frame,+ merge repeats,signer4-L,ظروف,ظ ر و ف,ظ ر ی ف
+T+S,1 frame,+ merge repeats,signer4-L,غیر حاضر,غ ی ر ح ا ض ر,ع ی ر ق ا ظ ر
+T+S,1 frame,+ merge repeats,signer4-L,ولید,و ل ی د,ل ی ل د
+T+S,1 frame,+ merge repeats,signer4-L,ڈوسے,ڈ و س ے,ی ے
+T+S,1 frame,+ merge repeats,signer5-R,تخلیق,ت خ ل ی ق,ز ی ا ل ی ق
+T+S,1 frame,+ merge repeats,signer5-R,ذرات,ذ ر ا ت,د ر ا ت
+T+S,1 frame,+ merge repeats,signer5-R,ضلع,ض ل ع,ض ل غ
+T+S,1 frame,+ merge repeats,signer5-R,طاقت,ط ا ق ت,ط ق
+T+S,1 frame,+ merge repeats,signer5-R,ظروف,ظ ر و ف,ظ ر و ف
+T+S,1 frame,+ merge repeats,signer5-R,غیر حاضر,غ ی ر ح ا ض ر,غ ی ر ی گ ا ر
+T+S,1 frame,+ merge repeats,signer5-R,ڈوسے,ڈ و س ے,ڈ و ے
+T+S,1 frame,+ drop unsure,signer1-F,تخلیق,ت خ ل ی ق,ر ح ء ل ی ق
+T+S,1 frame,+ drop unsure,signer1-F,ذرات,ذ ر ا ت,ذ ر ا ت
+T+S,1 frame,+ drop unsure,signer1-F,راحت,ر ا ح ت,ر ا ح ت
+T+S,1 frame,+ drop unsure,signer1-F,سروسز,س ر و س ز,س ر و س ز
+T+S,1 frame,+ drop unsure,signer1-F,ضلع,ض ل ع,ض ل ق
+T+S,1 frame,+ drop unsure,signer1-F,طاقت,ط ا ق ت,ڈ ا ق ت
+T+S,1 frame,+ drop unsure,signer1-F,ظروف,ظ ر و ف,ظ ر و ف
+T+S,1 frame,+ drop unsure,signer1-F,غیر حاضر,غ ی ر ح ا ض ر,ق ر ح ا ض ر
+T+S,1 frame,+ drop unsure,signer1-F,ولید,و ل ی د,و ل ی د
+T+S,1 frame,+ drop unsure,signer1-F,ڈوسے,ڈ و س ے,ڈ س ے
+T+S,1 frame,+ drop unsure,signer2-F,تخلیق,ت خ ل ی ق,ت ء ل ی ق
+T+S,1 frame,+ drop unsure,signer2-F,ذرات,ذ ر ا ت,ذ ر ا ت
+T+S,1 frame,+ drop unsure,signer2-F,راحت,ر ا ح ت,ر ا گ ت
+T+S,1 frame,+ drop unsure,signer2-F,سروسز,س ر و س ز,ر و س پ
+T+S,1 frame,+ drop unsure,signer2-F,ضلع,ض ل ع,ض ل ع
+T+S,1 frame,+ drop unsure,signer2-F,طاقت,ط ا ق ت,ط ا ق پ
+T+S,1 frame,+ drop unsure,signer2-F,ظروف,ظ ر و ف,ر و ف
+T+S,1 frame,+ drop unsure,signer2-F,غیر حاضر,غ ی ر ح ا ض ر,ق ی ح ا ر
+T+S,1 frame,+ drop unsure,signer2-F,ولید,و ل ی د,و ل د
+T+S,1 frame,+ drop unsure,signer2-F,ڈوسے,ڈ و س ے,ڈ و س ے
+T+S,1 frame,+ drop unsure,signer3-F,تخلیق,ت خ ل ی ق,ی ء ل ی ق
+T+S,1 frame,+ drop unsure,signer3-F,ذرات,ذ ر ا ت,ذ ت ا ت
+T+S,1 frame,+ drop unsure,signer3-F,راحت,ر ا ح ت,ر ا ح ت ا
+T+S,1 frame,+ drop unsure,signer3-F,سروسز,س ر و س ز,س ر س
+T+S,1 frame,+ drop unsure,signer3-F,ضلع,ض ل ع,ظ ل ع
+T+S,1 frame,+ drop unsure,signer3-F,طاقت,ط ا ق ت,ط ا ق ت
+T+S,1 frame,+ drop unsure,signer3-F,ظروف,ظ ر و ف,ض ر و ف
+T+S,1 frame,+ drop unsure,signer3-F,غیر حاضر,غ ی ر ح ا ض ر,ع ر ح ا ی ض ر
+T+S,1 frame,+ drop unsure,signer3-F,ولید,و ل ی د,و ل ی د
+T+S,1 frame,+ drop unsure,signer3-F,ڈوسے,ڈ و س ے,ڈ و س ے
+T+S,1 frame,+ drop unsure,signer4-L,تخلیق,ت خ ل ی ق,ز پ ل ی ق
+T+S,1 frame,+ drop unsure,signer4-L,ذرات,ذ ر ا ت,ر ا ی
+T+S,1 frame,+ drop unsure,signer4-L,راحت,ر ا ح ت,ا
+T+S,1 frame,+ drop unsure,signer4-L,سروسز,س ر و س ز,س غ ی س ز
+T+S,1 frame,+ drop unsure,signer4-L,ضلع,ض ل ع,ل ع
+T+S,1 frame,+ drop unsure,signer4-L,طاقت,ط ا ق ت,ق
+T+S,1 frame,+ drop unsure,signer4-L,ظروف,ظ ر و ف,ظ ر ی ف
+T+S,1 frame,+ drop unsure,signer4-L,غیر حاضر,غ ی ر ح ا ض ر,ع ی ر ق ا ظ ر
+T+S,1 frame,+ drop unsure,signer4-L,ولید,و ل ی د,ل ی ل د
+T+S,1 frame,+ drop unsure,signer4-L,ڈوسے,ڈ و س ے,ی ے
+T+S,1 frame,+ drop unsure,signer5-R,تخلیق,ت خ ل ی ق,ز ی ا ل ی ق
+T+S,1 frame,+ drop unsure,signer5-R,ذرات,ذ ر ا ت,د ر ا ت
+T+S,1 frame,+ drop unsure,signer5-R,ضلع,ض ل ع,ض ل غ
+T+S,1 frame,+ drop unsure,signer5-R,طاقت,ط ا ق ت,ط ق
+T+S,1 frame,+ drop unsure,signer5-R,ظروف,ظ ر و ف,ظ ر و ف
+T+S,1 frame,+ drop unsure,signer5-R,غیر حاضر,غ ی ر ح ا ض ر,غ ی ر ی گ ا ر
+T+S,1 frame,+ drop unsure,signer5-R,ڈوسے,ڈ و س ے,ڈ و ے
+T+S,1 frame,frame runs,signer1-F,تخلیق,ت خ ل ی ق,ت خ ء ل ی ق
+T+S,1 frame,frame runs,signer1-F,ذرات,ذ ر ا ت,ذ ر ا ر
+T+S,1 frame,frame runs,signer1-F,راحت,ر ا ح ت,پ ر ا ح ت
+T+S,1 frame,frame runs,signer1-F,سروسز,س ر و س ز,س ر و س ز
+T+S,1 frame,frame runs,signer1-F,ضلع,ض ل ع,ض ل ع ق ع
+T+S,1 frame,frame runs,signer1-F,طاقت,ط ا ق ت,ا ق ت
+T+S,1 frame,frame runs,signer1-F,ظروف,ظ ر و ف,ظ ر و ف
+T+S,1 frame,frame runs,signer1-F,غیر حاضر,غ ی ر ح ا ض ر,ی ر ژ ح ا ض ر
+T+S,1 frame,frame runs,signer1-F,ولید,و ل ی د,و ل ی د
+T+S,1 frame,frame runs,signer1-F,ڈوسے,ڈ و س ے,ڈ و س ے
+T+S,1 frame,frame runs,signer2-F,تخلیق,ت خ ل ی ق,ت ء ل ی ق
+T+S,1 frame,frame runs,signer2-F,ذرات,ذ ر ا ت,ذ ر ا ت
+T+S,1 frame,frame runs,signer2-F,راحت,ر ا ح ت,ر ا ح ت
+T+S,1 frame,frame runs,signer2-F,سروسز,س ر و س ز,س ر و س ز د
+T+S,1 frame,frame runs,signer2-F,ضلع,ض ل ع,ض ل ع
+T+S,1 frame,frame runs,signer2-F,طاقت,ط ا ق ت,ط ا ق پ
+T+S,1 frame,frame runs,signer2-F,ظروف,ظ ر و ف,ظ ر و ف
+T+S,1 frame,frame runs,signer2-F,غیر حاضر,غ ی ر ح ا ض ر,ی ر ح ا ض ر
+T+S,1 frame,frame runs,signer2-F,ولید,و ل ی د,و ل ی د
+T+S,1 frame,frame runs,signer2-F,ڈوسے,ڈ و س ے,ڈ و س ے پ
+T+S,1 frame,frame runs,signer3-F,تخلیق,ت خ ل ی ق,ت ل ی ق
+T+S,1 frame,frame runs,signer3-F,ذرات,ذ ر ا ت,ذ ت ر ا ت
+T+S,1 frame,frame runs,signer3-F,راحت,ر ا ح ت,ر ا ح
+T+S,1 frame,frame runs,signer3-F,سروسز,س ر و س ز,س ر و س
+T+S,1 frame,frame runs,signer3-F,ضلع,ض ل ع,ظ ل ع
+T+S,1 frame,frame runs,signer3-F,طاقت,ط ا ق ت,ط ا ق ت
+T+S,1 frame,frame runs,signer3-F,ظروف,ظ ر و ف,ض ر و ف
+T+S,1 frame,frame runs,signer3-F,غیر حاضر,غ ی ر ح ا ض ر,ع ی ر ح ا ی ض ر
+T+S,1 frame,frame runs,signer3-F,ولید,و ل ی د,و ل ی د
+T+S,1 frame,frame runs,signer3-F,ڈوسے,ڈ و س ے,ڈ و س ے
+T+S,1 frame,frame runs,signer4-L,تخلیق,ت خ ل ی ق,ز پ ل ی ق
+T+S,1 frame,frame runs,signer4-L,ذرات,ذ ر ا ت,ر ا ز
+T+S,1 frame,frame runs,signer4-L,راحت,ر ا ح ت,ا
+T+S,1 frame,frame runs,signer4-L,سروسز,س ر و س ز,س ی س ز
+T+S,1 frame,frame runs,signer4-L,ضلع,ض ل ع,ض ل
+T+S,1 frame,frame runs,signer4-L,طاقت,ط ا ق ت,ق
+T+S,1 frame,frame runs,signer4-L,ظروف,ظ ر و ف,ظ ر ی ف
+T+S,1 frame,frame runs,signer4-L,غیر حاضر,غ ی ر ح ا ض ر,ع ی ر ح ا ظ ر
+T+S,1 frame,frame runs,signer4-L,ولید,و ل ی د,ی ل ی
+T+S,1 frame,frame runs,signer4-L,ڈوسے,ڈ و س ے,ڈ ی س ے
+T+S,1 frame,frame runs,signer5-R,تخلیق,ت خ ل ی ق,ل ی ق
+T+S,1 frame,frame runs,signer5-R,ذرات,ذ ر ا ت,د ر ا ت
+T+S,1 frame,frame runs,signer5-R,ضلع,ض ل ع,ض ل غ
+T+S,1 frame,frame runs,signer5-R,طاقت,ط ا ق ت,ط ا ق
+T+S,1 frame,frame runs,signer5-R,ظروف,ظ ر و ف,ظ ث ر و ف
+T+S,1 frame,frame runs,signer5-R,غیر حاضر,غ ی ر ح ا ض ر,غ ع ی ر ا ر
+T+S,1 frame,frame runs,signer5-R,ڈوسے,ڈ و س ے,ڈ و ے
+T+S,10 frames,majority,signer1-F,تخلیق,ت خ ل ی ق,ر ح ء ل ی ق
+T+S,10 frames,majority,signer1-F,ذرات,ذ ر ا ت,ذ ر ر ا ت
+T+S,10 frames,majority,signer1-F,راحت,ر ا ح ت,ر ا ا ح ت
+T+S,10 frames,majority,signer1-F,سروسز,س ر و س ز,س ر و س ز
+T+S,10 frames,majority,signer1-F,ضلع,ض ل ع,ض ل ق
+T+S,10 frames,majority,signer1-F,طاقت,ط ا ق ت,ڈ ط ا ق ت ت
+T+S,10 frames,majority,signer1-F,ظروف,ظ ر و ف,ظ ر و و ف
+T+S,10 frames,majority,signer1-F,غیر حاضر,غ ی ر ح ا ض ر,ق ر ر ح ا ا ض ر ر
+T+S,10 frames,majority,signer1-F,ولید,و ل ی د,و و ل ی ی د د
+T+S,10 frames,majority,signer1-F,ڈوسے,ڈ و س ے,ڈ س س ے
+T+S,10 frames,majority,signer2-F,تخلیق,ت خ ل ی ق,ت ء ل ی ق
+T+S,10 frames,majority,signer2-F,ذرات,ذ ر ا ت,ذ ر ا ت
+T+S,10 frames,majority,signer2-F,راحت,ر ا ح ت,ر ا گ ت ت
+T+S,10 frames,majority,signer2-F,سروسز,س ر و س ز,ر و س پ
+T+S,10 frames,majority,signer2-F,ضلع,ض ل ع,ض ض ل ع
+T+S,10 frames,majority,signer2-F,طاقت,ط ا ق ت,ط ا ق ق پ
+T+S,10 frames,majority,signer2-F,ظروف,ظ ر و ف,ر و ف
+T+S,10 frames,majority,signer2-F,غیر حاضر,غ ی ر ح ا ض ر,ق ی ح ا ا ر
+T+S,10 frames,majority,signer2-F,ولید,و ل ی د,و ل ث د
+T+S,10 frames,majority,signer2-F,ڈوسے,ڈ و س ے,ڈ ڈ و س ے ے
+T+S,10 frames,majority,signer3-F,تخلیق,ت خ ل ی ق,ی ا ل ی ی ق ق
+T+S,10 frames,majority,signer3-F,ذرات,ذ ر ا ت,ذ ذ ت ا ت
+T+S,10 frames,majority,signer3-F,راحت,ر ا ح ت,ر ا ح ت ت ا
+T+S,10 frames,majority,signer3-F,سروسز,س ر و س ز,س ر س س
+T+S,10 frames,majority,signer3-F,ضلع,ض ل ع,ظ ل ل ع
+T+S,10 frames,majority,signer3-F,طاقت,ط ا ق ت,ط ا ق ق ت
+T+S,10 frames,majority,signer3-F,ظروف,ظ ر و ف,ض ض ر و و ف ف
+T+S,10 frames,majority,signer3-F,غیر حاضر,غ ی ر ح ا ض ر,ع ر ح ح ا ی ظ ر
+T+S,10 frames,majority,signer3-F,ولید,و ل ی د,و ل ل ی ی د
+T+S,10 frames,majority,signer3-F,ڈوسے,ڈ و س ے,ڈ و س ے
+T+S,10 frames,majority,signer4-L,تخلیق,ت خ ل ی ق,ز ق ل ی ق
+T+S,10 frames,majority,signer4-L,ذرات,ذ ر ا ت,ر ر ا د
+T+S,10 frames,majority,signer4-L,راحت,ر ا ح ت,ا ا ز
+T+S,10 frames,majority,signer4-L,سروسز,س ر و س ز,س غ ی س ز
+T+S,10 frames,majority,signer4-L,ضلع,ض ل ع,ل ع
+T+S,10 frames,majority,signer4-L,طاقت,ط ا ق ت,ق
+T+S,10 frames,majority,signer4-L,ظروف,ظ ر و ف,ظ ر ی ف
+T+S,10 frames,majority,signer4-L,غیر حاضر,غ ی ر ح ا ض ر,ع ی ر ق ا ظ ر
+T+S,10 frames,majority,signer4-L,ولید,و ل ی د,ل ی ل د
+T+S,10 frames,majority,signer4-L,ڈوسے,ڈ و س ے,ی ے
+T+S,10 frames,majority,signer5-R,تخلیق,ت خ ل ی ق,ز ی ا ل ی ق
+T+S,10 frames,majority,signer5-R,ذرات,ذ ر ا ت,د ر ر ا ت
+T+S,10 frames,majority,signer5-R,ضلع,ض ل ع,ض ل ل ع
+T+S,10 frames,majority,signer5-R,طاقت,ط ا ق ت,ط ط ق ق
+T+S,10 frames,majority,signer5-R,ظروف,ظ ر و ف,ظ ر و ف
+T+S,10 frames,majority,signer5-R,غیر حاضر,غ ی ر ح ا ض ر,غ ی ر ی گ ا ر ر ر
+T+S,10 frames,majority,signer5-R,ڈوسے,ڈ و س ے,ڈ و ے
+T+S,10 frames,+ merge repeats,signer1-F,تخلیق,ت خ ل ی ق,ر ح ء ل ی ق
+T+S,10 frames,+ merge repeats,signer1-F,ذرات,ذ ر ا ت,ذ ر ا ت
+T+S,10 frames,+ merge repeats,signer1-F,راحت,ر ا ح ت,ر ا ح ت
+T+S,10 frames,+ merge repeats,signer1-F,سروسز,س ر و س ز,س ر و س ز
+T+S,10 frames,+ merge repeats,signer1-F,ضلع,ض ل ع,ض ل ق
+T+S,10 frames,+ merge repeats,signer1-F,طاقت,ط ا ق ت,ڈ ط ا ق ت
+T+S,10 frames,+ merge repeats,signer1-F,ظروف,ظ ر و ف,ظ ر و ف
+T+S,10 frames,+ merge repeats,signer1-F,غیر حاضر,غ ی ر ح ا ض ر,ق ر ح ا ض ر
+T+S,10 frames,+ merge repeats,signer1-F,ولید,و ل ی د,و ل ی د
+T+S,10 frames,+ merge repeats,signer1-F,ڈوسے,ڈ و س ے,ڈ س ے
+T+S,10 frames,+ merge repeats,signer2-F,تخلیق,ت خ ل ی ق,ت ء ل ی ق
+T+S,10 frames,+ merge repeats,signer2-F,ذرات,ذ ر ا ت,ذ ر ا ت
+T+S,10 frames,+ merge repeats,signer2-F,راحت,ر ا ح ت,ر ا گ ت
+T+S,10 frames,+ merge repeats,signer2-F,سروسز,س ر و س ز,ر و س پ
+T+S,10 frames,+ merge repeats,signer2-F,ضلع,ض ل ع,ض ل ع
+T+S,10 frames,+ merge repeats,signer2-F,طاقت,ط ا ق ت,ط ا ق پ
+T+S,10 frames,+ merge repeats,signer2-F,ظروف,ظ ر و ف,ر و ف
+T+S,10 frames,+ merge repeats,signer2-F,غیر حاضر,غ ی ر ح ا ض ر,ق ی ح ا ر
+T+S,10 frames,+ merge repeats,signer2-F,ولید,و ل ی د,و ل ث د
+T+S,10 frames,+ merge repeats,signer2-F,ڈوسے,ڈ و س ے,ڈ و س ے
+T+S,10 frames,+ merge repeats,signer3-F,تخلیق,ت خ ل ی ق,ی ا ل ی ق
+T+S,10 frames,+ merge repeats,signer3-F,ذرات,ذ ر ا ت,ذ ت ا ت
+T+S,10 frames,+ merge repeats,signer3-F,راحت,ر ا ح ت,ر ا ح ت ا
+T+S,10 frames,+ merge repeats,signer3-F,سروسز,س ر و س ز,س ر س
+T+S,10 frames,+ merge repeats,signer3-F,ضلع,ض ل ع,ظ ل ع
+T+S,10 frames,+ merge repeats,signer3-F,طاقت,ط ا ق ت,ط ا ق ت
+T+S,10 frames,+ merge repeats,signer3-F,ظروف,ظ ر و ف,ض ر و ف
+T+S,10 frames,+ merge repeats,signer3-F,غیر حاضر,غ ی ر ح ا ض ر,ع ر ح ا ی ظ ر
+T+S,10 frames,+ merge repeats,signer3-F,ولید,و ل ی د,و ل ی د
+T+S,10 frames,+ merge repeats,signer3-F,ڈوسے,ڈ و س ے,ڈ و س ے
+T+S,10 frames,+ merge repeats,signer4-L,تخلیق,ت خ ل ی ق,ز ق ل ی ق
+T+S,10 frames,+ merge repeats,signer4-L,ذرات,ذ ر ا ت,ر ا د
+T+S,10 frames,+ merge repeats,signer4-L,راحت,ر ا ح ت,ا ز
+T+S,10 frames,+ merge repeats,signer4-L,سروسز,س ر و س ز,س غ ی س ز
+T+S,10 frames,+ merge repeats,signer4-L,ضلع,ض ل ع,ل ع
+T+S,10 frames,+ merge repeats,signer4-L,طاقت,ط ا ق ت,ق
+T+S,10 frames,+ merge repeats,signer4-L,ظروف,ظ ر و ف,ظ ر ی ف
+T+S,10 frames,+ merge repeats,signer4-L,غیر حاضر,غ ی ر ح ا ض ر,ع ی ر ق ا ظ ر
+T+S,10 frames,+ merge repeats,signer4-L,ولید,و ل ی د,ل ی ل د
+T+S,10 frames,+ merge repeats,signer4-L,ڈوسے,ڈ و س ے,ی ے
+T+S,10 frames,+ merge repeats,signer5-R,تخلیق,ت خ ل ی ق,ز ی ا ل ی ق
+T+S,10 frames,+ merge repeats,signer5-R,ذرات,ذ ر ا ت,د ر ا ت
+T+S,10 frames,+ merge repeats,signer5-R,ضلع,ض ل ع,ض ل ع
+T+S,10 frames,+ merge repeats,signer5-R,طاقت,ط ا ق ت,ط ق
+T+S,10 frames,+ merge repeats,signer5-R,ظروف,ظ ر و ف,ظ ر و ف
+T+S,10 frames,+ merge repeats,signer5-R,غیر حاضر,غ ی ر ح ا ض ر,غ ی ر ی گ ا ر
+T+S,10 frames,+ merge repeats,signer5-R,ڈوسے,ڈ و س ے,ڈ و ے
+T+S,10 frames,+ drop unsure,signer1-F,تخلیق,ت خ ل ی ق,ر ء ل ی ق
+T+S,10 frames,+ drop unsure,signer1-F,ذرات,ذ ر ا ت,ذ ر ا ت
+T+S,10 frames,+ drop unsure,signer1-F,راحت,ر ا ح ت,ر ا ح ت
+T+S,10 frames,+ drop unsure,signer1-F,سروسز,س ر و س ز,س ر و س ز
+T+S,10 frames,+ drop unsure,signer1-F,ضلع,ض ل ع,ض ل ق
+T+S,10 frames,+ drop unsure,signer1-F,طاقت,ط ا ق ت,ڈ ط ا ق ت
+T+S,10 frames,+ drop unsure,signer1-F,ظروف,ظ ر و ف,ظ ر و ف
+T+S,10 frames,+ drop unsure,signer1-F,غیر حاضر,غ ی ر ح ا ض ر,ق ر ح ا ض ر
+T+S,10 frames,+ drop unsure,signer1-F,ولید,و ل ی د,و ل ی د
+T+S,10 frames,+ drop unsure,signer1-F,ڈوسے,ڈ و س ے,ڈ س ے
+T+S,10 frames,+ drop unsure,signer2-F,تخلیق,ت خ ل ی ق,ت ء ل ی ق
+T+S,10 frames,+ drop unsure,signer2-F,ذرات,ذ ر ا ت,ذ ر ا ت
+T+S,10 frames,+ drop unsure,signer2-F,راحت,ر ا ح ت,ر ا گ ت
+T+S,10 frames,+ drop unsure,signer2-F,سروسز,س ر و س ز,ر و س پ
+T+S,10 frames,+ drop unsure,signer2-F,ضلع,ض ل ع,ض ل ع
+T+S,10 frames,+ drop unsure,signer2-F,طاقت,ط ا ق ت,ط ا ق پ
+T+S,10 frames,+ drop unsure,signer2-F,ظروف,ظ ر و ف,ر و ف
+T+S,10 frames,+ drop unsure,signer2-F,غیر حاضر,غ ی ر ح ا ض ر,ق ی ح ا ر
+T+S,10 frames,+ drop unsure,signer2-F,ولید,و ل ی د,و ل ث د
+T+S,10 frames,+ drop unsure,signer2-F,ڈوسے,ڈ و س ے,ڈ و س ے
+T+S,10 frames,+ drop unsure,signer3-F,تخلیق,ت خ ل ی ق,ل ی ق
+T+S,10 frames,+ drop unsure,signer3-F,ذرات,ذ ر ا ت,ذ ت ا ت
+T+S,10 frames,+ drop unsure,signer3-F,راحت,ر ا ح ت,ر ا ح ت ا
+T+S,10 frames,+ drop unsure,signer3-F,سروسز,س ر و س ز,س ر س
+T+S,10 frames,+ drop unsure,signer3-F,ضلع,ض ل ع,ظ ل ع
+T+S,10 frames,+ drop unsure,signer3-F,طاقت,ط ا ق ت,ط ا ق ت
+T+S,10 frames,+ drop unsure,signer3-F,ظروف,ظ ر و ف,ض ر و ف
+T+S,10 frames,+ drop unsure,signer3-F,غیر حاضر,غ ی ر ح ا ض ر,ع ر ح ا ی ظ ر
+T+S,10 frames,+ drop unsure,signer3-F,ولید,و ل ی د,و ل ی د
+T+S,10 frames,+ drop unsure,signer3-F,ڈوسے,ڈ و س ے,ڈ و س ے
+T+S,10 frames,+ drop unsure,signer4-L,تخلیق,ت خ ل ی ق,ز ق ل ی ق
+T+S,10 frames,+ drop unsure,signer4-L,ذرات,ذ ر ا ت,ر ا
+T+S,10 frames,+ drop unsure,signer4-L,راحت,ر ا ح ت,ا
+T+S,10 frames,+ drop unsure,signer4-L,سروسز,س ر و س ز,س غ ی س ز
+T+S,10 frames,+ drop unsure,signer4-L,ضلع,ض ل ع,ل ع
+T+S,10 frames,+ drop unsure,signer4-L,طاقت,ط ا ق ت,ق
+T+S,10 frames,+ drop unsure,signer4-L,ظروف,ظ ر و ف,ظ ر ی ف
+T+S,10 frames,+ drop unsure,signer4-L,غیر حاضر,غ ی ر ح ا ض ر,ع ی ر ق ا ظ ر
+T+S,10 frames,+ drop unsure,signer4-L,ولید,و ل ی د,ل ی ل د
+T+S,10 frames,+ drop unsure,signer4-L,ڈوسے,ڈ و س ے,ی ے
+T+S,10 frames,+ drop unsure,signer5-R,تخلیق,ت خ ل ی ق,ز ا ل ی ق
+T+S,10 frames,+ drop unsure,signer5-R,ذرات,ذ ر ا ت,د ر ا ت
+T+S,10 frames,+ drop unsure,signer5-R,ضلع,ض ل ع,ض ل ع
+T+S,10 frames,+ drop unsure,signer5-R,طاقت,ط ا ق ت,ط ق
+T+S,10 frames,+ drop unsure,signer5-R,ظروف,ظ ر و ف,ظ ر و ف
+T+S,10 frames,+ drop unsure,signer5-R,غیر حاضر,غ ی ر ح ا ض ر,غ ی ر ی ا ر
+T+S,10 frames,+ drop unsure,signer5-R,ڈوسے,ڈ و س ے,ڈ و ے
+T+S,10 frames,frame runs,signer1-F,تخلیق,ت خ ل ی ق,ت خ ل ی ق
+T+S,10 frames,frame runs,signer1-F,ذرات,ذ ر ا ت,ذ ر ا ر ت
+T+S,10 frames,frame runs,signer1-F,راحت,ر ا ح ت,پ ر ا ح ت
+T+S,10 frames,frame runs,signer1-F,سروسز,س ر و س ز,س ر و س
+T+S,10 frames,frame runs,signer1-F,ضلع,ض ل ع,ض ل ع
+T+S,10 frames,frame runs,signer1-F,طاقت,ط ا ق ت,ط ا ق ت
+T+S,10 frames,frame runs,signer1-F,ظروف,ظ ر و ف,ظ ر و ف
+T+S,10 frames,frame runs,signer1-F,غیر حاضر,غ ی ر ح ا ض ر,ق ی ر ح ا ض ر
+T+S,10 frames,frame runs,signer1-F,ولید,و ل ی د,و ل ی د
+T+S,10 frames,frame runs,signer1-F,ڈوسے,ڈ و س ے,ڈ و س ے
+T+S,10 frames,frame runs,signer2-F,تخلیق,ت خ ل ی ق,ت ء ل ی ق
+T+S,10 frames,frame runs,signer2-F,ذرات,ذ ر ا ت,ذ ر ا ت
+T+S,10 frames,frame runs,signer2-F,راحت,ر ا ح ت,ر ا ت
+T+S,10 frames,frame runs,signer2-F,سروسز,س ر و س ز,س ر و س ز
+T+S,10 frames,frame runs,signer2-F,ضلع,ض ل ع,ض ل ع
+T+S,10 frames,frame runs,signer2-F,طاقت,ط ا ق ت,ط ا ق پ
+T+S,10 frames,frame runs,signer2-F,ظروف,ظ ر و ف,ظ ر و ف
+T+S,10 frames,frame runs,signer2-F,غیر حاضر,غ ی ر ح ا ض ر,غ ی ر ح ا ض ظ ر
+T+S,10 frames,frame runs,signer2-F,ولید,و ل ی د,و ل ی د
+T+S,10 frames,frame runs,signer2-F,ڈوسے,ڈ و س ے,ڈ و س ے پ
+T+S,10 frames,frame runs,signer3-F,تخلیق,ت خ ل ی ق,ت ل ی ق
+T+S,10 frames,frame runs,signer3-F,ذرات,ذ ر ا ت,ذ ت ر ا ت
+T+S,10 frames,frame runs,signer3-F,راحت,ر ا ح ت,ر ا ح ت
+T+S,10 frames,frame runs,signer3-F,سروسز,س ر و س ز,س ر و س
+T+S,10 frames,frame runs,signer3-F,ضلع,ض ل ع,ظ ل ع
+T+S,10 frames,frame runs,signer3-F,طاقت,ط ا ق ت,ط ا ق ت
+T+S,10 frames,frame runs,signer3-F,ظروف,ظ ر و ف,ض ر و ف
+T+S,10 frames,frame runs,signer3-F,غیر حاضر,غ ی ر ح ا ض ر,غ ع ی ر ح ا ی ر
+T+S,10 frames,frame runs,signer3-F,ولید,و ل ی د,و ل ی د
+T+S,10 frames,frame runs,signer3-F,ڈوسے,ڈ و س ے,ڈ و س ے
+T+S,10 frames,frame runs,signer4-L,تخلیق,ت خ ل ی ق,ق ل ی ق
+T+S,10 frames,frame runs,signer4-L,ذرات,ذ ر ا ت,ر ا ز
+T+S,10 frames,frame runs,signer4-L,راحت,ر ا ح ت,ا
+T+S,10 frames,frame runs,signer4-L,سروسز,س ر و س ز,س غ ی س ز
+T+S,10 frames,frame runs,signer4-L,ضلع,ض ل ع,ض ل
+T+S,10 frames,frame runs,signer4-L,طاقت,ط ا ق ت,ق
+T+S,10 frames,frame runs,signer4-L,ظروف,ظ ر و ف,ظ ر ی ف
+T+S,10 frames,frame runs,signer4-L,غیر حاضر,غ ی ر ح ا ض ر,ع ی ر ح ق ا ظ ر
+T+S,10 frames,frame runs,signer4-L,ولید,و ل ی د,ی ل ی
+T+S,10 frames,frame runs,signer4-L,ڈوسے,ڈ و س ے,ڈ ی س ے
+T+S,10 frames,frame runs,signer5-R,تخلیق,ت خ ل ی ق,ل ی ق
+T+S,10 frames,frame runs,signer5-R,ذرات,ذ ر ا ت,د ر ا ت
+T+S,10 frames,frame runs,signer5-R,ضلع,ض ل ع,ض ل غ ع
+T+S,10 frames,frame runs,signer5-R,طاقت,ط ا ق ت,ط ا ق ت
+T+S,10 frames,frame runs,signer5-R,ظروف,ظ ر و ف,ظ ر و ف
+T+S,10 frames,frame runs,signer5-R,غیر حاضر,غ ی ر ح ا ض ر,غ ع ی ر ا ر
+T+S,10 frames,frame runs,signer5-R,ڈوسے,ڈ و س ے,ڈ و ے
+T+K+S,1 frame,majority,signer1-F,تخلیق,ت خ ل ی ق,ر ح ء ل ی ق
+T+K+S,1 frame,majority,signer1-F,ذرات,ذ ر ا ت,ذ ذ ر ا ت
+T+K+S,1 frame,majority,signer1-F,راحت,ر ا ح ت,ر ا ا ح ت
+T+K+S,1 frame,majority,signer1-F,سروسز,س ر و س ز,س ر و س د
+T+K+S,1 frame,majority,signer1-F,ضلع,ض ل ع,ض ل ق
+T+K+S,1 frame,majority,signer1-F,طاقت,ط ا ق ت,ط ط ا ق ت ت
+T+K+S,1 frame,majority,signer1-F,ظروف,ظ ر و ف,ظ ر و و ف
+T+K+S,1 frame,majority,signer1-F,غیر حاضر,غ ی ر ح ا ض ر,غ ر ر ح ا ا ض ر ر
+T+K+S,1 frame,majority,signer1-F,ولید,و ل ی د,و و ل ی ی د د
+T+K+S,1 frame,majority,signer1-F,ڈوسے,ڈ و س ے,ڈ س س ے
+T+K+S,1 frame,majority,signer2-F,تخلیق,ت خ ل ی ق,ت ء ل ی ق
+T+K+S,1 frame,majority,signer2-F,ذرات,ذ ر ا ت,ذ ر ا ت
+T+K+S,1 frame,majority,signer2-F,راحت,ر ا ح ت,ر ا ح ت ت
+T+K+S,1 frame,majority,signer2-F,سروسز,س ر و س ز,ر و س ز
+T+K+S,1 frame,majority,signer2-F,ضلع,ض ل ع,ض ض ل ع
+T+K+S,1 frame,majority,signer2-F,طاقت,ط ا ق ت,ط ا گ ق ت
+T+K+S,1 frame,majority,signer2-F,ظروف,ظ ر و ف,ر و ف
+T+K+S,1 frame,majority,signer2-F,غیر حاضر,غ ی ر ح ا ض ر,ح و ح ا ا ر
+T+K+S,1 frame,majority,signer2-F,ولید,و ل ی د,و ل ث د
+T+K+S,1 frame,majority,signer2-F,ڈوسے,ڈ و س ے,ڈ ڈ و س ے ے
+T+K+S,1 frame,majority,signer3-F,تخلیق,ت خ ل ی ق,و ث ل ی ی ق ق
+T+K+S,1 frame,majority,signer3-F,ذرات,ذ ر ا ت,ذ ذ ت ا ت
+T+K+S,1 frame,majority,signer3-F,راحت,ر ا ح ت,ر ا ح ت ت ا
+T+K+S,1 frame,majority,signer3-F,سروسز,س ر و س ز,س ر س س
+T+K+S,1 frame,majority,signer3-F,ضلع,ض ل ع,ظ ل ل ع
+T+K+S,1 frame,majority,signer3-F,طاقت,ط ا ق ت,ط ا گ ق ی
+T+K+S,1 frame,majority,signer3-F,ظروف,ظ ر و ف,ض ض ر و و ف ف
+T+K+S,1 frame,majority,signer3-F,غیر حاضر,غ ی ر ح ا ض ر,غ ر ح ح ا ی ض ر
+T+K+S,1 frame,majority,signer3-F,ولید,و ل ی د,و ل ل ی و د
+T+K+S,1 frame,majority,signer3-F,ڈوسے,ڈ و س ے,ڈ و س ے
+T+K+S,1 frame,majority,signer4-L,تخلیق,ت خ ل ی ق,ت خ ل ی ق
+T+K+S,1 frame,majority,signer4-L,ذرات,ذ ر ا ت,ر ر ا ت
+T+K+S,1 frame,majority,signer4-L,راحت,ر ا ح ت,ا ا ت
+T+K+S,1 frame,majority,signer4-L,سروسز,س ر و س ز,س غ و س ز
+T+K+S,1 frame,majority,signer4-L,ضلع,ض ل ع,ل ع
+T+K+S,1 frame,majority,signer4-L,طاقت,ط ا ق ت,ت
+T+K+S,1 frame,majority,signer4-L,ظروف,ظ ر و ف,ظ ر ی ف
+T+K+S,1 frame,majority,signer4-L,غیر حاضر,غ ی ر ح ا ض ر,غ ی ر ح ا ض ر
+T+K+S,1 frame,majority,signer4-L,ولید,و ل ی د,ل ی د د
+T+K+S,1 frame,majority,signer4-L,ڈوسے,ڈ و س ے,و ے
+T+K+S,1 frame,majority,signer5-R,تخلیق,ت خ ل ی ق,ت ا ا ل ی ق
+T+K+S,1 frame,majority,signer5-R,ذرات,ذ ر ا ت,د ذ ر ا ت
+T+K+S,1 frame,majority,signer5-R,ضلع,ض ل ع,ض ل ل غ
+T+K+S,1 frame,majority,signer5-R,طاقت,ط ا ق ت,ط ط ق ق
+T+K+S,1 frame,majority,signer5-R,ظروف,ظ ر و ف,ظ ر و ف
+T+K+S,1 frame,majority,signer5-R,غیر حاضر,غ ی ر ح ا ض ر,غ ی ر ر ح ا ر ر ر
+T+K+S,1 frame,majority,signer5-R,ڈوسے,ڈ و س ے,ڈ و ے
+T+K+S,1 frame,+ merge repeats,signer1-F,تخلیق,ت خ ل ی ق,ر ح ء ل ی ق
+T+K+S,1 frame,+ merge repeats,signer1-F,ذرات,ذ ر ا ت,ذ ر ا ت
+T+K+S,1 frame,+ merge repeats,signer1-F,راحت,ر ا ح ت,ر ا ح ت
+T+K+S,1 frame,+ merge repeats,signer1-F,سروسز,س ر و س ز,س ر و س د
+T+K+S,1 frame,+ merge repeats,signer1-F,ضلع,ض ل ع,ض ل ق
+T+K+S,1 frame,+ merge repeats,signer1-F,طاقت,ط ا ق ت,ط ا ق ت
+T+K+S,1 frame,+ merge repeats,signer1-F,ظروف,ظ ر و ف,ظ ر و ف
+T+K+S,1 frame,+ merge repeats,signer1-F,غیر حاضر,غ ی ر ح ا ض ر,غ ر ح ا ض ر
+T+K+S,1 frame,+ merge repeats,signer1-F,ولید,و ل ی د,و ل ی د
+T+K+S,1 frame,+ merge repeats,signer1-F,ڈوسے,ڈ و س ے,ڈ س ے
+T+K+S,1 frame,+ merge repeats,signer2-F,تخلیق,ت خ ل ی ق,ت ء ل ی ق
+T+K+S,1 frame,+ merge repeats,signer2-F,ذرات,ذ ر ا ت,ذ ر ا ت
+T+K+S,1 frame,+ merge repeats,signer2-F,راحت,ر ا ح ت,ر ا ح ت
+T+K+S,1 frame,+ merge repeats,signer2-F,سروسز,س ر و س ز,ر و س ز
+T+K+S,1 frame,+ merge repeats,signer2-F,ضلع,ض ل ع,ض ل ع
+T+K+S,1 frame,+ merge repeats,signer2-F,طاقت,ط ا ق ت,ط ا گ ق ت
+T+K+S,1 frame,+ merge repeats,signer2-F,ظروف,ظ ر و ف,ر و ف
+T+K+S,1 frame,+ merge repeats,signer2-F,غیر حاضر,غ ی ر ح ا ض ر,ح و ح ا ر
+T+K+S,1 frame,+ merge repeats,signer2-F,ولید,و ل ی د,و ل ث د
+T+K+S,1 frame,+ merge repeats,signer2-F,ڈوسے,ڈ و س ے,ڈ و س ے
+T+K+S,1 frame,+ merge repeats,signer3-F,تخلیق,ت خ ل ی ق,و ث ل ی ق
+T+K+S,1 frame,+ merge repeats,signer3-F,ذرات,ذ ر ا ت,ذ ت ا ت
+T+K+S,1 frame,+ merge repeats,signer3-F,راحت,ر ا ح ت,ر ا ح ت ا
+T+K+S,1 frame,+ merge repeats,signer3-F,سروسز,س ر و س ز,س ر س
+T+K+S,1 frame,+ merge repeats,signer3-F,ضلع,ض ل ع,ظ ل ع
+T+K+S,1 frame,+ merge repeats,signer3-F,طاقت,ط ا ق ت,ط ا گ ق ی
+T+K+S,1 frame,+ merge repeats,signer3-F,ظروف,ظ ر و ف,ض ر و ف
+T+K+S,1 frame,+ merge repeats,signer3-F,غیر حاضر,غ ی ر ح ا ض ر,غ ر ح ا ی ض ر
+T+K+S,1 frame,+ merge repeats,signer3-F,ولید,و ل ی د,و ل ی و د
+T+K+S,1 frame,+ merge repeats,signer3-F,ڈوسے,ڈ و س ے,ڈ و س ے
+T+K+S,1 frame,+ merge repeats,signer4-L,تخلیق,ت خ ل ی ق,ت خ ل ی ق
+T+K+S,1 frame,+ merge repeats,signer4-L,ذرات,ذ ر ا ت,ر ا ت
+T+K+S,1 frame,+ merge repeats,signer4-L,راحت,ر ا ح ت,ا ت
+T+K+S,1 frame,+ merge repeats,signer4-L,سروسز,س ر و س ز,س غ و س ز
+T+K+S,1 frame,+ merge repeats,signer4-L,ضلع,ض ل ع,ل ع
+T+K+S,1 frame,+ merge repeats,signer4-L,طاقت,ط ا ق ت,ت
+T+K+S,1 frame,+ merge repeats,signer4-L,ظروف,ظ ر و ف,ظ ر ی ف
+T+K+S,1 frame,+ merge repeats,signer4-L,غیر حاضر,غ ی ر ح ا ض ر,غ ی ر ح ا ض ر
+T+K+S,1 frame,+ merge repeats,signer4-L,ولید,و ل ی د,ل ی د
+T+K+S,1 frame,+ merge repeats,signer4-L,ڈوسے,ڈ و س ے,و ے
+T+K+S,1 frame,+ merge repeats,signer5-R,تخلیق,ت خ ل ی ق,ت ا ل ی ق
+T+K+S,1 frame,+ merge repeats,signer5-R,ذرات,ذ ر ا ت,د ذ ر ا ت
+T+K+S,1 frame,+ merge repeats,signer5-R,ضلع,ض ل ع,ض ل غ
+T+K+S,1 frame,+ merge repeats,signer5-R,طاقت,ط ا ق ت,ط ق
+T+K+S,1 frame,+ merge repeats,signer5-R,ظروف,ظ ر و ف,ظ ر و ف
+T+K+S,1 frame,+ merge repeats,signer5-R,غیر حاضر,غ ی ر ح ا ض ر,غ ی ر ح ا ر
+T+K+S,1 frame,+ merge repeats,signer5-R,ڈوسے,ڈ و س ے,ڈ و ے
+T+K+S,1 frame,+ drop unsure,signer1-F,تخلیق,ت خ ل ی ق,ر ح ء ل ی ق
+T+K+S,1 frame,+ drop unsure,signer1-F,ذرات,ذ ر ا ت,ذ ر ا ت
+T+K+S,1 frame,+ drop unsure,signer1-F,راحت,ر ا ح ت,ر ا ح ت
+T+K+S,1 frame,+ drop unsure,signer1-F,سروسز,س ر و س ز,س ر و س د
+T+K+S,1 frame,+ drop unsure,signer1-F,ضلع,ض ل ع,ض ل ق
+T+K+S,1 frame,+ drop unsure,signer1-F,طاقت,ط ا ق ت,ط ا ق ت
+T+K+S,1 frame,+ drop unsure,signer1-F,ظروف,ظ ر و ف,ظ ر و ف
+T+K+S,1 frame,+ drop unsure,signer1-F,غیر حاضر,غ ی ر ح ا ض ر,غ ر ح ا ض ر
+T+K+S,1 frame,+ drop unsure,signer1-F,ولید,و ل ی د,و ل ی د
+T+K+S,1 frame,+ drop unsure,signer1-F,ڈوسے,ڈ و س ے,ڈ س ے
+T+K+S,1 frame,+ drop unsure,signer2-F,تخلیق,ت خ ل ی ق,ت ء ل ی ق
+T+K+S,1 frame,+ drop unsure,signer2-F,ذرات,ذ ر ا ت,ذ ر ا ت
+T+K+S,1 frame,+ drop unsure,signer2-F,راحت,ر ا ح ت,ر ا ح ت
+T+K+S,1 frame,+ drop unsure,signer2-F,سروسز,س ر و س ز,ر و س ز
+T+K+S,1 frame,+ drop unsure,signer2-F,ضلع,ض ل ع,ض ل ع
+T+K+S,1 frame,+ drop unsure,signer2-F,طاقت,ط ا ق ت,ط ا گ ق ت
+T+K+S,1 frame,+ drop unsure,signer2-F,ظروف,ظ ر و ف,ر و ف
+T+K+S,1 frame,+ drop unsure,signer2-F,غیر حاضر,غ ی ر ح ا ض ر,ح و ح ا ر
+T+K+S,1 frame,+ drop unsure,signer2-F,ولید,و ل ی د,و ل ث د
+T+K+S,1 frame,+ drop unsure,signer2-F,ڈوسے,ڈ و س ے,ڈ و س ے
+T+K+S,1 frame,+ drop unsure,signer3-F,تخلیق,ت خ ل ی ق,و ث ل ی ق
+T+K+S,1 frame,+ drop unsure,signer3-F,ذرات,ذ ر ا ت,ذ ت ا ت
+T+K+S,1 frame,+ drop unsure,signer3-F,راحت,ر ا ح ت,ر ا ح ت ا
+T+K+S,1 frame,+ drop unsure,signer3-F,سروسز,س ر و س ز,س ر س
+T+K+S,1 frame,+ drop unsure,signer3-F,ضلع,ض ل ع,ظ ل ع
+T+K+S,1 frame,+ drop unsure,signer3-F,طاقت,ط ا ق ت,ط ا گ ق ی
+T+K+S,1 frame,+ drop unsure,signer3-F,ظروف,ظ ر و ف,ض ر و ف
+T+K+S,1 frame,+ drop unsure,signer3-F,غیر حاضر,غ ی ر ح ا ض ر,غ ر ح ا ی ض ر
+T+K+S,1 frame,+ drop unsure,signer3-F,ولید,و ل ی د,و ل ی و د
+T+K+S,1 frame,+ drop unsure,signer3-F,ڈوسے,ڈ و س ے,ڈ و س ے
+T+K+S,1 frame,+ drop unsure,signer4-L,تخلیق,ت خ ل ی ق,ت خ ل ی ق
+T+K+S,1 frame,+ drop unsure,signer4-L,ذرات,ذ ر ا ت,ر ا ت
+T+K+S,1 frame,+ drop unsure,signer4-L,راحت,ر ا ح ت,ا ت
+T+K+S,1 frame,+ drop unsure,signer4-L,سروسز,س ر و س ز,س غ و س ز
+T+K+S,1 frame,+ drop unsure,signer4-L,ضلع,ض ل ع,ل ع
+T+K+S,1 frame,+ drop unsure,signer4-L,طاقت,ط ا ق ت,ت
+T+K+S,1 frame,+ drop unsure,signer4-L,ظروف,ظ ر و ف,ظ ر ی ف
+T+K+S,1 frame,+ drop unsure,signer4-L,غیر حاضر,غ ی ر ح ا ض ر,غ ی ر ح ا ض ر
+T+K+S,1 frame,+ drop unsure,signer4-L,ولید,و ل ی د,ل ی د
+T+K+S,1 frame,+ drop unsure,signer4-L,ڈوسے,ڈ و س ے,و ے
+T+K+S,1 frame,+ drop unsure,signer5-R,تخلیق,ت خ ل ی ق,ت ا ل ی ق
+T+K+S,1 frame,+ drop unsure,signer5-R,ذرات,ذ ر ا ت,د ذ ر ا ت
+T+K+S,1 frame,+ drop unsure,signer5-R,ضلع,ض ل ع,ض ل غ
+T+K+S,1 frame,+ drop unsure,signer5-R,طاقت,ط ا ق ت,ط ق
+T+K+S,1 frame,+ drop unsure,signer5-R,ظروف,ظ ر و ف,ظ ر و ف
+T+K+S,1 frame,+ drop unsure,signer5-R,غیر حاضر,غ ی ر ح ا ض ر,غ ی ر ح ا ر
+T+K+S,1 frame,+ drop unsure,signer5-R,ڈوسے,ڈ و س ے,ڈ و ے
+T+K+S,1 frame,frame runs,signer1-F,تخلیق,ت خ ل ی ق,ت خ ل ی
+T+K+S,1 frame,frame runs,signer1-F,ذرات,ذ ر ا ت,ذ ر ا ت
+T+K+S,1 frame,frame runs,signer1-F,راحت,ر ا ح ت,ر ا ح ت
+T+K+S,1 frame,frame runs,signer1-F,سروسز,س ر و س ز,س ر و س ز د
+T+K+S,1 frame,frame runs,signer1-F,ضلع,ض ل ع,ض ل ع
+T+K+S,1 frame,frame runs,signer1-F,طاقت,ط ا ق ت,ط ا ق ت
+T+K+S,1 frame,frame runs,signer1-F,ظروف,ظ ر و ف,ظ ر و ف
+T+K+S,1 frame,frame runs,signer1-F,غیر حاضر,غ ی ر ح ا ض ر,غ ی ر ژ ح ا ض ر
+T+K+S,1 frame,frame runs,signer1-F,ولید,و ل ی د,و ل ی ا د
+T+K+S,1 frame,frame runs,signer1-F,ڈوسے,ڈ و س ے,ڈ و س ے
+T+K+S,1 frame,frame runs,signer2-F,تخلیق,ت خ ل ی ق,ت ء ل ی ق
+T+K+S,1 frame,frame runs,signer2-F,ذرات,ذ ر ا ت,ذ ر ا ت
+T+K+S,1 frame,frame runs,signer2-F,راحت,ر ا ح ت,ر ا ح ت ح
+T+K+S,1 frame,frame runs,signer2-F,سروسز,س ر و س ز,س ر و س ز
+T+K+S,1 frame,frame runs,signer2-F,ضلع,ض ل ع,ض ل ع
+T+K+S,1 frame,frame runs,signer2-F,طاقت,ط ا ق ت,ط ا ق ت
+T+K+S,1 frame,frame runs,signer2-F,ظروف,ظ ر و ف,ظ ر و ف
+T+K+S,1 frame,frame runs,signer2-F,غیر حاضر,غ ی ر ح ا ض ر,غ ر ح ا ض ر
+T+K+S,1 frame,frame runs,signer2-F,ولید,و ل ی د,و ل ی د
+T+K+S,1 frame,frame runs,signer2-F,ڈوسے,ڈ و س ے,ڈ و س ے
+T+K+S,1 frame,frame runs,signer3-F,تخلیق,ت خ ل ی ق,ت ل ی ق
+T+K+S,1 frame,frame runs,signer3-F,ذرات,ذ ر ا ت,ذ ر ا ت
+T+K+S,1 frame,frame runs,signer3-F,راحت,ر ا ح ت,ر ا ح ت
+T+K+S,1 frame,frame runs,signer3-F,سروسز,س ر و س ز,س ر و س
+T+K+S,1 frame,frame runs,signer3-F,ضلع,ض ل ع,ظ ل ع
+T+K+S,1 frame,frame runs,signer3-F,طاقت,ط ا ق ت,ط ا ق
+T+K+S,1 frame,frame runs,signer3-F,ظروف,ظ ر و ف,ض ر و ف
+T+K+S,1 frame,frame runs,signer3-F,غیر حاضر,غ ی ر ح ا ض ر,غ ی ر گ ا ی ض ر
+T+K+S,1 frame,frame runs,signer3-F,ولید,و ل ی د,و ل ی د
+T+K+S,1 frame,frame runs,signer3-F,ڈوسے,ڈ و س ے,ڈ و س ے
+T+K+S,1 frame,frame runs,signer4-L,تخلیق,ت خ ل ی ق,ت خ ل ی ق
+T+K+S,1 frame,frame runs,signer4-L,ذرات,ذ ر ا ت,ر ا
+T+K+S,1 frame,frame runs,signer4-L,راحت,ر ا ح ت,ا
+T+K+S,1 frame,frame runs,signer4-L,سروسز,س ر و س ز,س غ و س ز
+T+K+S,1 frame,frame runs,signer4-L,ضلع,ض ل ع,ض ل
+T+K+S,1 frame,frame runs,signer4-L,طاقت,ط ا ق ت,
+T+K+S,1 frame,frame runs,signer4-L,ظروف,ظ ر و ف,ظ ی ف
+T+K+S,1 frame,frame runs,signer4-L,غیر حاضر,غ ی ر ح ا ض ر,غ ی ر ح ا ض ر
+T+K+S,1 frame,frame runs,signer4-L,ولید,و ل ی د,و ل ی د
+T+K+S,1 frame,frame runs,signer4-L,ڈوسے,ڈ و س ے,ڈ و س ے
+T+K+S,1 frame,frame runs,signer5-R,تخلیق,ت خ ل ی ق,ت ل ی ق
+T+K+S,1 frame,frame runs,signer5-R,ذرات,ذ ر ا ت,د ذ ر ا ت
+T+K+S,1 frame,frame runs,signer5-R,ضلع,ض ل ع,ض ل غ
+T+K+S,1 frame,frame runs,signer5-R,طاقت,ط ا ق ت,ط ا ق ت
+T+K+S,1 frame,frame runs,signer5-R,ظروف,ظ ر و ف,ظ ر و ف
+T+K+S,1 frame,frame runs,signer5-R,غیر حاضر,غ ی ر ح ا ض ر,غ ی ر ح ا ر
+T+K+S,1 frame,frame runs,signer5-R,ڈوسے,ڈ و س ے,و ے
+T+K+S,10 frames,majority,signer1-F,تخلیق,ت خ ل ی ق,ر ح ء ل ی ق
+T+K+S,10 frames,majority,signer1-F,ذرات,ذ ر ا ت,ذ ذ ر ا ت
+T+K+S,10 frames,majority,signer1-F,راحت,ر ا ح ت,ر ا ا ح ت
+T+K+S,10 frames,majority,signer1-F,سروسز,س ر و س ز,س ر و س د
+T+K+S,10 frames,majority,signer1-F,ضلع,ض ل ع,ض ل ق
+T+K+S,10 frames,majority,signer1-F,طاقت,ط ا ق ت,ط ط ا ق ت ت
+T+K+S,10 frames,majority,signer1-F,ظروف,ظ ر و ف,ظ ر و و ف
+T+K+S,10 frames,majority,signer1-F,غیر حاضر,غ ی ر ح ا ض ر,غ ر ر ح ا ا ض ر ر
+T+K+S,10 frames,majority,signer1-F,ولید,و ل ی د,و و ل ی ی د د
+T+K+S,10 frames,majority,signer1-F,ڈوسے,ڈ و س ے,ڈ س س ے
+T+K+S,10 frames,majority,signer2-F,تخلیق,ت خ ل ی ق,ت ء ل ی ق
+T+K+S,10 frames,majority,signer2-F,ذرات,ذ ر ا ت,ذ ر ا ت
+T+K+S,10 frames,majority,signer2-F,راحت,ر ا ح ت,ر ا ح ت ت
+T+K+S,10 frames,majority,signer2-F,سروسز,س ر و س ز,ر و س ز
+T+K+S,10 frames,majority,signer2-F,ضلع,ض ل ع,ض ض ل ع
+T+K+S,10 frames,majority,signer2-F,طاقت,ط ا ق ت,ط ا گ ق ت
+T+K+S,10 frames,majority,signer2-F,ظروف,ظ ر و ف,ر و ف
+T+K+S,10 frames,majority,signer2-F,غیر حاضر,غ ی ر ح ا ض ر,ح و ذ ا ا ر
+T+K+S,10 frames,majority,signer2-F,ولید,و ل ی د,و ل ث د
+T+K+S,10 frames,majority,signer2-F,ڈوسے,ڈ و س ے,ڈ ڈ و س ے ے
+T+K+S,10 frames,majority,signer3-F,تخلیق,ت خ ل ی ق,و ص ل ی ی ق ق
+T+K+S,10 frames,majority,signer3-F,ذرات,ذ ر ا ت,ذ ذ ت ا ت
+T+K+S,10 frames,majority,signer3-F,راحت,ر ا ح ت,ر ا ح ت ت ا
+T+K+S,10 frames,majority,signer3-F,سروسز,س ر و س ز,س ر س س
+T+K+S,10 frames,majority,signer3-F,ضلع,ض ل ع,ظ ل ل ع
+T+K+S,10 frames,majority,signer3-F,طاقت,ط ا ق ت,ط ا گ ق ی
+T+K+S,10 frames,majority,signer3-F,ظروف,ظ ر و ف,ڈ ض ر و و ف ف
+T+K+S,10 frames,majority,signer3-F,غیر حاضر,غ ی ر ح ا ض ر,غ ر ح ح ا ی ظ ر
+T+K+S,10 frames,majority,signer3-F,ولید,و ل ی د,و ل ل ی و د
+T+K+S,10 frames,majority,signer3-F,ڈوسے,ڈ و س ے,ڈ و س ے
+T+K+S,10 frames,majority,signer4-L,تخلیق,ت خ ل ی ق,ت خ ل ی ق
+T+K+S,10 frames,majority,signer4-L,ذرات,ذ ر ا ت,ر ر ا ت
+T+K+S,10 frames,majority,signer4-L,راحت,ر ا ح ت,ا ا ت
+T+K+S,10 frames,majority,signer4-L,سروسز,س ر و س ز,س غ و س ز
+T+K+S,10 frames,majority,signer4-L,ضلع,ض ل ع,ل ع
+T+K+S,10 frames,majority,signer4-L,طاقت,ط ا ق ت,ت
+T+K+S,10 frames,majority,signer4-L,ظروف,ظ ر و ف,ظ ر ی ف
+T+K+S,10 frames,majority,signer4-L,غیر حاضر,غ ی ر ح ا ض ر,غ ی ر ح ا ض ر
+T+K+S,10 frames,majority,signer4-L,ولید,و ل ی د,ل ی د د
+T+K+S,10 frames,majority,signer4-L,ڈوسے,ڈ و س ے,و ے
+T+K+S,10 frames,majority,signer5-R,تخلیق,ت خ ل ی ق,ت ا ا ل ی ق
+T+K+S,10 frames,majority,signer5-R,ذرات,ذ ر ا ت,د ذ ر ا ت
+T+K+S,10 frames,majority,signer5-R,ضلع,ض ل ع,ض ل ل غ
+T+K+S,10 frames,majority,signer5-R,طاقت,ط ا ق ت,ط ط ق ق
+T+K+S,10 frames,majority,signer5-R,ظروف,ظ ر و ف,ظ ر و ف
+T+K+S,10 frames,majority,signer5-R,غیر حاضر,غ ی ر ح ا ض ر,غ ی ر ر ح ا ر ر ر
+T+K+S,10 frames,majority,signer5-R,ڈوسے,ڈ و س ے,ڈ و ے
+T+K+S,10 frames,+ merge repeats,signer1-F,تخلیق,ت خ ل ی ق,ر ح ء ل ی ق
+T+K+S,10 frames,+ merge repeats,signer1-F,ذرات,ذ ر ا ت,ذ ر ا ت
+T+K+S,10 frames,+ merge repeats,signer1-F,راحت,ر ا ح ت,ر ا ح ت
+T+K+S,10 frames,+ merge repeats,signer1-F,سروسز,س ر و س ز,س ر و س د
+T+K+S,10 frames,+ merge repeats,signer1-F,ضلع,ض ل ع,ض ل ق
+T+K+S,10 frames,+ merge repeats,signer1-F,طاقت,ط ا ق ت,ط ا ق ت
+T+K+S,10 frames,+ merge repeats,signer1-F,ظروف,ظ ر و ف,ظ ر و ف
+T+K+S,10 frames,+ merge repeats,signer1-F,غیر حاضر,غ ی ر ح ا ض ر,غ ر ح ا ض ر
+T+K+S,10 frames,+ merge repeats,signer1-F,ولید,و ل ی د,و ل ی د
+T+K+S,10 frames,+ merge repeats,signer1-F,ڈوسے,ڈ و س ے,ڈ س ے
+T+K+S,10 frames,+ merge repeats,signer2-F,تخلیق,ت خ ل ی ق,ت ء ل ی ق
+T+K+S,10 frames,+ merge repeats,signer2-F,ذرات,ذ ر ا ت,ذ ر ا ت
+T+K+S,10 frames,+ merge repeats,signer2-F,راحت,ر ا ح ت,ر ا ح ت
+T+K+S,10 frames,+ merge repeats,signer2-F,سروسز,س ر و س ز,ر و س ز
+T+K+S,10 frames,+ merge repeats,signer2-F,ضلع,ض ل ع,ض ل ع
+T+K+S,10 frames,+ merge repeats,signer2-F,طاقت,ط ا ق ت,ط ا گ ق ت
+T+K+S,10 frames,+ merge repeats,signer2-F,ظروف,ظ ر و ف,ر و ف
+T+K+S,10 frames,+ merge repeats,signer2-F,غیر حاضر,غ ی ر ح ا ض ر,ح و ذ ا ر
+T+K+S,10 frames,+ merge repeats,signer2-F,ولید,و ل ی د,و ل ث د
+T+K+S,10 frames,+ merge repeats,signer2-F,ڈوسے,ڈ و س ے,ڈ و س ے
+T+K+S,10 frames,+ merge repeats,signer3-F,تخلیق,ت خ ل ی ق,و ص ل ی ق
+T+K+S,10 frames,+ merge repeats,signer3-F,ذرات,ذ ر ا ت,ذ ت ا ت
+T+K+S,10 frames,+ merge repeats,signer3-F,راحت,ر ا ح ت,ر ا ح ت ا
+T+K+S,10 frames,+ merge repeats,signer3-F,سروسز,س ر و س ز,س ر س
+T+K+S,10 frames,+ merge repeats,signer3-F,ضلع,ض ل ع,ظ ل ع
+T+K+S,10 frames,+ merge repeats,signer3-F,طاقت,ط ا ق ت,ط ا گ ق ی
+T+K+S,10 frames,+ merge repeats,signer3-F,ظروف,ظ ر و ف,ڈ ض ر و ف
+T+K+S,10 frames,+ merge repeats,signer3-F,غیر حاضر,غ ی ر ح ا ض ر,غ ر ح ا ی ظ ر
+T+K+S,10 frames,+ merge repeats,signer3-F,ولید,و ل ی د,و ل ی و د
+T+K+S,10 frames,+ merge repeats,signer3-F,ڈوسے,ڈ و س ے,ڈ و س ے
+T+K+S,10 frames,+ merge repeats,signer4-L,تخلیق,ت خ ل ی ق,ت خ ل ی ق
+T+K+S,10 frames,+ merge repeats,signer4-L,ذرات,ذ ر ا ت,ر ا ت
+T+K+S,10 frames,+ merge repeats,signer4-L,راحت,ر ا ح ت,ا ت
+T+K+S,10 frames,+ merge repeats,signer4-L,سروسز,س ر و س ز,س غ و س ز
+T+K+S,10 frames,+ merge repeats,signer4-L,ضلع,ض ل ع,ل ع
+T+K+S,10 frames,+ merge repeats,signer4-L,طاقت,ط ا ق ت,ت
+T+K+S,10 frames,+ merge repeats,signer4-L,ظروف,ظ ر و ف,ظ ر ی ف
+T+K+S,10 frames,+ merge repeats,signer4-L,غیر حاضر,غ ی ر ح ا ض ر,غ ی ر ح ا ض ر
+T+K+S,10 frames,+ merge repeats,signer4-L,ولید,و ل ی د,ل ی د
+T+K+S,10 frames,+ merge repeats,signer4-L,ڈوسے,ڈ و س ے,و ے
+T+K+S,10 frames,+ merge repeats,signer5-R,تخلیق,ت خ ل ی ق,ت ا ل ی ق
+T+K+S,10 frames,+ merge repeats,signer5-R,ذرات,ذ ر ا ت,د ذ ر ا ت
+T+K+S,10 frames,+ merge repeats,signer5-R,ضلع,ض ل ع,ض ل غ
+T+K+S,10 frames,+ merge repeats,signer5-R,طاقت,ط ا ق ت,ط ق
+T+K+S,10 frames,+ merge repeats,signer5-R,ظروف,ظ ر و ف,ظ ر و ف
+T+K+S,10 frames,+ merge repeats,signer5-R,غیر حاضر,غ ی ر ح ا ض ر,غ ی ر ح ا ر
+T+K+S,10 frames,+ merge repeats,signer5-R,ڈوسے,ڈ و س ے,ڈ و ے
+T+K+S,10 frames,+ drop unsure,signer1-F,تخلیق,ت خ ل ی ق,ر ح ء ل ی ق
+T+K+S,10 frames,+ drop unsure,signer1-F,ذرات,ذ ر ا ت,ذ ر ا ت
+T+K+S,10 frames,+ drop unsure,signer1-F,راحت,ر ا ح ت,ر ا ح ت
+T+K+S,10 frames,+ drop unsure,signer1-F,سروسز,س ر و س ز,س ر و س د
+T+K+S,10 frames,+ drop unsure,signer1-F,ضلع,ض ل ع,ض ل ق
+T+K+S,10 frames,+ drop unsure,signer1-F,طاقت,ط ا ق ت,ط ا ق ت
+T+K+S,10 frames,+ drop unsure,signer1-F,ظروف,ظ ر و ف,ظ ر و ف
+T+K+S,10 frames,+ drop unsure,signer1-F,غیر حاضر,غ ی ر ح ا ض ر,غ ر ح ا ض ر
+T+K+S,10 frames,+ drop unsure,signer1-F,ولید,و ل ی د,و ل ی د
+T+K+S,10 frames,+ drop unsure,signer1-F,ڈوسے,ڈ و س ے,ڈ س ے
+T+K+S,10 frames,+ drop unsure,signer2-F,تخلیق,ت خ ل ی ق,ت ء ل ی ق
+T+K+S,10 frames,+ drop unsure,signer2-F,ذرات,ذ ر ا ت,ذ ر ا ت
+T+K+S,10 frames,+ drop unsure,signer2-F,راحت,ر ا ح ت,ر ا ح ت
+T+K+S,10 frames,+ drop unsure,signer2-F,سروسز,س ر و س ز,ر و س ز
+T+K+S,10 frames,+ drop unsure,signer2-F,ضلع,ض ل ع,ض ل ع
+T+K+S,10 frames,+ drop unsure,signer2-F,طاقت,ط ا ق ت,ط ا گ ق ت
+T+K+S,10 frames,+ drop unsure,signer2-F,ظروف,ظ ر و ف,ر و ف
+T+K+S,10 frames,+ drop unsure,signer2-F,غیر حاضر,غ ی ر ح ا ض ر,ح و ذ ا ر
+T+K+S,10 frames,+ drop unsure,signer2-F,ولید,و ل ی د,و ل ث د
+T+K+S,10 frames,+ drop unsure,signer2-F,ڈوسے,ڈ و س ے,ڈ و س ے
+T+K+S,10 frames,+ drop unsure,signer3-F,تخلیق,ت خ ل ی ق,ص ل ی ق
+T+K+S,10 frames,+ drop unsure,signer3-F,ذرات,ذ ر ا ت,ذ ت ا ت
+T+K+S,10 frames,+ drop unsure,signer3-F,راحت,ر ا ح ت,ر ا ح ت ا
+T+K+S,10 frames,+ drop unsure,signer3-F,سروسز,س ر و س ز,س ر س
+T+K+S,10 frames,+ drop unsure,signer3-F,ضلع,ض ل ع,ظ ل ع
+T+K+S,10 frames,+ drop unsure,signer3-F,طاقت,ط ا ق ت,ط ا گ ق ی
+T+K+S,10 frames,+ drop unsure,signer3-F,ظروف,ظ ر و ف,ض ر و ف
+T+K+S,10 frames,+ drop unsure,signer3-F,غیر حاضر,غ ی ر ح ا ض ر,غ ر ح ا ی ظ ر
+T+K+S,10 frames,+ drop unsure,signer3-F,ولید,و ل ی د,و ل ی و د
+T+K+S,10 frames,+ drop unsure,signer3-F,ڈوسے,ڈ و س ے,ڈ و س ے
+T+K+S,10 frames,+ drop unsure,signer4-L,تخلیق,ت خ ل ی ق,ت خ ل ی ق
+T+K+S,10 frames,+ drop unsure,signer4-L,ذرات,ذ ر ا ت,ر ا ت
+T+K+S,10 frames,+ drop unsure,signer4-L,راحت,ر ا ح ت,ا ت
+T+K+S,10 frames,+ drop unsure,signer4-L,سروسز,س ر و س ز,س غ و س ز
+T+K+S,10 frames,+ drop unsure,signer4-L,ضلع,ض ل ع,ل ع
+T+K+S,10 frames,+ drop unsure,signer4-L,طاقت,ط ا ق ت,ت
+T+K+S,10 frames,+ drop unsure,signer4-L,ظروف,ظ ر و ف,ظ ر ی ف
+T+K+S,10 frames,+ drop unsure,signer4-L,غیر حاضر,غ ی ر ح ا ض ر,غ ی ر ح ا ض ر
+T+K+S,10 frames,+ drop unsure,signer4-L,ولید,و ل ی د,ل ی د
+T+K+S,10 frames,+ drop unsure,signer4-L,ڈوسے,ڈ و س ے,و ے
+T+K+S,10 frames,+ drop unsure,signer5-R,تخلیق,ت خ ل ی ق,ت ا ل ی ق
+T+K+S,10 frames,+ drop unsure,signer5-R,ذرات,ذ ر ا ت,د ذ ر ا ت
+T+K+S,10 frames,+ drop unsure,signer5-R,ضلع,ض ل ع,ض ل غ
+T+K+S,10 frames,+ drop unsure,signer5-R,طاقت,ط ا ق ت,ط ق
+T+K+S,10 frames,+ drop unsure,signer5-R,ظروف,ظ ر و ف,ظ ر و ف
+T+K+S,10 frames,+ drop unsure,signer5-R,غیر حاضر,غ ی ر ح ا ض ر,غ ی ر ح ا ر
+T+K+S,10 frames,+ drop unsure,signer5-R,ڈوسے,ڈ و س ے,ڈ و ے
+T+K+S,10 frames,frame runs,signer1-F,تخلیق,ت خ ل ی ق,ت خ ل ی ق
+T+K+S,10 frames,frame runs,signer1-F,ذرات,ذ ر ا ت,ذ ر ا
+T+K+S,10 frames,frame runs,signer1-F,راحت,ر ا ح ت,ر ا ح ت
+T+K+S,10 frames,frame runs,signer1-F,سروسز,س ر و س ز,س ر و س ز د
+T+K+S,10 frames,frame runs,signer1-F,ضلع,ض ل ع,ض ل ع
+T+K+S,10 frames,frame runs,signer1-F,طاقت,ط ا ق ت,ط ا ق ت
+T+K+S,10 frames,frame runs,signer1-F,ظروف,ظ ر و ف,ظ ر و ف
+T+K+S,10 frames,frame runs,signer1-F,غیر حاضر,غ ی ر ح ا ض ر,غ ی ر ژ ح ا ض ر
+T+K+S,10 frames,frame runs,signer1-F,ولید,و ل ی د,و ل ی ا د
+T+K+S,10 frames,frame runs,signer1-F,ڈوسے,ڈ و س ے,ڈ و س ے
+T+K+S,10 frames,frame runs,signer2-F,تخلیق,ت خ ل ی ق,ت ء ل ی ق
+T+K+S,10 frames,frame runs,signer2-F,ذرات,ذ ر ا ت,ذ ر ا ت
+T+K+S,10 frames,frame runs,signer2-F,راحت,ر ا ح ت,ر ا ح ت
+T+K+S,10 frames,frame runs,signer2-F,سروسز,س ر و س ز,س ر و س ز
+T+K+S,10 frames,frame runs,signer2-F,ضلع,ض ل ع,ض ل ع
+T+K+S,10 frames,frame runs,signer2-F,طاقت,ط ا ق ت,ط ا ق ت
+T+K+S,10 frames,frame runs,signer2-F,ظروف,ظ ر و ف,ظ ر و ف
+T+K+S,10 frames,frame runs,signer2-F,غیر حاضر,غ ی ر ح ا ض ر,غ ی ر ح ا ض ر
+T+K+S,10 frames,frame runs,signer2-F,ولید,و ل ی د,و ل ی د
+T+K+S,10 frames,frame runs,signer2-F,ڈوسے,ڈ و س ے,ڈ و س ے
+T+K+S,10 frames,frame runs,signer3-F,تخلیق,ت خ ل ی ق,ت ل ی ق
+T+K+S,10 frames,frame runs,signer3-F,ذرات,ذ ر ا ت,ذ ت ر ا ت
+T+K+S,10 frames,frame runs,signer3-F,راحت,ر ا ح ت,ر ا ح ت
+T+K+S,10 frames,frame runs,signer3-F,سروسز,س ر و س ز,س ر و س
+T+K+S,10 frames,frame runs,signer3-F,ضلع,ض ل ع,ظ ل ع
+T+K+S,10 frames,frame runs,signer3-F,طاقت,ط ا ق ت,ط ا ق
+T+K+S,10 frames,frame runs,signer3-F,ظروف,ظ ر و ف,ض ر و ف
+T+K+S,10 frames,frame runs,signer3-F,غیر حاضر,غ ی ر ح ا ض ر,غ ی ر گ ا ی ر
+T+K+S,10 frames,frame runs,signer3-F,ولید,و ل ی د,و ل ی د
+T+K+S,10 frames,frame runs,signer3-F,ڈوسے,ڈ و س ے,ڈ و س ے
+T+K+S,10 frames,frame runs,signer4-L,تخلیق,ت خ ل ی ق,ت خ ل ی ق
+T+K+S,10 frames,frame runs,signer4-L,ذرات,ذ ر ا ت,ر ا ز
+T+K+S,10 frames,frame runs,signer4-L,راحت,ر ا ح ت,ا
+T+K+S,10 frames,frame runs,signer4-L,سروسز,س ر و س ز,ا س غ و س ز
+T+K+S,10 frames,frame runs,signer4-L,ضلع,ض ل ع,ض ل
+T+K+S,10 frames,frame runs,signer4-L,طاقت,ط ا ق ت,
+T+K+S,10 frames,frame runs,signer4-L,ظروف,ظ ر و ف,ظ ر ی ف
+T+K+S,10 frames,frame runs,signer4-L,غیر حاضر,غ ی ر ح ا ض ر,غ ی ر ح ا ض ر
+T+K+S,10 frames,frame runs,signer4-L,ولید,و ل ی د,و ل ی د
+T+K+S,10 frames,frame runs,signer4-L,ڈوسے,ڈ و س ے,ڈ و س ے
+T+K+S,10 frames,frame runs,signer5-R,تخلیق,ت خ ل ی ق,ت ل ی ق
+T+K+S,10 frames,frame runs,signer5-R,ذرات,ذ ر ا ت,ذ ر ا ت
+T+K+S,10 frames,frame runs,signer5-R,ضلع,ض ل ع,ض ل غ
+T+K+S,10 frames,frame runs,signer5-R,طاقت,ط ا ق ت,ط ا ق ت
+T+K+S,10 frames,frame runs,signer5-R,ظروف,ظ ر و ف,ظ ر و ف
+T+K+S,10 frames,frame runs,signer5-R,غیر حاضر,غ ی ر ح ا ض ر,غ ی ر ح ا ر
+T+K+S,10 frames,frame runs,signer5-R,ڈوسے,ڈ و س ے,و ے

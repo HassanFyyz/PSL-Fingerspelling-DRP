@@ -48,8 +48,37 @@ Best, 95% bootstrap interval over videos: 62.8% (56.3–69.2).
 The majority read-out and up/down features were picked after seeing these 47 videos
 (24 settings tried), so the best number is slightly optimistic; the interval overlaps 62%.
 
+## Round 2 (4 Dec): fewer extra letters, more training frames (`round2.py`)
+
+Same 47 videos and rules. Step 1 = how letters are cut out of the video; step 2 = training
+on 10 frames from the settled middle of every webcam take instead of one.
+
+| training | holds + majority (before) | + merge repeats | frame runs, K = 10 | frame runs + 10 frames per take |
+|---|---|---|---|---|
+| T (webcam only: new signers) | 48.3 / 55.6 | 58.9 / 61.2 | 61.4 / 63.0 | **64.7 / 66.7** |
+| T+S (no Kamran) | 56.0 / 62.2 | 70.5 / 71.0 | 75.8 / 76.9 | **78.7 / 79.5** |
+| T+K+S | 62.8 / 68.0 | 76.8 / 77.5 | 84.1 / 84.5 | **85.0 / 85.4** |
+
+1 − CER % (N = true / N = max), no word list. 95% intervals over videos for the last
+column: T 58.6–71.0, T+S 73.0–83.9, T+K+S 78.8–90.3.
+
+- **Merge repeats**: two neighbouring identical letters become one. 3 of the 54 dictionary
+  words have a doubled letter (آئی یونٹ، الحبیب بنک، حبیب بنک); none of the 10 test words do,
+  so on the full dictionary this rule would cost one letter in those three words.
+- **Frame runs** (the ICIT paper's Algorithm-1): predict every frame, write a letter when the
+  same letter is predicted K frames in a row, merge repeats. K was chosen by
+  leave-one-word-out over the 10 words from 3–20; it came out as **10 for every word**, the
+  paper's own value.
+- **Drop unsure holds** (agreement share q, chosen the same way) did not beat merge repeats.
+- **10 frames per take** adds 1–3 points with frame runs, nothing with holds.
+- Front / tilted with frame runs, 10 frames per take: T 72.0 / 52.0, T+S 87.9 / 62.7,
+  T+K+S 90.2 / 76.0. With frame runs, tilted views cost more again (papers' YOLO:
+  67.84 / 48.07).
+- Not done: training on all 11 frames of the video holds (needs every video copied over).
+
 ## Files
 
 `run.py` (steps 1, 3, 4), `extract_windows.py` + `step2.py` (step 2), `_common.py`,
-`per_clip.csv`, `summary.csv`, `step2_per_clip.csv`, `step2_summary.csv`.
+`per_clip.csv`, `summary.csv`, `step2_per_clip.csv`, `step2_summary.csv`; round 2: `take_frames.py`,
+`extract_all_frames.py`, `round2.py`, `round2_summary.csv`, `round2_chosen_settings.csv`, `round2_per_clip.csv`.
 The frame landmarks (`scratch/hold_windows.npz`) are not committed.
