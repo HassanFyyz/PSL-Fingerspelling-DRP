@@ -130,3 +130,7 @@ dynamic_calibration_*.zip
 # from the cropped videos). Kept local by decision, 3 Dec.
 dynamic_seq_landmarks.npy
 dynamic_seq_meta.csv
+
+# Test branch: static-letter window cache for the combination test (combine.py)
+static_seq_landmarks.npy
+static_seq_meta.csv

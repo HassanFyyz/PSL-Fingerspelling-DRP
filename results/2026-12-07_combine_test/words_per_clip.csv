@@ -1,0 +1,1309 @@
+signer,word,top1,top3,moving word,system
+signer1-F,آئی یونٹ,False,True,True,"single static model, 40 letters"
+signer1-F,آرٹیکل,True,True,True,"single static model, 40 letters"
+signer1-F,آڑو,True,True,True,"single static model, 40 letters"
+signer1-F,الائیڈ بنک,True,True,True,"single static model, 40 letters"
+signer1-F,الحبیب بنک,True,True,True,"single static model, 40 letters"
+signer1-F,الفلاح بنک,True,True,True,"single static model, 40 letters"
+signer1-F,اکرم,False,False,True,"single static model, 40 letters"
+signer1-F,تخلیق,True,True,False,"single static model, 40 letters"
+signer1-F,ثمر,True,True,True,"single static model, 40 letters"
+signer1-F,جناح,True,True,True,"single static model, 40 letters"
+signer1-F,جوہر ٹاؤن,True,True,True,"single static model, 40 letters"
+signer1-F,جیل روڈ,False,False,True,"single static model, 40 letters"
+signer1-F,جے ایس بنک,True,True,True,"single static model, 40 letters"
+signer1-F,حبیب بنک,True,True,True,"single static model, 40 letters"
+signer1-F,دھرم پورہ,True,True,True,"single static model, 40 letters"
+signer1-F,ذرات,True,True,False,"single static model, 40 letters"
+signer1-F,رائیونڈ,True,True,True,"single static model, 40 letters"
+signer1-F,راحت,True,True,False,"single static model, 40 letters"
+signer1-F,سروسز,True,True,False,"single static model, 40 letters"
+signer1-F,سونیری بنک,False,True,True,"single static model, 40 letters"
+signer1-F,سٹیشن,True,True,True,"single static model, 40 letters"
+signer1-F,سٹینڈرڈ چارٹرڈ بنک,False,False,True,"single static model, 40 letters"
+signer1-F,سٹیٹ بنک,False,True,True,"single static model, 40 letters"
+signer1-F,شاہدرہ,True,True,True,"single static model, 40 letters"
+signer1-F,ضلع,False,True,False,"single static model, 40 letters"
+signer1-F,طاقت,True,True,False,"single static model, 40 letters"
+signer1-F,ظروف,True,True,False,"single static model, 40 letters"
+signer1-F,ظلم,False,True,True,"single static model, 40 letters"
+signer1-F,عمران,False,True,True,"single static model, 40 letters"
+signer1-F,عسکری بنک,False,True,True,"single static model, 40 letters"
+signer1-F,غائب,True,True,True,"single static model, 40 letters"
+signer1-F,غیر حاضر,True,True,False,"single static model, 40 letters"
+signer1-F,فیصل بنک,True,True,True,"single static model, 40 letters"
+signer1-F,مال روڈ,False,True,True,"single static model, 40 letters"
+signer1-F,مالمو,False,False,True,"single static model, 40 letters"
+signer1-F,ماڈل ٹاؤن,True,True,True,"single static model, 40 letters"
+signer1-F,میزان بنک,False,True,True,"single static model, 40 letters"
+signer1-F,میو,False,False,True,"single static model, 40 letters"
+signer1-F,ولید,False,False,False,"single static model, 40 letters"
+signer1-F,ٹھوکر نیاز بیگ,True,True,True,"single static model, 40 letters"
+signer1-F,چلڈرن,True,True,True,"single static model, 40 letters"
+signer1-F,ڈوسے,True,True,False,"single static model, 40 letters"
+signer1-F,ژالہ باری,False,True,True,"single static model, 40 letters"
+signer1-F,کومل,True,True,True,"single static model, 40 letters"
+signer1-F,کیکس اینڈ بیکس,True,True,True,"single static model, 40 letters"
+signer1-F,گنگا رام,False,True,True,"single static model, 40 letters"
+signer1-F,گورمے,True,True,True,"single static model, 40 letters"
+signer1-F,گھرکی,True,True,True,"single static model, 40 letters"
+signer1-F,یونائیٹڈ بنک,False,True,True,"single static model, 40 letters"
+signer2-F,آئی یونٹ,True,True,True,"single static model, 40 letters"
+signer2-F,آرٹیکل,True,True,True,"single static model, 40 letters"
+signer2-F,آڑو,True,True,True,"single static model, 40 letters"
+signer2-F,الائیڈ بنک,True,True,True,"single static model, 40 letters"
+signer2-F,الحبیب بنک,False,True,True,"single static model, 40 letters"
+signer2-F,الفلاح بنک,True,True,True,"single static model, 40 letters"
+signer2-F,اکرم,False,False,True,"single static model, 40 letters"
+signer2-F,تخلیق,True,True,False,"single static model, 40 letters"
+signer2-F,ثمر,True,True,True,"single static model, 40 letters"
+signer2-F,جناح,False,True,True,"single static model, 40 letters"
+signer2-F,جوہر ٹاؤن,True,True,True,"single static model, 40 letters"
+signer2-F,جیل روڈ,False,True,True,"single static model, 40 letters"
+signer2-F,جے ایس بنک,True,True,True,"single static model, 40 letters"
+signer2-F,حبیب بنک,True,True,True,"single static model, 40 letters"
+signer2-F,دھرم پورہ,True,True,True,"single static model, 40 letters"
+signer2-F,ذرات,False,False,False,"single static model, 40 letters"
+signer2-F,رائیونڈ,True,True,True,"single static model, 40 letters"
+signer2-F,راحت,True,True,False,"single static model, 40 letters"
+signer2-F,سروسز,False,True,False,"single static model, 40 letters"
+signer2-F,سونیری بنک,False,False,True,"single static model, 40 letters"
+signer2-F,سٹیشن,True,True,True,"single static model, 40 letters"
+signer2-F,سٹینڈرڈ چارٹرڈ,True,True,True,"single static model, 40 letters"
+signer2-F,سٹیٹ بنک,True,True,True,"single static model, 40 letters"
+signer2-F,شاہدرہ,True,True,True,"single static model, 40 letters"
+signer2-F,ضلع,True,True,False,"single static model, 40 letters"
+signer2-F,طاقت,True,True,False,"single static model, 40 letters"
+signer2-F,ظروف,True,True,False,"single static model, 40 letters"
+signer2-F,ظلم,True,True,True,"single static model, 40 letters"
+signer2-F,عسکری بنک,False,True,True,"single static model, 40 letters"
+signer2-F,عمران,False,True,True,"single static model, 40 letters"
+signer2-F,غائب,True,True,True,"single static model, 40 letters"
+signer2-F,غیر حاضر,True,True,False,"single static model, 40 letters"
+signer2-F,فیصل بنک,True,True,True,"single static model, 40 letters"
+signer2-F,مال روڈ,True,True,True,"single static model, 40 letters"
+signer2-F,مالمو,False,False,True,"single static model, 40 letters"
+signer2-F,ماڈل ٹاؤن,True,True,True,"single static model, 40 letters"
+signer2-F,میزان بنک,False,False,True,"single static model, 40 letters"
+signer2-F,میو,False,True,True,"single static model, 40 letters"
+signer2-F,ولید,False,True,False,"single static model, 40 letters"
+signer2-F,ٹھوکر نیاز بیگ,True,True,True,"single static model, 40 letters"
+signer2-F,چلڈرن,False,False,True,"single static model, 40 letters"
+signer2-F,ڈوسے,True,True,False,"single static model, 40 letters"
+signer2-F,ژالہ باری,True,True,True,"single static model, 40 letters"
+signer2-F,کومل,False,False,True,"single static model, 40 letters"
+signer2-F,کیکس اینڈ بیکس,False,True,True,"single static model, 40 letters"
+signer2-F,گنگا رام,True,True,True,"single static model, 40 letters"
+signer2-F,گورمے,True,True,True,"single static model, 40 letters"
+signer2-F,گھرکی,True,True,True,"single static model, 40 letters"
+signer2-F,یونائیڈ بنک,False,True,True,"single static model, 40 letters"
+signer3-F,آئی یونٹ,False,True,True,"single static model, 40 letters"
+signer3-F,آرٹیکل,True,True,True,"single static model, 40 letters"
+signer3-F,الائیڈ بنک,False,True,True,"single static model, 40 letters"
+signer3-F,الحبیب بنک,True,True,True,"single static model, 40 letters"
+signer3-F,الفلاح بنک,True,True,True,"single static model, 40 letters"
+signer3-F,اکرم,False,True,True,"single static model, 40 letters"
+signer3-F,تخلیق,True,True,False,"single static model, 40 letters"
+signer3-F,ثمر,True,True,True,"single static model, 40 letters"
+signer3-F,جناح,True,True,True,"single static model, 40 letters"
+signer3-F,جیل روڈ,True,True,True,"single static model, 40 letters"
+signer3-F,جے ایس بنک,False,False,True,"single static model, 40 letters"
+signer3-F,حبیب بنک,True,True,True,"single static model, 40 letters"
+signer3-F,دھرم پورہ,True,True,True,"single static model, 40 letters"
+signer3-F,ذرات,True,True,False,"single static model, 40 letters"
+signer3-F,رائیونڈ,True,True,True,"single static model, 40 letters"
+signer3-F,راحت,False,False,False,"single static model, 40 letters"
+signer3-F,سروسز,True,True,False,"single static model, 40 letters"
+signer3-F,سونیری بنک,True,True,True,"single static model, 40 letters"
+signer3-F,سٹیشن,True,True,True,"single static model, 40 letters"
+signer3-F,سٹینڈرڈ چارٹرڈ,True,True,True,"single static model, 40 letters"
+signer3-F,سٹیٹ بنک,True,True,True,"single static model, 40 letters"
+signer3-F,ضلع,True,True,False,"single static model, 40 letters"
+signer3-F,طاقت,False,False,False,"single static model, 40 letters"
+signer3-F,ظروف,False,True,False,"single static model, 40 letters"
+signer3-F,ظلم,True,True,True,"single static model, 40 letters"
+signer3-F,عمران,True,True,True,"single static model, 40 letters"
+signer3-F,غائب,True,True,True,"single static model, 40 letters"
+signer3-F,غیر حاضر,True,True,False,"single static model, 40 letters"
+signer3-F,فیصل بنک,True,True,True,"single static model, 40 letters"
+signer3-F,مال روڈ,False,True,True,"single static model, 40 letters"
+signer3-F,مالمو,True,True,True,"single static model, 40 letters"
+signer3-F,ماڈل ٹاؤن,False,False,True,"single static model, 40 letters"
+signer3-F,میزان بنک,True,True,True,"single static model, 40 letters"
+signer3-F,میو,True,True,True,"single static model, 40 letters"
+signer3-F,ولید,True,True,False,"single static model, 40 letters"
+signer3-F,ٹھوکر نیاز بیگ,True,True,True,"single static model, 40 letters"
+signer3-F,چلڈرن,True,True,True,"single static model, 40 letters"
+signer3-F,ڈوسے,False,True,False,"single static model, 40 letters"
+signer3-F,ژالہ باری,True,True,True,"single static model, 40 letters"
+signer3-F,کومل,True,True,True,"single static model, 40 letters"
+signer3-F,کیکس اینڈ بیکس,True,True,True,"single static model, 40 letters"
+signer3-F,گنگا رام,True,True,True,"single static model, 40 letters"
+signer3-F,گورمے,True,True,True,"single static model, 40 letters"
+signer3-F,گھرکی,False,True,True,"single static model, 40 letters"
+signer3-F,یونائیڈ بنک,False,False,True,"single static model, 40 letters"
+signer4-L,آئی یونٹ,False,False,True,"single static model, 40 letters"
+signer4-L,آرٹیکل,True,True,True,"single static model, 40 letters"
+signer4-L,آڑو,False,False,True,"single static model, 40 letters"
+signer4-L,الائیٹک بنک,False,False,True,"single static model, 40 letters"
+signer4-L,الحبیب بنک,False,True,True,"single static model, 40 letters"
+signer4-L,الفلاح بنک,False,False,True,"single static model, 40 letters"
+signer4-L,اکرم,False,False,True,"single static model, 40 letters"
+signer4-L,تخلیق,True,True,False,"single static model, 40 letters"
+signer4-L,ثمر,False,False,True,"single static model, 40 letters"
+signer4-L,جناح,False,False,True,"single static model, 40 letters"
+signer4-L,جوہر ٹاؤن,False,False,True,"single static model, 40 letters"
+signer4-L,جیل روڈ,False,False,True,"single static model, 40 letters"
+signer4-L,جے ایس بنک,False,False,True,"single static model, 40 letters"
+signer4-L,حبیب بنک,True,True,True,"single static model, 40 letters"
+signer4-L,دھرم پورہ,True,True,True,"single static model, 40 letters"
+signer4-L,ذرات,False,False,False,"single static model, 40 letters"
+signer4-L,رائیونڈ,False,False,True,"single static model, 40 letters"
+signer4-L,راحت,False,True,False,"single static model, 40 letters"
+signer4-L,سروسز,True,True,False,"single static model, 40 letters"
+signer4-L,سونیری بنک,False,False,True,"single static model, 40 letters"
+signer4-L,سٹیشن,False,False,True,"single static model, 40 letters"
+signer4-L,سٹینڈرڈ چارٹرڈ,True,True,True,"single static model, 40 letters"
+signer4-L,سٹیٹ بنک,False,True,True,"single static model, 40 letters"
+signer4-L,شاہدرہ,True,True,True,"single static model, 40 letters"
+signer4-L,ضلع,True,True,False,"single static model, 40 letters"
+signer4-L,طاقت,True,True,False,"single static model, 40 letters"
+signer4-L,ظروف,True,True,False,"single static model, 40 letters"
+signer4-L,ظلم,False,True,True,"single static model, 40 letters"
+signer4-L,عمران,True,True,True,"single static model, 40 letters"
+signer4-L,عسکری بنک,True,True,True,"single static model, 40 letters"
+signer4-L,غائب,False,False,True,"single static model, 40 letters"
+signer4-L,غیر حاضر,True,True,False,"single static model, 40 letters"
+signer4-L,فیصل بنک,True,True,True,"single static model, 40 letters"
+signer4-L,مال روڈ,False,False,True,"single static model, 40 letters"
+signer4-L,مالمو,False,False,True,"single static model, 40 letters"
+signer4-L,ماڈل ٹاؤن,False,False,True,"single static model, 40 letters"
+signer4-L,میزان بنک,False,True,True,"single static model, 40 letters"
+signer4-L,میو,False,False,True,"single static model, 40 letters"
+signer4-L,ولید,False,True,False,"single static model, 40 letters"
+signer4-L,ٹھوکر نیاز بیگ,True,True,True,"single static model, 40 letters"
+signer4-L,چلڈرن,True,True,True,"single static model, 40 letters"
+signer4-L,ڈوسے,True,True,False,"single static model, 40 letters"
+signer4-L,ژالہ باری,False,False,True,"single static model, 40 letters"
+signer4-L,کومل,False,False,True,"single static model, 40 letters"
+signer4-L,کیکس اینڈ بیکس,True,True,True,"single static model, 40 letters"
+signer4-L,گنگا رام,False,False,True,"single static model, 40 letters"
+signer4-L,گورمے,True,True,True,"single static model, 40 letters"
+signer4-L,گھرکی,True,True,True,"single static model, 40 letters"
+signer4-L,یونائیڈ بنک,False,False,True,"single static model, 40 letters"
+signer5-R,آرٹیکل,False,False,True,"single static model, 40 letters"
+signer5-R,آڑو,True,True,True,"single static model, 40 letters"
+signer5-R,الفلاح بنک,False,False,True,"single static model, 40 letters"
+signer5-R,تخلیق,True,True,False,"single static model, 40 letters"
+signer5-R,ثمر,True,True,True,"single static model, 40 letters"
+signer5-R,جے ایس بنک,True,True,True,"single static model, 40 letters"
+signer5-R,دھرم پورہ,True,True,True,"single static model, 40 letters"
+signer5-R,ذرات,True,True,False,"single static model, 40 letters"
+signer5-R,سمر,False,False,True,"single static model, 40 letters"
+signer5-R,سونیری بنک,False,False,True,"single static model, 40 letters"
+signer5-R,سٹیٹ بنک,False,False,True,"single static model, 40 letters"
+signer5-R,شاہدرہ,True,True,True,"single static model, 40 letters"
+signer5-R,ضلع,True,True,False,"single static model, 40 letters"
+signer5-R,طاقت,True,True,False,"single static model, 40 letters"
+signer5-R,ظروف,True,True,False,"single static model, 40 letters"
+signer5-R,ظلم,False,True,True,"single static model, 40 letters"
+signer5-R,عسکری بنک,True,True,True,"single static model, 40 letters"
+signer5-R,عسکری بنک,False,False,True,"single static model, 40 letters"
+signer5-R,غائب,True,True,True,"single static model, 40 letters"
+signer5-R,غیر حاضر,True,True,False,"single static model, 40 letters"
+signer5-R,مالمو,True,True,True,"single static model, 40 letters"
+signer5-R,ڈوسے,True,True,False,"single static model, 40 letters"
+signer5-R,ژالہ باری,True,True,True,"single static model, 40 letters"
+signer5-R,کیکس اینڈ بیکس,True,True,True,"single static model, 40 letters"
+signer5-R,گورمے,False,True,True,"single static model, 40 letters"
+signer5-R,یونائینٹد بنک,False,True,True,"single static model, 40 letters"
+signer1-F,آئی یونٹ,False,False,True,static model only (29 letters)
+signer1-F,آرٹیکل,False,True,True,static model only (29 letters)
+signer1-F,آڑو,False,True,True,static model only (29 letters)
+signer1-F,الائیڈ بنک,True,True,True,static model only (29 letters)
+signer1-F,الحبیب بنک,True,True,True,static model only (29 letters)
+signer1-F,الفلاح بنک,True,True,True,static model only (29 letters)
+signer1-F,اکرم,False,False,True,static model only (29 letters)
+signer1-F,تخلیق,True,True,False,static model only (29 letters)
+signer1-F,ثمر,True,True,True,static model only (29 letters)
+signer1-F,جناح,True,True,True,static model only (29 letters)
+signer1-F,جوہر ٹاؤن,False,True,True,static model only (29 letters)
+signer1-F,جیل روڈ,False,False,True,static model only (29 letters)
+signer1-F,جے ایس بنک,True,True,True,static model only (29 letters)
+signer1-F,حبیب بنک,True,True,True,static model only (29 letters)
+signer1-F,دھرم پورہ,True,True,True,static model only (29 letters)
+signer1-F,ذرات,True,True,False,static model only (29 letters)
+signer1-F,رائیونڈ,False,True,True,static model only (29 letters)
+signer1-F,راحت,True,True,False,static model only (29 letters)
+signer1-F,سروسز,True,True,False,static model only (29 letters)
+signer1-F,سونیری بنک,True,True,True,static model only (29 letters)
+signer1-F,سٹیشن,False,False,True,static model only (29 letters)
+signer1-F,سٹینڈرڈ چارٹرڈ بنک,False,False,True,static model only (29 letters)
+signer1-F,سٹیٹ بنک,False,True,True,static model only (29 letters)
+signer1-F,شاہدرہ,True,True,True,static model only (29 letters)
+signer1-F,ضلع,False,True,False,static model only (29 letters)
+signer1-F,طاقت,True,True,False,static model only (29 letters)
+signer1-F,ظروف,True,True,False,static model only (29 letters)
+signer1-F,ظلم,False,True,True,static model only (29 letters)
+signer1-F,عمران,False,True,True,static model only (29 letters)
+signer1-F,عسکری بنک,True,True,True,static model only (29 letters)
+signer1-F,غائب,True,True,True,static model only (29 letters)
+signer1-F,غیر حاضر,True,True,False,static model only (29 letters)
+signer1-F,فیصل بنک,True,True,True,static model only (29 letters)
+signer1-F,مال روڈ,False,True,True,static model only (29 letters)
+signer1-F,مالمو,False,False,True,static model only (29 letters)
+signer1-F,ماڈل ٹاؤن,False,True,True,static model only (29 letters)
+signer1-F,میزان بنک,False,False,True,static model only (29 letters)
+signer1-F,میو,False,False,True,static model only (29 letters)
+signer1-F,ولید,True,True,False,static model only (29 letters)
+signer1-F,ٹھوکر نیاز بیگ,True,True,True,static model only (29 letters)
+signer1-F,چلڈرن,False,True,True,static model only (29 letters)
+signer1-F,ڈوسے,True,True,False,static model only (29 letters)
+signer1-F,ژالہ باری,True,True,True,static model only (29 letters)
+signer1-F,کومل,True,True,True,static model only (29 letters)
+signer1-F,کیکس اینڈ بیکس,True,True,True,static model only (29 letters)
+signer1-F,گنگا رام,True,True,True,static model only (29 letters)
+signer1-F,گورمے,True,True,True,static model only (29 letters)
+signer1-F,گھرکی,False,True,True,static model only (29 letters)
+signer1-F,یونائیٹڈ بنک,False,False,True,static model only (29 letters)
+signer2-F,آئی یونٹ,False,False,True,static model only (29 letters)
+signer2-F,آرٹیکل,True,True,True,static model only (29 letters)
+signer2-F,آڑو,False,True,True,static model only (29 letters)
+signer2-F,الائیڈ بنک,True,True,True,static model only (29 letters)
+signer2-F,الحبیب بنک,False,True,True,static model only (29 letters)
+signer2-F,الفلاح بنک,True,True,True,static model only (29 letters)
+signer2-F,اکرم,False,False,True,static model only (29 letters)
+signer2-F,تخلیق,True,True,False,static model only (29 letters)
+signer2-F,ثمر,True,True,True,static model only (29 letters)
+signer2-F,جناح,False,False,True,static model only (29 letters)
+signer2-F,جوہر ٹاؤن,False,True,True,static model only (29 letters)
+signer2-F,جیل روڈ,False,True,True,static model only (29 letters)
+signer2-F,جے ایس بنک,True,True,True,static model only (29 letters)
+signer2-F,حبیب بنک,True,True,True,static model only (29 letters)
+signer2-F,دھرم پورہ,True,True,True,static model only (29 letters)
+signer2-F,ذرات,False,False,False,static model only (29 letters)
+signer2-F,رائیونڈ,False,True,True,static model only (29 letters)
+signer2-F,راحت,True,True,False,static model only (29 letters)
+signer2-F,سروسز,False,True,False,static model only (29 letters)
+signer2-F,سونیری بنک,False,True,True,static model only (29 letters)
+signer2-F,سٹیشن,False,False,True,static model only (29 letters)
+signer2-F,سٹینڈرڈ چارٹرڈ,True,True,True,static model only (29 letters)
+signer2-F,سٹیٹ بنک,False,False,True,static model only (29 letters)
+signer2-F,شاہدرہ,True,True,True,static model only (29 letters)
+signer2-F,ضلع,True,True,False,static model only (29 letters)
+signer2-F,طاقت,True,True,False,static model only (29 letters)
+signer2-F,ظروف,True,True,False,static model only (29 letters)
+signer2-F,ظلم,False,True,True,static model only (29 letters)
+signer2-F,عسکری بنک,True,True,True,static model only (29 letters)
+signer2-F,عمران,False,True,True,static model only (29 letters)
+signer2-F,غائب,True,True,True,static model only (29 letters)
+signer2-F,غیر حاضر,True,True,False,static model only (29 letters)
+signer2-F,فیصل بنک,True,True,True,static model only (29 letters)
+signer2-F,مال روڈ,True,True,True,static model only (29 letters)
+signer2-F,مالمو,False,True,True,static model only (29 letters)
+signer2-F,ماڈل ٹاؤن,False,False,True,static model only (29 letters)
+signer2-F,میزان بنک,False,False,True,static model only (29 letters)
+signer2-F,میو,True,True,True,static model only (29 letters)
+signer2-F,ولید,True,True,False,static model only (29 letters)
+signer2-F,ٹھوکر نیاز بیگ,True,True,True,static model only (29 letters)
+signer2-F,چلڈرن,False,False,True,static model only (29 letters)
+signer2-F,ڈوسے,True,True,False,static model only (29 letters)
+signer2-F,ژالہ باری,True,True,True,static model only (29 letters)
+signer2-F,کومل,False,False,True,static model only (29 letters)
+signer2-F,کیکس اینڈ بیکس,False,True,True,static model only (29 letters)
+signer2-F,گنگا رام,True,True,True,static model only (29 letters)
+signer2-F,گورمے,False,True,True,static model only (29 letters)
+signer2-F,گھرکی,True,True,True,static model only (29 letters)
+signer2-F,یونائیڈ بنک,False,True,True,static model only (29 letters)
+signer3-F,آئی یونٹ,False,True,True,static model only (29 letters)
+signer3-F,آرٹیکل,True,True,True,static model only (29 letters)
+signer3-F,الائیڈ بنک,True,True,True,static model only (29 letters)
+signer3-F,الحبیب بنک,True,True,True,static model only (29 letters)
+signer3-F,الفلاح بنک,True,True,True,static model only (29 letters)
+signer3-F,اکرم,True,True,True,static model only (29 letters)
+signer3-F,تخلیق,True,True,False,static model only (29 letters)
+signer3-F,ثمر,True,True,True,static model only (29 letters)
+signer3-F,جناح,True,True,True,static model only (29 letters)
+signer3-F,جیل روڈ,True,True,True,static model only (29 letters)
+signer3-F,جے ایس بنک,False,True,True,static model only (29 letters)
+signer3-F,حبیب بنک,True,True,True,static model only (29 letters)
+signer3-F,دھرم پورہ,True,True,True,static model only (29 letters)
+signer3-F,ذرات,True,True,False,static model only (29 letters)
+signer3-F,رائیونڈ,True,True,True,static model only (29 letters)
+signer3-F,راحت,False,True,False,static model only (29 letters)
+signer3-F,سروسز,True,True,False,static model only (29 letters)
+signer3-F,سونیری بنک,True,True,True,static model only (29 letters)
+signer3-F,سٹیشن,False,False,True,static model only (29 letters)
+signer3-F,سٹینڈرڈ چارٹرڈ,True,True,True,static model only (29 letters)
+signer3-F,سٹیٹ بنک,True,True,True,static model only (29 letters)
+signer3-F,ضلع,True,True,False,static model only (29 letters)
+signer3-F,طاقت,False,False,False,static model only (29 letters)
+signer3-F,ظروف,True,True,False,static model only (29 letters)
+signer3-F,ظلم,False,False,True,static model only (29 letters)
+signer3-F,عمران,True,True,True,static model only (29 letters)
+signer3-F,غائب,False,True,True,static model only (29 letters)
+signer3-F,غیر حاضر,True,True,False,static model only (29 letters)
+signer3-F,فیصل بنک,True,True,True,static model only (29 letters)
+signer3-F,مال روڈ,True,True,True,static model only (29 letters)
+signer3-F,مالمو,True,True,True,static model only (29 letters)
+signer3-F,ماڈل ٹاؤن,False,False,True,static model only (29 letters)
+signer3-F,میزان بنک,True,True,True,static model only (29 letters)
+signer3-F,میو,False,True,True,static model only (29 letters)
+signer3-F,ولید,True,True,False,static model only (29 letters)
+signer3-F,ٹھوکر نیاز بیگ,True,True,True,static model only (29 letters)
+signer3-F,چلڈرن,False,True,True,static model only (29 letters)
+signer3-F,ڈوسے,True,True,False,static model only (29 letters)
+signer3-F,ژالہ باری,True,True,True,static model only (29 letters)
+signer3-F,کومل,False,True,True,static model only (29 letters)
+signer3-F,کیکس اینڈ بیکس,True,True,True,static model only (29 letters)
+signer3-F,گنگا رام,True,True,True,static model only (29 letters)
+signer3-F,گورمے,True,True,True,static model only (29 letters)
+signer3-F,گھرکی,False,False,True,static model only (29 letters)
+signer3-F,یونائیڈ بنک,False,False,True,static model only (29 letters)
+signer4-L,آئی یونٹ,False,False,True,static model only (29 letters)
+signer4-L,آرٹیکل,False,False,True,static model only (29 letters)
+signer4-L,آڑو,False,False,True,static model only (29 letters)
+signer4-L,الائیٹک بنک,False,False,True,static model only (29 letters)
+signer4-L,الحبیب بنک,False,True,True,static model only (29 letters)
+signer4-L,الفلاح بنک,False,False,True,static model only (29 letters)
+signer4-L,اکرم,False,False,True,static model only (29 letters)
+signer4-L,تخلیق,True,True,False,static model only (29 letters)
+signer4-L,ثمر,False,True,True,static model only (29 letters)
+signer4-L,جناح,False,False,True,static model only (29 letters)
+signer4-L,جوہر ٹاؤن,False,False,True,static model only (29 letters)
+signer4-L,جیل روڈ,False,False,True,static model only (29 letters)
+signer4-L,جے ایس بنک,False,True,True,static model only (29 letters)
+signer4-L,حبیب بنک,True,True,True,static model only (29 letters)
+signer4-L,دھرم پورہ,True,True,True,static model only (29 letters)
+signer4-L,ذرات,False,False,False,static model only (29 letters)
+signer4-L,رائیونڈ,False,False,True,static model only (29 letters)
+signer4-L,راحت,False,True,False,static model only (29 letters)
+signer4-L,سروسز,False,True,False,static model only (29 letters)
+signer4-L,سونیری بنک,False,False,True,static model only (29 letters)
+signer4-L,سٹیشن,False,True,True,static model only (29 letters)
+signer4-L,سٹینڈرڈ چارٹرڈ,True,True,True,static model only (29 letters)
+signer4-L,سٹیٹ بنک,False,True,True,static model only (29 letters)
+signer4-L,شاہدرہ,True,True,True,static model only (29 letters)
+signer4-L,ضلع,True,True,False,static model only (29 letters)
+signer4-L,طاقت,True,True,False,static model only (29 letters)
+signer4-L,ظروف,True,True,False,static model only (29 letters)
+signer4-L,ظلم,False,True,True,static model only (29 letters)
+signer4-L,عمران,True,True,True,static model only (29 letters)
+signer4-L,عسکری بنک,True,True,True,static model only (29 letters)
+signer4-L,غائب,False,False,True,static model only (29 letters)
+signer4-L,غیر حاضر,True,True,False,static model only (29 letters)
+signer4-L,فیصل بنک,True,True,True,static model only (29 letters)
+signer4-L,مال روڈ,False,True,True,static model only (29 letters)
+signer4-L,مالمو,False,False,True,static model only (29 letters)
+signer4-L,ماڈل ٹاؤن,True,True,True,static model only (29 letters)
+signer4-L,میزان بنک,False,False,True,static model only (29 letters)
+signer4-L,میو,False,False,True,static model only (29 letters)
+signer4-L,ولید,False,True,False,static model only (29 letters)
+signer4-L,ٹھوکر نیاز بیگ,True,True,True,static model only (29 letters)
+signer4-L,چلڈرن,True,True,True,static model only (29 letters)
+signer4-L,ڈوسے,True,True,False,static model only (29 letters)
+signer4-L,ژالہ باری,False,False,True,static model only (29 letters)
+signer4-L,کومل,True,True,True,static model only (29 letters)
+signer4-L,کیکس اینڈ بیکس,True,True,True,static model only (29 letters)
+signer4-L,گنگا رام,False,False,True,static model only (29 letters)
+signer4-L,گورمے,True,True,True,static model only (29 letters)
+signer4-L,گھرکی,False,True,True,static model only (29 letters)
+signer4-L,یونائیڈ بنک,False,False,True,static model only (29 letters)
+signer5-R,آرٹیکل,False,False,True,static model only (29 letters)
+signer5-R,آڑو,False,True,True,static model only (29 letters)
+signer5-R,الفلاح بنک,False,False,True,static model only (29 letters)
+signer5-R,تخلیق,True,True,False,static model only (29 letters)
+signer5-R,ثمر,True,True,True,static model only (29 letters)
+signer5-R,جے ایس بنک,True,True,True,static model only (29 letters)
+signer5-R,دھرم پورہ,True,True,True,static model only (29 letters)
+signer5-R,ذرات,True,True,False,static model only (29 letters)
+signer5-R,سمر,False,True,True,static model only (29 letters)
+signer5-R,سونیری بنک,False,False,True,static model only (29 letters)
+signer5-R,سٹیٹ بنک,False,False,True,static model only (29 letters)
+signer5-R,شاہدرہ,False,False,True,static model only (29 letters)
+signer5-R,ضلع,True,True,False,static model only (29 letters)
+signer5-R,طاقت,True,True,False,static model only (29 letters)
+signer5-R,ظروف,True,True,False,static model only (29 letters)
+signer5-R,ظلم,False,True,True,static model only (29 letters)
+signer5-R,عسکری بنک,True,True,True,static model only (29 letters)
+signer5-R,عسکری بنک,False,True,True,static model only (29 letters)
+signer5-R,غائب,False,True,True,static model only (29 letters)
+signer5-R,غیر حاضر,True,True,False,static model only (29 letters)
+signer5-R,مالمو,True,True,True,static model only (29 letters)
+signer5-R,ڈوسے,True,True,False,static model only (29 letters)
+signer5-R,ژالہ باری,True,True,True,static model only (29 letters)
+signer5-R,کیکس اینڈ بیکس,True,True,True,static model only (29 letters)
+signer5-R,گورمے,False,True,True,static model only (29 letters)
+signer5-R,یونائینٹد بنک,False,False,True,static model only (29 letters)
+signer1-F,آئی یونٹ,True,True,True,"combined, perfect router"
+signer1-F,آرٹیکل,True,True,True,"combined, perfect router"
+signer1-F,آڑو,True,True,True,"combined, perfect router"
+signer1-F,الائیڈ بنک,True,True,True,"combined, perfect router"
+signer1-F,الحبیب بنک,True,True,True,"combined, perfect router"
+signer1-F,الفلاح بنک,True,True,True,"combined, perfect router"
+signer1-F,اکرم,True,True,True,"combined, perfect router"
+signer1-F,تخلیق,True,True,False,"combined, perfect router"
+signer1-F,ثمر,True,True,True,"combined, perfect router"
+signer1-F,جناح,True,True,True,"combined, perfect router"
+signer1-F,جوہر ٹاؤن,True,True,True,"combined, perfect router"
+signer1-F,جیل روڈ,True,True,True,"combined, perfect router"
+signer1-F,جے ایس بنک,True,True,True,"combined, perfect router"
+signer1-F,حبیب بنک,True,True,True,"combined, perfect router"
+signer1-F,دھرم پورہ,True,True,True,"combined, perfect router"
+signer1-F,ذرات,True,True,False,"combined, perfect router"
+signer1-F,رائیونڈ,True,True,True,"combined, perfect router"
+signer1-F,راحت,True,True,False,"combined, perfect router"
+signer1-F,سروسز,True,True,False,"combined, perfect router"
+signer1-F,سونیری بنک,False,True,True,"combined, perfect router"
+signer1-F,سٹیشن,True,True,True,"combined, perfect router"
+signer1-F,سٹینڈرڈ چارٹرڈ بنک,False,False,True,"combined, perfect router"
+signer1-F,سٹیٹ بنک,True,True,True,"combined, perfect router"
+signer1-F,شاہدرہ,True,True,True,"combined, perfect router"
+signer1-F,ضلع,False,True,False,"combined, perfect router"
+signer1-F,طاقت,True,True,False,"combined, perfect router"
+signer1-F,ظروف,True,True,False,"combined, perfect router"
+signer1-F,ظلم,True,True,True,"combined, perfect router"
+signer1-F,عمران,True,True,True,"combined, perfect router"
+signer1-F,عسکری بنک,True,True,True,"combined, perfect router"
+signer1-F,غائب,True,True,True,"combined, perfect router"
+signer1-F,غیر حاضر,True,True,False,"combined, perfect router"
+signer1-F,فیصل بنک,True,True,True,"combined, perfect router"
+signer1-F,مال روڈ,True,True,True,"combined, perfect router"
+signer1-F,مالمو,True,True,True,"combined, perfect router"
+signer1-F,ماڈل ٹاؤن,True,True,True,"combined, perfect router"
+signer1-F,میزان بنک,True,True,True,"combined, perfect router"
+signer1-F,میو,False,False,True,"combined, perfect router"
+signer1-F,ولید,True,True,False,"combined, perfect router"
+signer1-F,ٹھوکر نیاز بیگ,True,True,True,"combined, perfect router"
+signer1-F,چلڈرن,True,True,True,"combined, perfect router"
+signer1-F,ڈوسے,True,True,False,"combined, perfect router"
+signer1-F,ژالہ باری,True,True,True,"combined, perfect router"
+signer1-F,کومل,True,True,True,"combined, perfect router"
+signer1-F,کیکس اینڈ بیکس,True,True,True,"combined, perfect router"
+signer1-F,گنگا رام,True,True,True,"combined, perfect router"
+signer1-F,گورمے,True,True,True,"combined, perfect router"
+signer1-F,گھرکی,True,True,True,"combined, perfect router"
+signer1-F,یونائیٹڈ بنک,False,True,True,"combined, perfect router"
+signer2-F,آئی یونٹ,True,True,True,"combined, perfect router"
+signer2-F,آرٹیکل,True,True,True,"combined, perfect router"
+signer2-F,آڑو,True,True,True,"combined, perfect router"
+signer2-F,الائیڈ بنک,True,True,True,"combined, perfect router"
+signer2-F,الحبیب بنک,False,True,True,"combined, perfect router"
+signer2-F,الفلاح بنک,True,True,True,"combined, perfect router"
+signer2-F,اکرم,False,False,True,"combined, perfect router"
+signer2-F,تخلیق,True,True,False,"combined, perfect router"
+signer2-F,ثمر,True,True,True,"combined, perfect router"
+signer2-F,جناح,True,True,True,"combined, perfect router"
+signer2-F,جوہر ٹاؤن,True,True,True,"combined, perfect router"
+signer2-F,جیل روڈ,False,True,True,"combined, perfect router"
+signer2-F,جے ایس بنک,True,True,True,"combined, perfect router"
+signer2-F,حبیب بنک,True,True,True,"combined, perfect router"
+signer2-F,دھرم پورہ,True,True,True,"combined, perfect router"
+signer2-F,ذرات,False,False,False,"combined, perfect router"
+signer2-F,رائیونڈ,True,True,True,"combined, perfect router"
+signer2-F,راحت,True,True,False,"combined, perfect router"
+signer2-F,سروسز,False,True,False,"combined, perfect router"
+signer2-F,سونیری بنک,False,True,True,"combined, perfect router"
+signer2-F,سٹیشن,True,True,True,"combined, perfect router"
+signer2-F,سٹینڈرڈ چارٹرڈ,True,True,True,"combined, perfect router"
+signer2-F,سٹیٹ بنک,True,True,True,"combined, perfect router"
+signer2-F,شاہدرہ,True,True,True,"combined, perfect router"
+signer2-F,ضلع,True,True,False,"combined, perfect router"
+signer2-F,طاقت,True,True,False,"combined, perfect router"
+signer2-F,ظروف,True,True,False,"combined, perfect router"
+signer2-F,ظلم,True,True,True,"combined, perfect router"
+signer2-F,عسکری بنک,True,True,True,"combined, perfect router"
+signer2-F,عمران,False,True,True,"combined, perfect router"
+signer2-F,غائب,True,True,True,"combined, perfect router"
+signer2-F,غیر حاضر,True,True,False,"combined, perfect router"
+signer2-F,فیصل بنک,True,True,True,"combined, perfect router"
+signer2-F,مال روڈ,False,True,True,"combined, perfect router"
+signer2-F,مالمو,True,True,True,"combined, perfect router"
+signer2-F,ماڈل ٹاؤن,True,True,True,"combined, perfect router"
+signer2-F,میزان بنک,False,True,True,"combined, perfect router"
+signer2-F,میو,True,True,True,"combined, perfect router"
+signer2-F,ولید,True,True,False,"combined, perfect router"
+signer2-F,ٹھوکر نیاز بیگ,True,True,True,"combined, perfect router"
+signer2-F,چلڈرن,False,False,True,"combined, perfect router"
+signer2-F,ڈوسے,True,True,False,"combined, perfect router"
+signer2-F,ژالہ باری,True,True,True,"combined, perfect router"
+signer2-F,کومل,True,True,True,"combined, perfect router"
+signer2-F,کیکس اینڈ بیکس,True,True,True,"combined, perfect router"
+signer2-F,گنگا رام,True,True,True,"combined, perfect router"
+signer2-F,گورمے,True,True,True,"combined, perfect router"
+signer2-F,گھرکی,True,True,True,"combined, perfect router"
+signer2-F,یونائیڈ بنک,False,True,True,"combined, perfect router"
+signer3-F,آئی یونٹ,True,True,True,"combined, perfect router"
+signer3-F,آرٹیکل,True,True,True,"combined, perfect router"
+signer3-F,الائیڈ بنک,True,True,True,"combined, perfect router"
+signer3-F,الحبیب بنک,True,True,True,"combined, perfect router"
+signer3-F,الفلاح بنک,True,True,True,"combined, perfect router"
+signer3-F,اکرم,False,False,True,"combined, perfect router"
+signer3-F,تخلیق,True,True,False,"combined, perfect router"
+signer3-F,ثمر,True,True,True,"combined, perfect router"
+signer3-F,جناح,True,True,True,"combined, perfect router"
+signer3-F,جیل روڈ,True,True,True,"combined, perfect router"
+signer3-F,جے ایس بنک,True,True,True,"combined, perfect router"
+signer3-F,حبیب بنک,True,True,True,"combined, perfect router"
+signer3-F,دھرم پورہ,True,True,True,"combined, perfect router"
+signer3-F,ذرات,True,True,False,"combined, perfect router"
+signer3-F,رائیونڈ,True,True,True,"combined, perfect router"
+signer3-F,راحت,False,True,False,"combined, perfect router"
+signer3-F,سروسز,True,True,False,"combined, perfect router"
+signer3-F,سونیری بنک,True,True,True,"combined, perfect router"
+signer3-F,سٹیشن,True,True,True,"combined, perfect router"
+signer3-F,سٹینڈرڈ چارٹرڈ,True,True,True,"combined, perfect router"
+signer3-F,سٹیٹ بنک,True,True,True,"combined, perfect router"
+signer3-F,ضلع,True,True,False,"combined, perfect router"
+signer3-F,طاقت,False,True,False,"combined, perfect router"
+signer3-F,ظروف,True,True,False,"combined, perfect router"
+signer3-F,ظلم,True,True,True,"combined, perfect router"
+signer3-F,عمران,True,True,True,"combined, perfect router"
+signer3-F,غائب,True,True,True,"combined, perfect router"
+signer3-F,غیر حاضر,True,True,False,"combined, perfect router"
+signer3-F,فیصل بنک,True,True,True,"combined, perfect router"
+signer3-F,مال روڈ,False,True,True,"combined, perfect router"
+signer3-F,مالمو,False,True,True,"combined, perfect router"
+signer3-F,ماڈل ٹاؤن,True,True,True,"combined, perfect router"
+signer3-F,میزان بنک,True,True,True,"combined, perfect router"
+signer3-F,میو,False,True,True,"combined, perfect router"
+signer3-F,ولید,True,True,False,"combined, perfect router"
+signer3-F,ٹھوکر نیاز بیگ,True,True,True,"combined, perfect router"
+signer3-F,چلڈرن,False,True,True,"combined, perfect router"
+signer3-F,ڈوسے,True,True,False,"combined, perfect router"
+signer3-F,ژالہ باری,True,True,True,"combined, perfect router"
+signer3-F,کومل,True,True,True,"combined, perfect router"
+signer3-F,کیکس اینڈ بیکس,True,True,True,"combined, perfect router"
+signer3-F,گنگا رام,True,True,True,"combined, perfect router"
+signer3-F,گورمے,True,True,True,"combined, perfect router"
+signer3-F,گھرکی,True,True,True,"combined, perfect router"
+signer3-F,یونائیڈ بنک,False,True,True,"combined, perfect router"
+signer4-L,آئی یونٹ,True,True,True,"combined, perfect router"
+signer4-L,آرٹیکل,True,True,True,"combined, perfect router"
+signer4-L,آڑو,True,True,True,"combined, perfect router"
+signer4-L,الائیٹک بنک,True,True,True,"combined, perfect router"
+signer4-L,الحبیب بنک,False,True,True,"combined, perfect router"
+signer4-L,الفلاح بنک,False,True,True,"combined, perfect router"
+signer4-L,اکرم,False,False,True,"combined, perfect router"
+signer4-L,تخلیق,True,True,False,"combined, perfect router"
+signer4-L,ثمر,False,False,True,"combined, perfect router"
+signer4-L,جناح,False,False,True,"combined, perfect router"
+signer4-L,جوہر ٹاؤن,True,True,True,"combined, perfect router"
+signer4-L,جیل روڈ,True,True,True,"combined, perfect router"
+signer4-L,جے ایس بنک,True,True,True,"combined, perfect router"
+signer4-L,حبیب بنک,True,True,True,"combined, perfect router"
+signer4-L,دھرم پورہ,True,True,True,"combined, perfect router"
+signer4-L,ذرات,False,False,False,"combined, perfect router"
+signer4-L,رائیونڈ,False,False,True,"combined, perfect router"
+signer4-L,راحت,False,True,False,"combined, perfect router"
+signer4-L,سروسز,False,True,False,"combined, perfect router"
+signer4-L,سونیری بنک,False,False,True,"combined, perfect router"
+signer4-L,سٹیشن,True,True,True,"combined, perfect router"
+signer4-L,سٹینڈرڈ چارٹرڈ,True,True,True,"combined, perfect router"
+signer4-L,سٹیٹ بنک,True,True,True,"combined, perfect router"
+signer4-L,شاہدرہ,True,True,True,"combined, perfect router"
+signer4-L,ضلع,True,True,False,"combined, perfect router"
+signer4-L,طاقت,True,True,False,"combined, perfect router"
+signer4-L,ظروف,True,True,False,"combined, perfect router"
+signer4-L,ظلم,True,True,True,"combined, perfect router"
+signer4-L,عمران,False,True,True,"combined, perfect router"
+signer4-L,عسکری بنک,True,True,True,"combined, perfect router"
+signer4-L,غائب,False,True,True,"combined, perfect router"
+signer4-L,غیر حاضر,True,True,False,"combined, perfect router"
+signer4-L,فیصل بنک,True,True,True,"combined, perfect router"
+signer4-L,مال روڈ,True,True,True,"combined, perfect router"
+signer4-L,مالمو,False,False,True,"combined, perfect router"
+signer4-L,ماڈل ٹاؤن,True,True,True,"combined, perfect router"
+signer4-L,میزان بنک,False,True,True,"combined, perfect router"
+signer4-L,میو,False,True,True,"combined, perfect router"
+signer4-L,ولید,False,True,False,"combined, perfect router"
+signer4-L,ٹھوکر نیاز بیگ,True,True,True,"combined, perfect router"
+signer4-L,چلڈرن,True,True,True,"combined, perfect router"
+signer4-L,ڈوسے,True,True,False,"combined, perfect router"
+signer4-L,ژالہ باری,True,True,True,"combined, perfect router"
+signer4-L,کومل,True,True,True,"combined, perfect router"
+signer4-L,کیکس اینڈ بیکس,True,True,True,"combined, perfect router"
+signer4-L,گنگا رام,False,False,True,"combined, perfect router"
+signer4-L,گورمے,True,True,True,"combined, perfect router"
+signer4-L,گھرکی,True,True,True,"combined, perfect router"
+signer4-L,یونائیڈ بنک,False,False,True,"combined, perfect router"
+signer5-R,آرٹیکل,True,True,True,"combined, perfect router"
+signer5-R,آڑو,True,True,True,"combined, perfect router"
+signer5-R,الفلاح بنک,False,False,True,"combined, perfect router"
+signer5-R,تخلیق,True,True,False,"combined, perfect router"
+signer5-R,ثمر,True,True,True,"combined, perfect router"
+signer5-R,جے ایس بنک,True,True,True,"combined, perfect router"
+signer5-R,دھرم پورہ,True,True,True,"combined, perfect router"
+signer5-R,ذرات,True,True,False,"combined, perfect router"
+signer5-R,سمر,True,True,True,"combined, perfect router"
+signer5-R,سونیری بنک,False,True,True,"combined, perfect router"
+signer5-R,سٹیٹ بنک,True,True,True,"combined, perfect router"
+signer5-R,شاہدرہ,True,True,True,"combined, perfect router"
+signer5-R,ضلع,True,True,False,"combined, perfect router"
+signer5-R,طاقت,True,True,False,"combined, perfect router"
+signer5-R,ظروف,True,True,False,"combined, perfect router"
+signer5-R,ظلم,True,True,True,"combined, perfect router"
+signer5-R,عسکری بنک,True,True,True,"combined, perfect router"
+signer5-R,عسکری بنک,True,True,True,"combined, perfect router"
+signer5-R,غائب,True,True,True,"combined, perfect router"
+signer5-R,غیر حاضر,True,True,False,"combined, perfect router"
+signer5-R,مالمو,True,True,True,"combined, perfect router"
+signer5-R,ڈوسے,True,True,False,"combined, perfect router"
+signer5-R,ژالہ باری,True,True,True,"combined, perfect router"
+signer5-R,کیکس اینڈ بیکس,True,True,True,"combined, perfect router"
+signer5-R,گورمے,True,True,True,"combined, perfect router"
+signer5-R,یونائینٹد بنک,False,True,True,"combined, perfect router"
+signer1-F,آئی یونٹ,False,False,True,"combined, learned router (hard)"
+signer1-F,آرٹیکل,False,False,True,"combined, learned router (hard)"
+signer1-F,آڑو,False,False,True,"combined, learned router (hard)"
+signer1-F,الائیڈ بنک,True,True,True,"combined, learned router (hard)"
+signer1-F,الحبیب بنک,True,True,True,"combined, learned router (hard)"
+signer1-F,الفلاح بنک,True,True,True,"combined, learned router (hard)"
+signer1-F,اکرم,False,False,True,"combined, learned router (hard)"
+signer1-F,تخلیق,True,True,False,"combined, learned router (hard)"
+signer1-F,ثمر,False,False,True,"combined, learned router (hard)"
+signer1-F,جناح,False,True,True,"combined, learned router (hard)"
+signer1-F,جوہر ٹاؤن,True,True,True,"combined, learned router (hard)"
+signer1-F,جیل روڈ,False,True,True,"combined, learned router (hard)"
+signer1-F,جے ایس بنک,True,True,True,"combined, learned router (hard)"
+signer1-F,حبیب بنک,True,True,True,"combined, learned router (hard)"
+signer1-F,دھرم پورہ,True,True,True,"combined, learned router (hard)"
+signer1-F,ذرات,False,True,False,"combined, learned router (hard)"
+signer1-F,رائیونڈ,False,True,True,"combined, learned router (hard)"
+signer1-F,راحت,False,True,False,"combined, learned router (hard)"
+signer1-F,سروسز,True,True,False,"combined, learned router (hard)"
+signer1-F,سونیری بنک,False,False,True,"combined, learned router (hard)"
+signer1-F,سٹیشن,False,False,True,"combined, learned router (hard)"
+signer1-F,سٹینڈرڈ چارٹرڈ بنک,False,False,True,"combined, learned router (hard)"
+signer1-F,سٹیٹ بنک,True,True,True,"combined, learned router (hard)"
+signer1-F,شاہدرہ,True,True,True,"combined, learned router (hard)"
+signer1-F,ضلع,False,True,False,"combined, learned router (hard)"
+signer1-F,طاقت,True,True,False,"combined, learned router (hard)"
+signer1-F,ظروف,True,True,False,"combined, learned router (hard)"
+signer1-F,ظلم,False,False,True,"combined, learned router (hard)"
+signer1-F,عمران,True,True,True,"combined, learned router (hard)"
+signer1-F,عسکری بنک,True,True,True,"combined, learned router (hard)"
+signer1-F,غائب,False,True,True,"combined, learned router (hard)"
+signer1-F,غیر حاضر,True,True,False,"combined, learned router (hard)"
+signer1-F,فیصل بنک,True,True,True,"combined, learned router (hard)"
+signer1-F,مال روڈ,True,True,True,"combined, learned router (hard)"
+signer1-F,مالمو,False,False,True,"combined, learned router (hard)"
+signer1-F,ماڈل ٹاؤن,True,True,True,"combined, learned router (hard)"
+signer1-F,میزان بنک,False,False,True,"combined, learned router (hard)"
+signer1-F,میو,False,False,True,"combined, learned router (hard)"
+signer1-F,ولید,True,True,False,"combined, learned router (hard)"
+signer1-F,ٹھوکر نیاز بیگ,True,True,True,"combined, learned router (hard)"
+signer1-F,چلڈرن,False,True,True,"combined, learned router (hard)"
+signer1-F,ڈوسے,True,True,False,"combined, learned router (hard)"
+signer1-F,ژالہ باری,True,True,True,"combined, learned router (hard)"
+signer1-F,کومل,True,True,True,"combined, learned router (hard)"
+signer1-F,کیکس اینڈ بیکس,True,True,True,"combined, learned router (hard)"
+signer1-F,گنگا رام,False,False,True,"combined, learned router (hard)"
+signer1-F,گورمے,True,True,True,"combined, learned router (hard)"
+signer1-F,گھرکی,True,True,True,"combined, learned router (hard)"
+signer1-F,یونائیٹڈ بنک,False,True,True,"combined, learned router (hard)"
+signer2-F,آئی یونٹ,False,False,True,"combined, learned router (hard)"
+signer2-F,آرٹیکل,True,True,True,"combined, learned router (hard)"
+signer2-F,آڑو,False,False,True,"combined, learned router (hard)"
+signer2-F,الائیڈ بنک,True,True,True,"combined, learned router (hard)"
+signer2-F,الحبیب بنک,False,True,True,"combined, learned router (hard)"
+signer2-F,الفلاح بنک,True,True,True,"combined, learned router (hard)"
+signer2-F,اکرم,False,True,True,"combined, learned router (hard)"
+signer2-F,تخلیق,True,True,False,"combined, learned router (hard)"
+signer2-F,ثمر,False,False,True,"combined, learned router (hard)"
+signer2-F,جناح,True,True,True,"combined, learned router (hard)"
+signer2-F,جوہر ٹاؤن,True,True,True,"combined, learned router (hard)"
+signer2-F,جیل روڈ,False,True,True,"combined, learned router (hard)"
+signer2-F,جے ایس بنک,True,True,True,"combined, learned router (hard)"
+signer2-F,حبیب بنک,False,True,True,"combined, learned router (hard)"
+signer2-F,دھرم پورہ,True,True,True,"combined, learned router (hard)"
+signer2-F,ذرات,False,False,False,"combined, learned router (hard)"
+signer2-F,رائیونڈ,False,True,True,"combined, learned router (hard)"
+signer2-F,راحت,False,True,False,"combined, learned router (hard)"
+signer2-F,سروسز,False,True,False,"combined, learned router (hard)"
+signer2-F,سونیری بنک,False,False,True,"combined, learned router (hard)"
+signer2-F,سٹیشن,True,True,True,"combined, learned router (hard)"
+signer2-F,سٹینڈرڈ چارٹرڈ,True,True,True,"combined, learned router (hard)"
+signer2-F,سٹیٹ بنک,False,False,True,"combined, learned router (hard)"
+signer2-F,شاہدرہ,True,True,True,"combined, learned router (hard)"
+signer2-F,ضلع,True,True,False,"combined, learned router (hard)"
+signer2-F,طاقت,True,True,False,"combined, learned router (hard)"
+signer2-F,ظروف,True,True,False,"combined, learned router (hard)"
+signer2-F,ظلم,True,True,True,"combined, learned router (hard)"
+signer2-F,عسکری بنک,True,True,True,"combined, learned router (hard)"
+signer2-F,عمران,True,True,True,"combined, learned router (hard)"
+signer2-F,غائب,True,True,True,"combined, learned router (hard)"
+signer2-F,غیر حاضر,True,True,False,"combined, learned router (hard)"
+signer2-F,فیصل بنک,True,True,True,"combined, learned router (hard)"
+signer2-F,مال روڈ,False,True,True,"combined, learned router (hard)"
+signer2-F,مالمو,False,True,True,"combined, learned router (hard)"
+signer2-F,ماڈل ٹاؤن,True,True,True,"combined, learned router (hard)"
+signer2-F,میزان بنک,False,False,True,"combined, learned router (hard)"
+signer2-F,میو,False,False,True,"combined, learned router (hard)"
+signer2-F,ولید,True,True,False,"combined, learned router (hard)"
+signer2-F,ٹھوکر نیاز بیگ,True,True,True,"combined, learned router (hard)"
+signer2-F,چلڈرن,False,False,True,"combined, learned router (hard)"
+signer2-F,ڈوسے,True,True,False,"combined, learned router (hard)"
+signer2-F,ژالہ باری,True,True,True,"combined, learned router (hard)"
+signer2-F,کومل,False,False,True,"combined, learned router (hard)"
+signer2-F,کیکس اینڈ بیکس,True,True,True,"combined, learned router (hard)"
+signer2-F,گنگا رام,True,True,True,"combined, learned router (hard)"
+signer2-F,گورمے,False,False,True,"combined, learned router (hard)"
+signer2-F,گھرکی,True,True,True,"combined, learned router (hard)"
+signer2-F,یونائیڈ بنک,False,False,True,"combined, learned router (hard)"
+signer3-F,آئی یونٹ,False,True,True,"combined, learned router (hard)"
+signer3-F,آرٹیکل,True,True,True,"combined, learned router (hard)"
+signer3-F,الائیڈ بنک,False,False,True,"combined, learned router (hard)"
+signer3-F,الحبیب بنک,True,True,True,"combined, learned router (hard)"
+signer3-F,الفلاح بنک,True,True,True,"combined, learned router (hard)"
+signer3-F,اکرم,False,False,True,"combined, learned router (hard)"
+signer3-F,تخلیق,True,True,False,"combined, learned router (hard)"
+signer3-F,ثمر,False,True,True,"combined, learned router (hard)"
+signer3-F,جناح,True,True,True,"combined, learned router (hard)"
+signer3-F,جیل روڈ,True,True,True,"combined, learned router (hard)"
+signer3-F,جے ایس بنک,False,True,True,"combined, learned router (hard)"
+signer3-F,حبیب بنک,True,True,True,"combined, learned router (hard)"
+signer3-F,دھرم پورہ,True,True,True,"combined, learned router (hard)"
+signer3-F,ذرات,True,True,False,"combined, learned router (hard)"
+signer3-F,رائیونڈ,False,False,True,"combined, learned router (hard)"
+signer3-F,راحت,False,True,False,"combined, learned router (hard)"
+signer3-F,سروسز,False,True,False,"combined, learned router (hard)"
+signer3-F,سونیری بنک,True,True,True,"combined, learned router (hard)"
+signer3-F,سٹیشن,False,True,True,"combined, learned router (hard)"
+signer3-F,سٹینڈرڈ چارٹرڈ,True,True,True,"combined, learned router (hard)"
+signer3-F,سٹیٹ بنک,True,True,True,"combined, learned router (hard)"
+signer3-F,ضلع,True,True,False,"combined, learned router (hard)"
+signer3-F,طاقت,False,False,False,"combined, learned router (hard)"
+signer3-F,ظروف,True,True,False,"combined, learned router (hard)"
+signer3-F,ظلم,True,True,True,"combined, learned router (hard)"
+signer3-F,عمران,True,True,True,"combined, learned router (hard)"
+signer3-F,غائب,False,False,True,"combined, learned router (hard)"
+signer3-F,غیر حاضر,True,True,False,"combined, learned router (hard)"
+signer3-F,فیصل بنک,True,True,True,"combined, learned router (hard)"
+signer3-F,مال روڈ,False,True,True,"combined, learned router (hard)"
+signer3-F,مالمو,False,True,True,"combined, learned router (hard)"
+signer3-F,ماڈل ٹاؤن,False,True,True,"combined, learned router (hard)"
+signer3-F,میزان بنک,False,False,True,"combined, learned router (hard)"
+signer3-F,میو,False,False,True,"combined, learned router (hard)"
+signer3-F,ولید,True,True,False,"combined, learned router (hard)"
+signer3-F,ٹھوکر نیاز بیگ,True,True,True,"combined, learned router (hard)"
+signer3-F,چلڈرن,False,False,True,"combined, learned router (hard)"
+signer3-F,ڈوسے,False,False,False,"combined, learned router (hard)"
+signer3-F,ژالہ باری,True,True,True,"combined, learned router (hard)"
+signer3-F,کومل,True,True,True,"combined, learned router (hard)"
+signer3-F,کیکس اینڈ بیکس,True,True,True,"combined, learned router (hard)"
+signer3-F,گنگا رام,True,True,True,"combined, learned router (hard)"
+signer3-F,گورمے,True,True,True,"combined, learned router (hard)"
+signer3-F,گھرکی,True,True,True,"combined, learned router (hard)"
+signer3-F,یونائیڈ بنک,False,False,True,"combined, learned router (hard)"
+signer4-L,آئی یونٹ,False,False,True,"combined, learned router (hard)"
+signer4-L,آرٹیکل,False,False,True,"combined, learned router (hard)"
+signer4-L,آڑو,False,False,True,"combined, learned router (hard)"
+signer4-L,الائیٹک بنک,False,False,True,"combined, learned router (hard)"
+signer4-L,الحبیب بنک,False,True,True,"combined, learned router (hard)"
+signer4-L,الفلاح بنک,False,False,True,"combined, learned router (hard)"
+signer4-L,اکرم,False,False,True,"combined, learned router (hard)"
+signer4-L,تخلیق,True,True,False,"combined, learned router (hard)"
+signer4-L,ثمر,False,True,True,"combined, learned router (hard)"
+signer4-L,جناح,False,False,True,"combined, learned router (hard)"
+signer4-L,جوہر ٹاؤن,False,False,True,"combined, learned router (hard)"
+signer4-L,جیل روڈ,False,False,True,"combined, learned router (hard)"
+signer4-L,جے ایس بنک,False,False,True,"combined, learned router (hard)"
+signer4-L,حبیب بنک,False,True,True,"combined, learned router (hard)"
+signer4-L,دھرم پورہ,False,True,True,"combined, learned router (hard)"
+signer4-L,ذرات,False,False,False,"combined, learned router (hard)"
+signer4-L,رائیونڈ,False,False,True,"combined, learned router (hard)"
+signer4-L,راحت,False,True,False,"combined, learned router (hard)"
+signer4-L,سروسز,True,True,False,"combined, learned router (hard)"
+signer4-L,سونیری بنک,False,False,True,"combined, learned router (hard)"
+signer4-L,سٹیشن,True,True,True,"combined, learned router (hard)"
+signer4-L,سٹینڈرڈ چارٹرڈ,True,True,True,"combined, learned router (hard)"
+signer4-L,سٹیٹ بنک,True,True,True,"combined, learned router (hard)"
+signer4-L,شاہدرہ,True,True,True,"combined, learned router (hard)"
+signer4-L,ضلع,True,True,False,"combined, learned router (hard)"
+signer4-L,طاقت,True,True,False,"combined, learned router (hard)"
+signer4-L,ظروف,True,True,False,"combined, learned router (hard)"
+signer4-L,ظلم,False,True,True,"combined, learned router (hard)"
+signer4-L,عمران,False,True,True,"combined, learned router (hard)"
+signer4-L,عسکری بنک,False,False,True,"combined, learned router (hard)"
+signer4-L,غائب,False,False,True,"combined, learned router (hard)"
+signer4-L,غیر حاضر,True,True,False,"combined, learned router (hard)"
+signer4-L,فیصل بنک,True,True,True,"combined, learned router (hard)"
+signer4-L,مال روڈ,False,True,True,"combined, learned router (hard)"
+signer4-L,مالمو,True,True,True,"combined, learned router (hard)"
+signer4-L,ماڈل ٹاؤن,False,False,True,"combined, learned router (hard)"
+signer4-L,میزان بنک,False,False,True,"combined, learned router (hard)"
+signer4-L,میو,False,False,True,"combined, learned router (hard)"
+signer4-L,ولید,False,True,False,"combined, learned router (hard)"
+signer4-L,ٹھوکر نیاز بیگ,True,True,True,"combined, learned router (hard)"
+signer4-L,چلڈرن,False,True,True,"combined, learned router (hard)"
+signer4-L,ڈوسے,True,True,False,"combined, learned router (hard)"
+signer4-L,ژالہ باری,False,False,True,"combined, learned router (hard)"
+signer4-L,کومل,False,False,True,"combined, learned router (hard)"
+signer4-L,کیکس اینڈ بیکس,True,True,True,"combined, learned router (hard)"
+signer4-L,گنگا رام,False,False,True,"combined, learned router (hard)"
+signer4-L,گورمے,False,False,True,"combined, learned router (hard)"
+signer4-L,گھرکی,True,True,True,"combined, learned router (hard)"
+signer4-L,یونائیڈ بنک,False,False,True,"combined, learned router (hard)"
+signer5-R,آرٹیکل,False,False,True,"combined, learned router (hard)"
+signer5-R,آڑو,True,True,True,"combined, learned router (hard)"
+signer5-R,الفلاح بنک,False,False,True,"combined, learned router (hard)"
+signer5-R,تخلیق,True,True,False,"combined, learned router (hard)"
+signer5-R,ثمر,False,False,True,"combined, learned router (hard)"
+signer5-R,جے ایس بنک,False,True,True,"combined, learned router (hard)"
+signer5-R,دھرم پورہ,True,True,True,"combined, learned router (hard)"
+signer5-R,ذرات,False,True,False,"combined, learned router (hard)"
+signer5-R,سمر,False,False,True,"combined, learned router (hard)"
+signer5-R,سونیری بنک,False,False,True,"combined, learned router (hard)"
+signer5-R,سٹیٹ بنک,True,True,True,"combined, learned router (hard)"
+signer5-R,شاہدرہ,False,True,True,"combined, learned router (hard)"
+signer5-R,ضلع,True,True,False,"combined, learned router (hard)"
+signer5-R,طاقت,True,True,False,"combined, learned router (hard)"
+signer5-R,ظروف,True,True,False,"combined, learned router (hard)"
+signer5-R,ظلم,True,True,True,"combined, learned router (hard)"
+signer5-R,عسکری بنک,True,True,True,"combined, learned router (hard)"
+signer5-R,عسکری بنک,True,True,True,"combined, learned router (hard)"
+signer5-R,غائب,False,True,True,"combined, learned router (hard)"
+signer5-R,غیر حاضر,True,True,False,"combined, learned router (hard)"
+signer5-R,مالمو,False,False,True,"combined, learned router (hard)"
+signer5-R,ڈوسے,False,False,False,"combined, learned router (hard)"
+signer5-R,ژالہ باری,True,True,True,"combined, learned router (hard)"
+signer5-R,کیکس اینڈ بیکس,True,True,True,"combined, learned router (hard)"
+signer5-R,گورمے,False,False,True,"combined, learned router (hard)"
+signer5-R,یونائینٹد بنک,True,True,True,"combined, learned router (hard)"
+signer1-F,آئی یونٹ,True,True,True,"combined, learned router (soft)"
+signer1-F,آرٹیکل,True,True,True,"combined, learned router (soft)"
+signer1-F,آڑو,True,True,True,"combined, learned router (soft)"
+signer1-F,الائیڈ بنک,True,True,True,"combined, learned router (soft)"
+signer1-F,الحبیب بنک,True,True,True,"combined, learned router (soft)"
+signer1-F,الفلاح بنک,True,True,True,"combined, learned router (soft)"
+signer1-F,اکرم,False,False,True,"combined, learned router (soft)"
+signer1-F,تخلیق,True,True,False,"combined, learned router (soft)"
+signer1-F,ثمر,True,True,True,"combined, learned router (soft)"
+signer1-F,جناح,False,True,True,"combined, learned router (soft)"
+signer1-F,جوہر ٹاؤن,True,True,True,"combined, learned router (soft)"
+signer1-F,جیل روڈ,False,False,True,"combined, learned router (soft)"
+signer1-F,جے ایس بنک,True,True,True,"combined, learned router (soft)"
+signer1-F,حبیب بنک,True,True,True,"combined, learned router (soft)"
+signer1-F,دھرم پورہ,True,True,True,"combined, learned router (soft)"
+signer1-F,ذرات,True,True,False,"combined, learned router (soft)"
+signer1-F,رائیونڈ,False,False,True,"combined, learned router (soft)"
+signer1-F,راحت,False,True,False,"combined, learned router (soft)"
+signer1-F,سروسز,True,True,False,"combined, learned router (soft)"
+signer1-F,سونیری بنک,False,False,True,"combined, learned router (soft)"
+signer1-F,سٹیشن,True,True,True,"combined, learned router (soft)"
+signer1-F,سٹینڈرڈ چارٹرڈ بنک,False,False,True,"combined, learned router (soft)"
+signer1-F,سٹیٹ بنک,True,True,True,"combined, learned router (soft)"
+signer1-F,شاہدرہ,True,True,True,"combined, learned router (soft)"
+signer1-F,ضلع,False,True,False,"combined, learned router (soft)"
+signer1-F,طاقت,True,True,False,"combined, learned router (soft)"
+signer1-F,ظروف,False,True,False,"combined, learned router (soft)"
+signer1-F,ظلم,False,True,True,"combined, learned router (soft)"
+signer1-F,عمران,True,True,True,"combined, learned router (soft)"
+signer1-F,عسکری بنک,True,True,True,"combined, learned router (soft)"
+signer1-F,غائب,True,True,True,"combined, learned router (soft)"
+signer1-F,غیر حاضر,True,True,False,"combined, learned router (soft)"
+signer1-F,فیصل بنک,True,True,True,"combined, learned router (soft)"
+signer1-F,مال روڈ,False,True,True,"combined, learned router (soft)"
+signer1-F,مالمو,False,True,True,"combined, learned router (soft)"
+signer1-F,ماڈل ٹاؤن,True,True,True,"combined, learned router (soft)"
+signer1-F,میزان بنک,False,False,True,"combined, learned router (soft)"
+signer1-F,میو,False,False,True,"combined, learned router (soft)"
+signer1-F,ولید,False,True,False,"combined, learned router (soft)"
+signer1-F,ٹھوکر نیاز بیگ,True,True,True,"combined, learned router (soft)"
+signer1-F,چلڈرن,False,False,True,"combined, learned router (soft)"
+signer1-F,ڈوسے,True,True,False,"combined, learned router (soft)"
+signer1-F,ژالہ باری,False,True,True,"combined, learned router (soft)"
+signer1-F,کومل,True,True,True,"combined, learned router (soft)"
+signer1-F,کیکس اینڈ بیکس,True,True,True,"combined, learned router (soft)"
+signer1-F,گنگا رام,False,True,True,"combined, learned router (soft)"
+signer1-F,گورمے,True,True,True,"combined, learned router (soft)"
+signer1-F,گھرکی,True,True,True,"combined, learned router (soft)"
+signer1-F,یونائیٹڈ بنک,False,True,True,"combined, learned router (soft)"
+signer2-F,آئی یونٹ,True,True,True,"combined, learned router (soft)"
+signer2-F,آرٹیکل,True,True,True,"combined, learned router (soft)"
+signer2-F,آڑو,True,True,True,"combined, learned router (soft)"
+signer2-F,الائیڈ بنک,True,True,True,"combined, learned router (soft)"
+signer2-F,الحبیب بنک,False,True,True,"combined, learned router (soft)"
+signer2-F,الفلاح بنک,True,True,True,"combined, learned router (soft)"
+signer2-F,اکرم,False,False,True,"combined, learned router (soft)"
+signer2-F,تخلیق,True,True,False,"combined, learned router (soft)"
+signer2-F,ثمر,True,True,True,"combined, learned router (soft)"
+signer2-F,جناح,True,True,True,"combined, learned router (soft)"
+signer2-F,جوہر ٹاؤن,True,True,True,"combined, learned router (soft)"
+signer2-F,جیل روڈ,False,True,True,"combined, learned router (soft)"
+signer2-F,جے ایس بنک,True,True,True,"combined, learned router (soft)"
+signer2-F,حبیب بنک,True,True,True,"combined, learned router (soft)"
+signer2-F,دھرم پورہ,True,True,True,"combined, learned router (soft)"
+signer2-F,ذرات,False,False,False,"combined, learned router (soft)"
+signer2-F,رائیونڈ,False,True,True,"combined, learned router (soft)"
+signer2-F,راحت,True,True,False,"combined, learned router (soft)"
+signer2-F,سروسز,False,True,False,"combined, learned router (soft)"
+signer2-F,سونیری بنک,False,True,True,"combined, learned router (soft)"
+signer2-F,سٹیشن,True,True,True,"combined, learned router (soft)"
+signer2-F,سٹینڈرڈ چارٹرڈ,True,True,True,"combined, learned router (soft)"
+signer2-F,سٹیٹ بنک,True,True,True,"combined, learned router (soft)"
+signer2-F,شاہدرہ,True,True,True,"combined, learned router (soft)"
+signer2-F,ضلع,True,True,False,"combined, learned router (soft)"
+signer2-F,طاقت,True,True,False,"combined, learned router (soft)"
+signer2-F,ظروف,False,True,False,"combined, learned router (soft)"
+signer2-F,ظلم,True,True,True,"combined, learned router (soft)"
+signer2-F,عسکری بنک,False,True,True,"combined, learned router (soft)"
+signer2-F,عمران,True,True,True,"combined, learned router (soft)"
+signer2-F,غائب,True,True,True,"combined, learned router (soft)"
+signer2-F,غیر حاضر,True,True,False,"combined, learned router (soft)"
+signer2-F,فیصل بنک,True,True,True,"combined, learned router (soft)"
+signer2-F,مال روڈ,False,True,True,"combined, learned router (soft)"
+signer2-F,مالمو,False,True,True,"combined, learned router (soft)"
+signer2-F,ماڈل ٹاؤن,True,True,True,"combined, learned router (soft)"
+signer2-F,میزان بنک,False,False,True,"combined, learned router (soft)"
+signer2-F,میو,False,True,True,"combined, learned router (soft)"
+signer2-F,ولید,True,True,False,"combined, learned router (soft)"
+signer2-F,ٹھوکر نیاز بیگ,True,True,True,"combined, learned router (soft)"
+signer2-F,چلڈرن,False,False,True,"combined, learned router (soft)"
+signer2-F,ڈوسے,True,True,False,"combined, learned router (soft)"
+signer2-F,ژالہ باری,True,True,True,"combined, learned router (soft)"
+signer2-F,کومل,True,True,True,"combined, learned router (soft)"
+signer2-F,کیکس اینڈ بیکس,False,True,True,"combined, learned router (soft)"
+signer2-F,گنگا رام,True,True,True,"combined, learned router (soft)"
+signer2-F,گورمے,True,True,True,"combined, learned router (soft)"
+signer2-F,گھرکی,True,True,True,"combined, learned router (soft)"
+signer2-F,یونائیڈ بنک,False,True,True,"combined, learned router (soft)"
+signer3-F,آئی یونٹ,True,True,True,"combined, learned router (soft)"
+signer3-F,آرٹیکل,True,True,True,"combined, learned router (soft)"
+signer3-F,الائیڈ بنک,True,True,True,"combined, learned router (soft)"
+signer3-F,الحبیب بنک,True,True,True,"combined, learned router (soft)"
+signer3-F,الفلاح بنک,True,True,True,"combined, learned router (soft)"
+signer3-F,اکرم,False,True,True,"combined, learned router (soft)"
+signer3-F,تخلیق,True,True,False,"combined, learned router (soft)"
+signer3-F,ثمر,False,True,True,"combined, learned router (soft)"
+signer3-F,جناح,True,True,True,"combined, learned router (soft)"
+signer3-F,جیل روڈ,True,True,True,"combined, learned router (soft)"
+signer3-F,جے ایس بنک,True,True,True,"combined, learned router (soft)"
+signer3-F,حبیب بنک,True,True,True,"combined, learned router (soft)"
+signer3-F,دھرم پورہ,True,True,True,"combined, learned router (soft)"
+signer3-F,ذرات,True,True,False,"combined, learned router (soft)"
+signer3-F,رائیونڈ,False,True,True,"combined, learned router (soft)"
+signer3-F,راحت,False,False,False,"combined, learned router (soft)"
+signer3-F,سروسز,False,True,False,"combined, learned router (soft)"
+signer3-F,سونیری بنک,False,True,True,"combined, learned router (soft)"
+signer3-F,سٹیشن,True,True,True,"combined, learned router (soft)"
+signer3-F,سٹینڈرڈ چارٹرڈ,True,True,True,"combined, learned router (soft)"
+signer3-F,سٹیٹ بنک,True,True,True,"combined, learned router (soft)"
+signer3-F,ضلع,True,True,False,"combined, learned router (soft)"
+signer3-F,طاقت,False,False,False,"combined, learned router (soft)"
+signer3-F,ظروف,True,True,False,"combined, learned router (soft)"
+signer3-F,ظلم,True,True,True,"combined, learned router (soft)"
+signer3-F,عمران,True,True,True,"combined, learned router (soft)"
+signer3-F,غائب,True,True,True,"combined, learned router (soft)"
+signer3-F,غیر حاضر,True,True,False,"combined, learned router (soft)"
+signer3-F,فیصل بنک,True,True,True,"combined, learned router (soft)"
+signer3-F,مال روڈ,False,True,True,"combined, learned router (soft)"
+signer3-F,مالمو,False,True,True,"combined, learned router (soft)"
+signer3-F,ماڈل ٹاؤن,True,True,True,"combined, learned router (soft)"
+signer3-F,میزان بنک,False,True,True,"combined, learned router (soft)"
+signer3-F,میو,False,False,True,"combined, learned router (soft)"
+signer3-F,ولید,True,True,False,"combined, learned router (soft)"
+signer3-F,ٹھوکر نیاز بیگ,True,True,True,"combined, learned router (soft)"
+signer3-F,چلڈرن,False,False,True,"combined, learned router (soft)"
+signer3-F,ڈوسے,False,True,False,"combined, learned router (soft)"
+signer3-F,ژالہ باری,True,True,True,"combined, learned router (soft)"
+signer3-F,کومل,True,True,True,"combined, learned router (soft)"
+signer3-F,کیکس اینڈ بیکس,True,True,True,"combined, learned router (soft)"
+signer3-F,گنگا رام,True,True,True,"combined, learned router (soft)"
+signer3-F,گورمے,True,True,True,"combined, learned router (soft)"
+signer3-F,گھرکی,False,True,True,"combined, learned router (soft)"
+signer3-F,یونائیڈ بنک,False,True,True,"combined, learned router (soft)"
+signer4-L,آئی یونٹ,False,True,True,"combined, learned router (soft)"
+signer4-L,آرٹیکل,True,True,True,"combined, learned router (soft)"
+signer4-L,آڑو,True,True,True,"combined, learned router (soft)"
+signer4-L,الائیٹک بنک,False,True,True,"combined, learned router (soft)"
+signer4-L,الحبیب بنک,False,True,True,"combined, learned router (soft)"
+signer4-L,الفلاح بنک,False,False,True,"combined, learned router (soft)"
+signer4-L,اکرم,False,False,True,"combined, learned router (soft)"
+signer4-L,تخلیق,True,True,False,"combined, learned router (soft)"
+signer4-L,ثمر,False,True,True,"combined, learned router (soft)"
+signer4-L,جناح,False,False,True,"combined, learned router (soft)"
+signer4-L,جوہر ٹاؤن,False,False,True,"combined, learned router (soft)"
+signer4-L,جیل روڈ,False,False,True,"combined, learned router (soft)"
+signer4-L,جے ایس بنک,False,True,True,"combined, learned router (soft)"
+signer4-L,حبیب بنک,False,True,True,"combined, learned router (soft)"
+signer4-L,دھرم پورہ,True,True,True,"combined, learned router (soft)"
+signer4-L,ذرات,False,False,False,"combined, learned router (soft)"
+signer4-L,رائیونڈ,False,False,True,"combined, learned router (soft)"
+signer4-L,راحت,False,True,False,"combined, learned router (soft)"
+signer4-L,سروسز,False,False,False,"combined, learned router (soft)"
+signer4-L,سونیری بنک,False,False,True,"combined, learned router (soft)"
+signer4-L,سٹیشن,True,True,True,"combined, learned router (soft)"
+signer4-L,سٹینڈرڈ چارٹرڈ,True,True,True,"combined, learned router (soft)"
+signer4-L,سٹیٹ بنک,True,True,True,"combined, learned router (soft)"
+signer4-L,شاہدرہ,True,True,True,"combined, learned router (soft)"
+signer4-L,ضلع,True,True,False,"combined, learned router (soft)"
+signer4-L,طاقت,True,True,False,"combined, learned router (soft)"
+signer4-L,ظروف,True,True,False,"combined, learned router (soft)"
+signer4-L,ظلم,False,True,True,"combined, learned router (soft)"
+signer4-L,عمران,False,True,True,"combined, learned router (soft)"
+signer4-L,عسکری بنک,False,True,True,"combined, learned router (soft)"
+signer4-L,غائب,False,False,True,"combined, learned router (soft)"
+signer4-L,غیر حاضر,True,True,False,"combined, learned router (soft)"
+signer4-L,فیصل بنک,True,True,True,"combined, learned router (soft)"
+signer4-L,مال روڈ,False,True,True,"combined, learned router (soft)"
+signer4-L,مالمو,False,False,True,"combined, learned router (soft)"
+signer4-L,ماڈل ٹاؤن,True,True,True,"combined, learned router (soft)"
+signer4-L,میزان بنک,False,False,True,"combined, learned router (soft)"
+signer4-L,میو,False,False,True,"combined, learned router (soft)"
+signer4-L,ولید,False,True,False,"combined, learned router (soft)"
+signer4-L,ٹھوکر نیاز بیگ,True,True,True,"combined, learned router (soft)"
+signer4-L,چلڈرن,False,True,True,"combined, learned router (soft)"
+signer4-L,ڈوسے,True,True,False,"combined, learned router (soft)"
+signer4-L,ژالہ باری,False,False,True,"combined, learned router (soft)"
+signer4-L,کومل,False,False,True,"combined, learned router (soft)"
+signer4-L,کیکس اینڈ بیکس,True,True,True,"combined, learned router (soft)"
+signer4-L,گنگا رام,False,False,True,"combined, learned router (soft)"
+signer4-L,گورمے,True,True,True,"combined, learned router (soft)"
+signer4-L,گھرکی,True,True,True,"combined, learned router (soft)"
+signer4-L,یونائیڈ بنک,False,False,True,"combined, learned router (soft)"
+signer5-R,آرٹیکل,False,True,True,"combined, learned router (soft)"
+signer5-R,آڑو,True,True,True,"combined, learned router (soft)"
+signer5-R,الفلاح بنک,False,False,True,"combined, learned router (soft)"
+signer5-R,تخلیق,True,True,False,"combined, learned router (soft)"
+signer5-R,ثمر,True,True,True,"combined, learned router (soft)"
+signer5-R,جے ایس بنک,True,True,True,"combined, learned router (soft)"
+signer5-R,دھرم پورہ,True,True,True,"combined, learned router (soft)"
+signer5-R,ذرات,False,True,False,"combined, learned router (soft)"
+signer5-R,سمر,False,True,True,"combined, learned router (soft)"
+signer5-R,سونیری بنک,False,False,True,"combined, learned router (soft)"
+signer5-R,سٹیٹ بنک,True,True,True,"combined, learned router (soft)"
+signer5-R,شاہدرہ,True,True,True,"combined, learned router (soft)"
+signer5-R,ضلع,True,True,False,"combined, learned router (soft)"
+signer5-R,طاقت,True,True,False,"combined, learned router (soft)"
+signer5-R,ظروف,False,False,False,"combined, learned router (soft)"
+signer5-R,ظلم,True,True,True,"combined, learned router (soft)"
+signer5-R,عسکری بنک,True,True,True,"combined, learned router (soft)"
+signer5-R,عسکری بنک,False,True,True,"combined, learned router (soft)"
+signer5-R,غائب,True,True,True,"combined, learned router (soft)"
+signer5-R,غیر حاضر,True,True,False,"combined, learned router (soft)"
+signer5-R,مالمو,True,True,True,"combined, learned router (soft)"
+signer5-R,ڈوسے,True,True,False,"combined, learned router (soft)"
+signer5-R,ژالہ باری,False,True,True,"combined, learned router (soft)"
+signer5-R,کیکس اینڈ بیکس,True,True,True,"combined, learned router (soft)"
+signer5-R,گورمے,False,True,True,"combined, learned router (soft)"
+signer5-R,یونائینٹد بنک,False,True,True,"combined, learned router (soft)"
+signer1-F,آئی یونٹ,True,True,True,one ROCKET for all 40 letters
+signer1-F,آرٹیکل,True,True,True,one ROCKET for all 40 letters
+signer1-F,آڑو,True,True,True,one ROCKET for all 40 letters
+signer1-F,الائیڈ بنک,True,True,True,one ROCKET for all 40 letters
+signer1-F,الحبیب بنک,True,True,True,one ROCKET for all 40 letters
+signer1-F,الفلاح بنک,True,True,True,one ROCKET for all 40 letters
+signer1-F,اکرم,False,False,True,one ROCKET for all 40 letters
+signer1-F,تخلیق,True,True,False,one ROCKET for all 40 letters
+signer1-F,ثمر,True,True,True,one ROCKET for all 40 letters
+signer1-F,جناح,False,True,True,one ROCKET for all 40 letters
+signer1-F,جوہر ٹاؤن,True,True,True,one ROCKET for all 40 letters
+signer1-F,جیل روڈ,False,True,True,one ROCKET for all 40 letters
+signer1-F,جے ایس بنک,True,True,True,one ROCKET for all 40 letters
+signer1-F,حبیب بنک,True,True,True,one ROCKET for all 40 letters
+signer1-F,دھرم پورہ,True,True,True,one ROCKET for all 40 letters
+signer1-F,ذرات,True,True,False,one ROCKET for all 40 letters
+signer1-F,رائیونڈ,False,True,True,one ROCKET for all 40 letters
+signer1-F,راحت,False,False,False,one ROCKET for all 40 letters
+signer1-F,سروسز,True,True,False,one ROCKET for all 40 letters
+signer1-F,سونیری بنک,False,False,True,one ROCKET for all 40 letters
+signer1-F,سٹیشن,True,True,True,one ROCKET for all 40 letters
+signer1-F,سٹینڈرڈ چارٹرڈ بنک,False,False,True,one ROCKET for all 40 letters
+signer1-F,سٹیٹ بنک,True,True,True,one ROCKET for all 40 letters
+signer1-F,شاہدرہ,True,True,True,one ROCKET for all 40 letters
+signer1-F,ضلع,True,True,False,one ROCKET for all 40 letters
+signer1-F,طاقت,True,True,False,one ROCKET for all 40 letters
+signer1-F,ظروف,False,True,False,one ROCKET for all 40 letters
+signer1-F,ظلم,False,True,True,one ROCKET for all 40 letters
+signer1-F,عمران,True,True,True,one ROCKET for all 40 letters
+signer1-F,عسکری بنک,True,True,True,one ROCKET for all 40 letters
+signer1-F,غائب,True,True,True,one ROCKET for all 40 letters
+signer1-F,غیر حاضر,True,True,False,one ROCKET for all 40 letters
+signer1-F,فیصل بنک,True,True,True,one ROCKET for all 40 letters
+signer1-F,مال روڈ,False,True,True,one ROCKET for all 40 letters
+signer1-F,مالمو,False,False,True,one ROCKET for all 40 letters
+signer1-F,ماڈل ٹاؤن,True,True,True,one ROCKET for all 40 letters
+signer1-F,میزان بنک,False,False,True,one ROCKET for all 40 letters
+signer1-F,میو,False,False,True,one ROCKET for all 40 letters
+signer1-F,ولید,False,False,False,one ROCKET for all 40 letters
+signer1-F,ٹھوکر نیاز بیگ,True,True,True,one ROCKET for all 40 letters
+signer1-F,چلڈرن,False,True,True,one ROCKET for all 40 letters
+signer1-F,ڈوسے,True,True,False,one ROCKET for all 40 letters
+signer1-F,ژالہ باری,True,True,True,one ROCKET for all 40 letters
+signer1-F,کومل,True,True,True,one ROCKET for all 40 letters
+signer1-F,کیکس اینڈ بیکس,True,True,True,one ROCKET for all 40 letters
+signer1-F,گنگا رام,False,False,True,one ROCKET for all 40 letters
+signer1-F,گورمے,True,True,True,one ROCKET for all 40 letters
+signer1-F,گھرکی,True,True,True,one ROCKET for all 40 letters
+signer1-F,یونائیٹڈ بنک,False,True,True,one ROCKET for all 40 letters
+signer2-F,آئی یونٹ,False,True,True,one ROCKET for all 40 letters
+signer2-F,آرٹیکل,True,True,True,one ROCKET for all 40 letters
+signer2-F,آڑو,True,True,True,one ROCKET for all 40 letters
+signer2-F,الائیڈ بنک,True,True,True,one ROCKET for all 40 letters
+signer2-F,الحبیب بنک,False,True,True,one ROCKET for all 40 letters
+signer2-F,الفلاح بنک,True,True,True,one ROCKET for all 40 letters
+signer2-F,اکرم,False,False,True,one ROCKET for all 40 letters
+signer2-F,تخلیق,True,True,False,one ROCKET for all 40 letters
+signer2-F,ثمر,True,True,True,one ROCKET for all 40 letters
+signer2-F,جناح,False,True,True,one ROCKET for all 40 letters
+signer2-F,جوہر ٹاؤن,True,True,True,one ROCKET for all 40 letters
+signer2-F,جیل روڈ,False,False,True,one ROCKET for all 40 letters
+signer2-F,جے ایس بنک,True,True,True,one ROCKET for all 40 letters
+signer2-F,حبیب بنک,True,True,True,one ROCKET for all 40 letters
+signer2-F,دھرم پورہ,True,True,True,one ROCKET for all 40 letters
+signer2-F,ذرات,False,True,False,one ROCKET for all 40 letters
+signer2-F,رائیونڈ,False,False,True,one ROCKET for all 40 letters
+signer2-F,راحت,False,True,False,one ROCKET for all 40 letters
+signer2-F,سروسز,True,True,False,one ROCKET for all 40 letters
+signer2-F,سونیری بنک,False,False,True,one ROCKET for all 40 letters
+signer2-F,سٹیشن,True,True,True,one ROCKET for all 40 letters
+signer2-F,سٹینڈرڈ چارٹرڈ,True,True,True,one ROCKET for all 40 letters
+signer2-F,سٹیٹ بنک,False,True,True,one ROCKET for all 40 letters
+signer2-F,شاہدرہ,True,True,True,one ROCKET for all 40 letters
+signer2-F,ضلع,True,True,False,one ROCKET for all 40 letters
+signer2-F,طاقت,True,True,False,one ROCKET for all 40 letters
+signer2-F,ظروف,True,True,False,one ROCKET for all 40 letters
+signer2-F,ظلم,True,True,True,one ROCKET for all 40 letters
+signer2-F,عسکری بنک,False,False,True,one ROCKET for all 40 letters
+signer2-F,عمران,False,False,True,one ROCKET for all 40 letters
+signer2-F,غائب,True,True,True,one ROCKET for all 40 letters
+signer2-F,غیر حاضر,True,True,False,one ROCKET for all 40 letters
+signer2-F,فیصل بنک,True,True,True,one ROCKET for all 40 letters
+signer2-F,مال روڈ,False,False,True,one ROCKET for all 40 letters
+signer2-F,مالمو,False,False,True,one ROCKET for all 40 letters
+signer2-F,ماڈل ٹاؤن,True,True,True,one ROCKET for all 40 letters
+signer2-F,میزان بنک,False,False,True,one ROCKET for all 40 letters
+signer2-F,میو,False,True,True,one ROCKET for all 40 letters
+signer2-F,ولید,True,True,False,one ROCKET for all 40 letters
+signer2-F,ٹھوکر نیاز بیگ,True,True,True,one ROCKET for all 40 letters
+signer2-F,چلڈرن,False,True,True,one ROCKET for all 40 letters
+signer2-F,ڈوسے,True,True,False,one ROCKET for all 40 letters
+signer2-F,ژالہ باری,True,True,True,one ROCKET for all 40 letters
+signer2-F,کومل,False,False,True,one ROCKET for all 40 letters
+signer2-F,کیکس اینڈ بیکس,False,False,True,one ROCKET for all 40 letters
+signer2-F,گنگا رام,True,True,True,one ROCKET for all 40 letters
+signer2-F,گورمے,True,True,True,one ROCKET for all 40 letters
+signer2-F,گھرکی,True,True,True,one ROCKET for all 40 letters
+signer2-F,یونائیڈ بنک,False,False,True,one ROCKET for all 40 letters
+signer3-F,آئی یونٹ,False,False,True,one ROCKET for all 40 letters
+signer3-F,آرٹیکل,True,True,True,one ROCKET for all 40 letters
+signer3-F,الائیڈ بنک,True,True,True,one ROCKET for all 40 letters
+signer3-F,الحبیب بنک,True,True,True,one ROCKET for all 40 letters
+signer3-F,الفلاح بنک,True,True,True,one ROCKET for all 40 letters
+signer3-F,اکرم,False,False,True,one ROCKET for all 40 letters
+signer3-F,تخلیق,True,True,False,one ROCKET for all 40 letters
+signer3-F,ثمر,False,True,True,one ROCKET for all 40 letters
+signer3-F,جناح,True,True,True,one ROCKET for all 40 letters
+signer3-F,جیل روڈ,False,True,True,one ROCKET for all 40 letters
+signer3-F,جے ایس بنک,True,True,True,one ROCKET for all 40 letters
+signer3-F,حبیب بنک,True,True,True,one ROCKET for all 40 letters
+signer3-F,دھرم پورہ,True,True,True,one ROCKET for all 40 letters
+signer3-F,ذرات,True,True,False,one ROCKET for all 40 letters
+signer3-F,رائیونڈ,False,True,True,one ROCKET for all 40 letters
+signer3-F,راحت,True,True,False,one ROCKET for all 40 letters
+signer3-F,سروسز,False,False,False,one ROCKET for all 40 letters
+signer3-F,سونیری بنک,False,False,True,one ROCKET for all 40 letters
+signer3-F,سٹیشن,True,True,True,one ROCKET for all 40 letters
+signer3-F,سٹینڈرڈ چارٹرڈ,True,True,True,one ROCKET for all 40 letters
+signer3-F,سٹیٹ بنک,True,True,True,one ROCKET for all 40 letters
+signer3-F,ضلع,True,True,False,one ROCKET for all 40 letters
+signer3-F,طاقت,True,True,False,one ROCKET for all 40 letters
+signer3-F,ظروف,True,True,False,one ROCKET for all 40 letters
+signer3-F,ظلم,False,False,True,one ROCKET for all 40 letters
+signer3-F,عمران,False,True,True,one ROCKET for all 40 letters
+signer3-F,غائب,True,True,True,one ROCKET for all 40 letters
+signer3-F,غیر حاضر,True,True,False,one ROCKET for all 40 letters
+signer3-F,فیصل بنک,True,True,True,one ROCKET for all 40 letters
+signer3-F,مال روڈ,False,False,True,one ROCKET for all 40 letters
+signer3-F,مالمو,False,False,True,one ROCKET for all 40 letters
+signer3-F,ماڈل ٹاؤن,True,True,True,one ROCKET for all 40 letters
+signer3-F,میزان بنک,False,False,True,one ROCKET for all 40 letters
+signer3-F,میو,False,False,True,one ROCKET for all 40 letters
+signer3-F,ولید,False,False,False,one ROCKET for all 40 letters
+signer3-F,ٹھوکر نیاز بیگ,True,True,True,one ROCKET for all 40 letters
+signer3-F,چلڈرن,False,False,True,one ROCKET for all 40 letters
+signer3-F,ڈوسے,False,True,False,one ROCKET for all 40 letters
+signer3-F,ژالہ باری,True,True,True,one ROCKET for all 40 letters
+signer3-F,کومل,False,False,True,one ROCKET for all 40 letters
+signer3-F,کیکس اینڈ بیکس,False,True,True,one ROCKET for all 40 letters
+signer3-F,گنگا رام,True,True,True,one ROCKET for all 40 letters
+signer3-F,گورمے,True,True,True,one ROCKET for all 40 letters
+signer3-F,گھرکی,True,True,True,one ROCKET for all 40 letters
+signer3-F,یونائیڈ بنک,False,False,True,one ROCKET for all 40 letters
+signer4-L,آئی یونٹ,False,True,True,one ROCKET for all 40 letters
+signer4-L,آرٹیکل,True,True,True,one ROCKET for all 40 letters
+signer4-L,آڑو,False,True,True,one ROCKET for all 40 letters
+signer4-L,الائیٹک بنک,False,False,True,one ROCKET for all 40 letters
+signer4-L,الحبیب بنک,False,True,True,one ROCKET for all 40 letters
+signer4-L,الفلاح بنک,True,True,True,one ROCKET for all 40 letters
+signer4-L,اکرم,False,False,True,one ROCKET for all 40 letters
+signer4-L,تخلیق,True,True,False,one ROCKET for all 40 letters
+signer4-L,ثمر,False,False,True,one ROCKET for all 40 letters
+signer4-L,جناح,False,False,True,one ROCKET for all 40 letters
+signer4-L,جوہر ٹاؤن,False,False,True,one ROCKET for all 40 letters
+signer4-L,جیل روڈ,False,False,True,one ROCKET for all 40 letters
+signer4-L,جے ایس بنک,False,True,True,one ROCKET for all 40 letters
+signer4-L,حبیب بنک,False,True,True,one ROCKET for all 40 letters
+signer4-L,دھرم پورہ,True,True,True,one ROCKET for all 40 letters
+signer4-L,ذرات,True,True,False,one ROCKET for all 40 letters
+signer4-L,رائیونڈ,False,False,True,one ROCKET for all 40 letters
+signer4-L,راحت,False,False,False,one ROCKET for all 40 letters
+signer4-L,سروسز,False,False,False,one ROCKET for all 40 letters
+signer4-L,سونیری بنک,False,False,True,one ROCKET for all 40 letters
+signer4-L,سٹیشن,True,True,True,one ROCKET for all 40 letters
+signer4-L,سٹینڈرڈ چارٹرڈ,True,True,True,one ROCKET for all 40 letters
+signer4-L,سٹیٹ بنک,True,True,True,one ROCKET for all 40 letters
+signer4-L,شاہدرہ,True,True,True,one ROCKET for all 40 letters
+signer4-L,ضلع,True,True,False,one ROCKET for all 40 letters
+signer4-L,طاقت,True,True,False,one ROCKET for all 40 letters
+signer4-L,ظروف,False,True,False,one ROCKET for all 40 letters
+signer4-L,ظلم,True,True,True,one ROCKET for all 40 letters
+signer4-L,عمران,False,True,True,one ROCKET for all 40 letters
+signer4-L,عسکری بنک,False,False,True,one ROCKET for all 40 letters
+signer4-L,غائب,False,True,True,one ROCKET for all 40 letters
+signer4-L,غیر حاضر,True,True,False,one ROCKET for all 40 letters
+signer4-L,فیصل بنک,False,False,True,one ROCKET for all 40 letters
+signer4-L,مال روڈ,False,False,True,one ROCKET for all 40 letters
+signer4-L,مالمو,False,True,True,one ROCKET for all 40 letters
+signer4-L,ماڈل ٹاؤن,True,True,True,one ROCKET for all 40 letters
+signer4-L,میزان بنک,False,False,True,one ROCKET for all 40 letters
+signer4-L,میو,False,False,True,one ROCKET for all 40 letters
+signer4-L,ولید,False,False,False,one ROCKET for all 40 letters
+signer4-L,ٹھوکر نیاز بیگ,True,True,True,one ROCKET for all 40 letters
+signer4-L,چلڈرن,True,True,True,one ROCKET for all 40 letters
+signer4-L,ڈوسے,True,True,False,one ROCKET for all 40 letters
+signer4-L,ژالہ باری,False,False,True,one ROCKET for all 40 letters
+signer4-L,کومل,False,False,True,one ROCKET for all 40 letters
+signer4-L,کیکس اینڈ بیکس,False,False,True,one ROCKET for all 40 letters
+signer4-L,گنگا رام,False,False,True,one ROCKET for all 40 letters
+signer4-L,گورمے,False,True,True,one ROCKET for all 40 letters
+signer4-L,گھرکی,False,False,True,one ROCKET for all 40 letters
+signer4-L,یونائیڈ بنک,False,False,True,one ROCKET for all 40 letters
+signer5-R,آرٹیکل,True,True,True,one ROCKET for all 40 letters
+signer5-R,آڑو,True,True,True,one ROCKET for all 40 letters
+signer5-R,الفلاح بنک,True,True,True,one ROCKET for all 40 letters
+signer5-R,تخلیق,True,True,False,one ROCKET for all 40 letters
+signer5-R,ثمر,True,True,True,one ROCKET for all 40 letters
+signer5-R,جے ایس بنک,True,True,True,one ROCKET for all 40 letters
+signer5-R,دھرم پورہ,True,True,True,one ROCKET for all 40 letters
+signer5-R,ذرات,False,True,False,one ROCKET for all 40 letters
+signer5-R,سمر,False,False,True,one ROCKET for all 40 letters
+signer5-R,سونیری بنک,False,True,True,one ROCKET for all 40 letters
+signer5-R,سٹیٹ بنک,True,True,True,one ROCKET for all 40 letters
+signer5-R,شاہدرہ,True,True,True,one ROCKET for all 40 letters
+signer5-R,ضلع,True,True,False,one ROCKET for all 40 letters
+signer5-R,طاقت,True,True,False,one ROCKET for all 40 letters
+signer5-R,ظروف,True,True,False,one ROCKET for all 40 letters
+signer5-R,ظلم,True,True,True,one ROCKET for all 40 letters
+signer5-R,عسکری بنک,True,True,True,one ROCKET for all 40 letters
+signer5-R,عسکری بنک,True,True,True,one ROCKET for all 40 letters
+signer5-R,غائب,True,True,True,one ROCKET for all 40 letters
+signer5-R,غیر حاضر,True,True,False,one ROCKET for all 40 letters
+signer5-R,مالمو,False,False,True,one ROCKET for all 40 letters
+signer5-R,ڈوسے,True,True,False,one ROCKET for all 40 letters
+signer5-R,ژالہ باری,True,True,True,one ROCKET for all 40 letters
+signer5-R,کیکس اینڈ بیکس,True,True,True,one ROCKET for all 40 letters
+signer5-R,گورمے,True,True,True,one ROCKET for all 40 letters
+signer5-R,یونائینٹد بنک,True,True,True,one ROCKET for all 40 letters
