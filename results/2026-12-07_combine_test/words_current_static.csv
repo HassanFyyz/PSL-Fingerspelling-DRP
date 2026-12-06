@@ -1,0 +1,13 @@
+static model,system,word top-1 %,CI,top-3 %,words with a moving letter %,fully static words %
+A. dataset video holds (ExtraTrees),static model only,54.787371358799916,45–64,77.20774463631606,47.368421052631575,80.85106382978722
+A. dataset video holds (ExtraTrees),"combined, perfect router",80.25920111634399,70–88,93.07203907203908,78.94736842105263,80.85106382978722
+A. dataset video holds (ExtraTrees),"combined, learned router (hard)",51.304378161521015,41–57,69.80987266701553,46.198830409356724,68.08510638297872
+A. dataset video holds (ExtraTrees),"combined, learned router (soft)",59.11041339612768,48–66,84.07779522065238,57.30994152046783,63.829787234042556
+B. Abdullah's website model (webcam takes),static model only,45.72056514913658,35–56,73.23321123321124,39.1812865497076,68.08510638297872
+B. Abdullah's website model (webcam takes),"combined, perfect router",70.94017094017093,58–77,86.93493807779522,69.5906432748538,72.3404255319149
+B. Abdullah's website model (webcam takes),"combined, learned router (hard)",47.60544217687075,36–56,68.83760683760684,43.859649122807014,59.57446808510638
+B. Abdullah's website model (webcam takes),"combined, learned router (soft)",54.21245421245421,43–62,77.54334554334554,52.63157894736842,55.319148936170215
+C. Abdullah's model + video holds,static model only,65.65567765567766,58–73,84.94121751264608,61.40350877192983,78.72340425531915
+C. Abdullah's model + video holds,"combined, perfect router",81.8810395953253,71–89,93.85208442351299,81.28654970760235,78.72340425531915
+C. Abdullah's model + video holds,"combined, learned router (hard)",52.214896214896214,42–60,75.05808477237048,49.122807017543856,65.95744680851064
+C. Abdullah's model + video holds,"combined, learned router (soft)",63.1704168847026,52–70,86.51596023024595,61.98830409356725,63.829787234042556

@@ -174,5 +174,45 @@ def letter_probs(Xw, HF, y, sg, dyn, seed=0, static_model="et"):
     return classes, out, router_p
 
 
+
+def combined_with_static(Xw, HF, y, sg, dyn, static_systems, seed=0):
+    """Held-out probabilities when the dynamic model and router are combined with each static system.
+
+    static_systems  {name: fit(train_mask) -> fitted model with classes_ / predict_proba(HF)}
+                    A static model may have classes the dataset test never contains (ء);
+                    those columns are dropped and the rest renormalised.
+    Returns (classes, {system: (n, 40) probabilities}, router P(dynamic)).
+    The dynamic model (ROCKET, 11 letters) and the router are trained once per fold and
+    shared by every static system, so only the static part differs between rows.
+    """
+    from splits import signer_rotations
+    classes = np.array(sorted(set(y)))
+    out, router_p = {}, np.zeros(len(y))
+    for name in static_systems:
+        for kind in ("static model only", "combined, perfect router", "combined, learned router (hard)",
+                     "combined, learned router (soft)"):
+            out[f"{name} | {kind}"] = np.zeros((len(y), len(classes)))
+    for train, val, test in signer_rotations(sg):
+        tr, te = np.isin(sg, train + [val]), sg == test
+        md = CalibratedRocket(seed).fit(Xw[tr & dyn], y[tr & dyn], sg[tr & dyn])
+        Pd = np.zeros((te.sum(), len(classes)))
+        Pd[:, np.searchsorted(classes, md.classes_)] = md.predict_proba(Xw[te])
+        mr = CalibratedRocket(seed).fit(Xw[tr], np.where(dyn[tr], "dynamic", "static"), sg[tr])
+        r = mr.predict_proba(Xw[te])[:, list(mr.classes_).index("dynamic")]
+        router_p[te] = r
+        for name, fit in static_systems.items():
+            ms = fit(tr)
+            keep = np.isin(ms.classes_, classes)
+            q = ms.predict_proba(HF[te])[:, keep]
+            q = q / np.maximum(q.sum(1, keepdims=True), 1e-12)
+            Ps = np.zeros((te.sum(), len(classes)))
+            Ps[:, np.searchsorted(classes, ms.classes_[keep])] = q
+            out[f"{name} | static model only"][te] = Ps
+            out[f"{name} | combined, perfect router"][te] = np.where(dyn[te][:, None], Pd, Ps)
+            out[f"{name} | combined, learned router (hard)"][te] = np.where((r > 0.5)[:, None], Pd, Ps)
+            out[f"{name} | combined, learned router (soft)"][te] = r[:, None] * Pd + (1 - r)[:, None] * Ps
+        print(f"fold {test} done", flush=True)
+    return classes, out, router_p
+
 if __name__ == "__main__":
     build_static_windows()
